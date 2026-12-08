@@ -804,3 +804,65 @@ fn a_mirrored_one_way_lane_reverses_its_flow() {
         }
     }
 }
+
+/// The Altonaer two-lane road bends into the four-lane 2L4L22M road.
+fn two_arm_bend() -> [(SplineModel, PlateArm); 2] {
+    let model = |half_width: f32, road: f32, paths: &[(i32, f32, f32, f32, i32)]| {
+        let pt = |x, z| omsi_scenery::SplineProfilePoint { x, z, ..Default::default() };
+        let profile = |points| omsi_scenery::SplineProfile { texture: 0, points };
+        SplineModel {
+            def: omsi_scenery::Spline {
+                profiles: vec![
+                    profile(vec![pt(-road, 0.1), pt(road, 0.1)]),
+                    profile(vec![pt(-road, 0.1), pt(-road, 0.25), pt(-half_width, 0.25)]),
+                    profile(vec![pt(road, 0.1), pt(road, 0.25), pt(half_width, 0.25)]),
+                ],
+                paths: paths.iter().map(|&(kind, x, z, width, direction)| omsi_scenery::PathDef {
+                    kind, start: [x, 0.0, z], width, direction, ..Default::default()
+                }).collect(),
+                ..Default::default()
+            },
+            materials: Vec::new(),
+            half_width,
+        }
+    };
+    [
+        (
+            model(9.0, 5.5, &[
+                (1, -7.806, 0.25, 1.176, 2), (0, -2.0, 0.1, 2.5, 0),
+                (0, 2.0, 0.1, 2.5, 1), (1, 7.806, 0.25, 1.176, 2),
+            ]),
+            PlateArm { file: "Splines\\2spur_11m_altonaer.sli".into(), pos: DVec2::new(20.0, 0.0), out: 90.0, at_end: true },
+        ),
+        (
+            model(11.0, 8.0, &[
+                (1, -9.5, 0.25, 1.2, 2), (0, -6.0, 0.1, 3.6, 1),
+                (0, -2.0, 0.1, 3.6, 1), (0, 2.0, 0.1, 3.6, 0),
+                (0, 6.0, 0.1, 3.6, 0), (1, 9.5, 0.25, 1.2, 2),
+            ]),
+            PlateArm { file: "Splines\\2L4L22M_400_300_A.sli".into(), pos: DVec2::new(0.0, 20.0), out: 0.0, at_end: false },
+        ),
+    ]
+}
+
+#[test]
+fn every_vehicle_lane_continues_around_a_two_arm_bend() {
+    let mut lanes = Vec::new();
+    for (i, (model, arm)) in two_arm_bend().iter().enumerate() {
+        let along = if arm.at_end { arm.out + 180.0 } else { arm.out };
+        let place = |x: f64, z: f64| (arm.pos + roads::right(along) * x).extend(z);
+        lanes.extend(lanes_at(model, 1.0, i, arm.at_end, place, along));
+    }
+    // A third arm without paths still makes this a multi-arm junction.
+    assert_eq!(auto_ways(&lanes, 3, false).len(), 2);
+    let ways = auto_ways(&lanes, 2, false);
+    let recs = paths_of(&lanes, DVec3::ZERO, &[None; 2], ways);
+    for lane in lanes.iter().filter(|l| l.kind == 0) {
+        assert!(recs.iter().filter(|p| p.kind == 0).any(|p| {
+            let end = if lane.incoming { p.seg.start } else { p.seg.end() };
+            end.distance(lane.pos.truncate()) < 1e-6
+        }), "no path for vehicle lane at {lane:?}");
+    }
+    assert!(recs.iter().filter(|p| p.kind == 0 && p.from == Some(0)).all(|p| p.blinker == 3));
+    assert!(recs.iter().filter(|p| p.kind == 0 && p.from == Some(1)).all(|p| p.blinker == 2));
+}

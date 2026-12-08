@@ -65,8 +65,8 @@ fn the_junctions_own_ways_chosen_by_hand_make_the_same_paths() {
     assert_eq!(links.len(), 4 * (2 + 1 + 1), "{links:?}");
     let ways = resolve(&lanes, &outs, &links);
     assert_eq!(ways.len(), links.len());
-    let own = paths_of(&lanes, DVec3::ZERO, &[None; 4], auto_ways(&lanes, false));
-    let chosen = paths_of(&lanes, DVec3::ZERO, &[None; 4], chosen_ways(&lanes, &ways, false));
+    let own = paths_of(&lanes, DVec3::ZERO, &[None; 4], auto_ways(&lanes, outs.len(), false));
+    let chosen = paths_of(&lanes, DVec3::ZERO, &[None; 4], chosen_ways(&lanes, outs.len(), &ways, false));
     assert_eq!(records(&own), records(&chosen));
     assert!(stopping(&lanes, 4, &ways).is_empty());
 }
@@ -79,7 +79,7 @@ fn chosen_ways_make_their_paths_and_no_others() {
     let outs: Vec<f64> = geo.iter().map(|g| g.out).collect();
     let ways = resolve(&lanes, &outs, &turning_lanes());
     assert_eq!(ways, vec![(2, 0, 1, 0), (2, 1, 0, 1), (2, 1, 3, 1)]);
-    let chosen = chosen_ways(&lanes, &ways, false);
+    let chosen = chosen_ways(&lanes, outs.len(), &ways, false);
     let ins = lanes_of(&lanes, 2, true);
     let seen: Vec<(f64, usize, i32)> = chosen.iter().map(|(a, b, k, _)| (a.side, b.arm, *k)).collect();
     // (the right lane right, blinking right; the left one straight on and left, blinking left)

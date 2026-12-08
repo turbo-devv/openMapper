@@ -259,7 +259,7 @@ fn signed_turn(from: f64, to: f64) -> f64 {
 /// The ways through the junction (`fork`: see [`Options::fork`]).
 #[cfg_attr(not(test), allow(dead_code))]
 fn paths(lanes: &[LaneEnd], centre: DVec3, light_of: &[Option<usize>], fork: bool) -> Vec<PathRec> {
-    paths_of(lanes, centre, light_of, auto_ways(lanes, fork))
+    paths_of(lanes, centre, light_of, auto_ways(lanes, light_of.len(), fork))
 }
 
 /// How a turn through the junction is signalled: the blinker right (3) or left (2), none
@@ -271,9 +271,10 @@ fn blinker_of(turn: f64) -> i32 {
 /// The ways through a junction as it makes them itself (lane in, lane out, blinker, arm in):
 /// a fork's (see [`fork_ways`]); else every lane coming in to the lanes going out of the
 /// other arms, matched by their place counted from the right (right turns from the right,
-/// left turns from the left).
-fn auto_ways(lanes: &[LaneEnd], fork: bool) -> Vec<(&LaneEnd, &LaneEnd, i32, usize)> {
+/// left turns from the left). On a two-arm bend all lanes continue, paired as on a straight.
+fn auto_ways(lanes: &[LaneEnd], arm_count: usize, fork: bool) -> Vec<(&LaneEnd, &LaneEnd, i32, usize)> {
     let arms = lanes.iter().map(|l| l.arm).max().map(|m| m + 1).unwrap_or(0);
+    let joint = arm_count == 2;
     if let Some(ways) = if fork { fork_ways(lanes, arms) } else { None } {
         return ways;
     }
@@ -289,13 +290,13 @@ fn auto_ways(lanes: &[LaneEnd], fork: bool) -> Vec<(&LaneEnd, &LaneEnd, i32, usi
                 continue;
             }
             let turn = signed_turn(ins[0].flow, outs[0].flow);
-            if turn.abs() > 150.0 {
+            if !joint && turn.abs() > 150.0 {
                 continue;
             }
             let blinker = blinker_of(turn);
-            let pairs: Vec<(&LaneEnd, &LaneEnd)> = if blinker == 3 {
+            let pairs: Vec<(&LaneEnd, &LaneEnd)> = if !joint && blinker == 3 {
                 vec![(ins[0], outs[0])]
-            } else if blinker == 2 {
+            } else if !joint && blinker == 2 {
                 vec![(ins[ins.len() - 1], outs[outs.len() - 1])]
             } else {
                 (0..ins.len().max(outs.len())).map(|k| (ins[k.min(ins.len() - 1)], outs[k.min(outs.len() - 1)])).collect()
@@ -304,7 +305,9 @@ fn auto_ways(lanes: &[LaneEnd], fork: bool) -> Vec<(&LaneEnd, &LaneEnd, i32, usi
         }
     }
     // (a turning lane leads only the way it is for, and the lanes beside it not that way)
-    turn_lane::keep_turns(&mut out);
+    if !joint {
+        turn_lane::keep_turns(&mut out);
+    }
     out
 }
 
@@ -2063,8 +2066,8 @@ pub fn make_with(doc: &mut Document, assets: &mut Assets, content: &Path, asphal
         light_of[*i] = plate_lights[n];
     }
     let ways = match &chosen {
-        Some(c) => lanes_conn::chosen_ways(&plate.lanes, c, opts.fork),
-        None => auto_ways(&plate.lanes, opts.fork),
+        Some(c) => lanes_conn::chosen_ways(&plate.lanes, plate.arms.len(), c, opts.fork),
+        None => auto_ways(&plate.lanes, plate.arms.len(), opts.fork),
     };
     let way_ids = turn_lane::way_ids(&plate.lanes, &ways);
     // (a plan of its own: each way waits at its movement's light)

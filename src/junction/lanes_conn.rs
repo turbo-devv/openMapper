@@ -126,8 +126,8 @@ pub(super) fn fit(opts: &Options, plate: &PlateFrame) -> (Options, Option<Vec<Wa
 /// The ways chosen as the paths are made from them (lane in, lane out, blinker, arm in): each
 /// signalled as the junction's own way between the same two arms is (a fork's branches as the
 /// fork signals them), else by the way it turns.
-pub(super) fn chosen_ways<'a>(lanes: &'a [LaneEnd], ways: &[Way], fork: bool) -> Vec<(&'a LaneEnd, &'a LaneEnd, i32, usize)> {
-    let auto = auto_ways(lanes, fork);
+pub(super) fn chosen_ways<'a>(lanes: &'a [LaneEnd], arms: usize, ways: &[Way], fork: bool) -> Vec<(&'a LaneEnd, &'a LaneEnd, i32, usize)> {
+    let auto = auto_ways(lanes, arms, fork);
     ways.iter()
         .filter_map(|&(i, k, j, l)| {
             let a = *lanes_of(lanes, i, true).get(k)?;
@@ -140,7 +140,7 @@ pub(super) fn chosen_ways<'a>(lanes: &'a [LaneEnd], ways: &[Way], fork: bool) ->
 
 /// The ways the junction makes by itself, as links between arms running out along `outs`.
 fn auto_links(lanes: &[LaneEnd], outs: &[f64], fork: bool) -> Vec<Link> {
-    auto_ways(lanes, fork)
+    auto_ways(lanes, outs.len(), fork)
         .into_iter()
         .filter_map(|(a, b, _, i)| {
             let lane_in = lanes_of(lanes, i, true).iter().position(|x| std::ptr::eq(*x, a))?;
