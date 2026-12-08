@@ -517,6 +517,25 @@ fn arm_geo_of(model: &SplineModel, mirrored: bool, at_end: bool, end: DVec3, out
     // divided road has its centre line on the median's edge, with grass on one side); else
     // the profiles that reach the centre line; else the whole width
     let lanes: Vec<(f64, f64)> = model.def.paths.iter().filter(|q| q.kind == 0).map(|q| (q.start[0] as f64 * m, q.width as f64)).collect();
+    // (the height traffic drives at, from the street lanes: a bridge's or a raised road's
+    // type also has profiles far below it, its deck's underside, that are no roadway)
+    let drive_z = (!lanes.is_empty()).then(|| model.def.paths.iter().filter(|q| q.kind == 0).map(|q| q.start[2] as f64).sum::<f64>() / lanes.len() as f64);
+    let z_at = |pts: &Vec<(f64, f64, f64, f64)>, x: f64| -> f64 {
+        let mut z = pts[0].1;
+        for w in pts.windows(2) {
+            if (w[0].0 - x) * (w[1].0 - x) <= 0.0 && (w[1].0 - w[0].0).abs() > 1e-6 {
+                z = w[0].1 + (w[1].1 - w[0].1) * (x - w[0].0) / (w[1].0 - w[0].0);
+            }
+        }
+        z
+    };
+    // (a profile at the driving height where it lies across a lane: within half a metre)
+    let driven = |pts: &Vec<(f64, f64, f64, f64)>| -> bool {
+        let Some(dz) = drive_z else { return true };
+        let (a, b) = (pts.iter().map(|q| q.0).fold(f64::MAX, f64::min), pts.iter().map(|q| q.0).fold(f64::MIN, f64::max));
+        let x = lanes.iter().map(|(x, _)| *x).find(|x| *x >= a && *x <= b).unwrap_or((a + b) * 0.5);
+        (z_at(pts, x) - dz).abs() <= 0.5
+    };
     let all_lo = profs.iter().flat_map(|p| p.1.iter()).map(|q| q.0).fold(0.0, f64::min);
     let all_hi = profs.iter().flat_map(|p| p.1.iter()).map(|q| q.0).fold(0.0, f64::max);
     let touches = |pts: &Vec<(f64, f64, f64, f64)>| pts.iter().map(|q| q.0).fold(f64::MAX, f64::min) <= 0.05 && pts.iter().map(|q| q.0).fold(f64::MIN, f64::max) >= -0.05;
@@ -526,7 +545,7 @@ fn arm_geo_of(model: &SplineModel, mirrored: bool, at_end: bool, end: DVec3, out
         let hi = lanes.iter().map(|(x, w)| x + w / 2.0).fold(f64::MIN, f64::max);
         // (out to the edges of the profiles the lanes run on: the asphalt often reaches
         // further than the lanes, to a gutter or a parking strip, and a kerb is where it ends)
-        let under: Vec<(f64, f64)> = profs.iter().map(|p| span(&p.1)).filter(|(a, b)| *b > lo + 0.05 && *a < hi - 0.05).collect();
+        let under: Vec<(f64, f64)> = profs.iter().filter(|p| driven(&p.1)).map(|p| span(&p.1)).filter(|(a, b)| *b > lo + 0.05 && *a < hi - 0.05).collect();
         (under.iter().map(|s| s.0).fold(lo, f64::min), under.iter().map(|s| s.1).fold(hi, f64::max))
     } else {
         let road: Vec<&(usize, Vec<(f64, f64, f64, f64)>)> = profs.iter().filter(|p| touches(&p.1)).collect();
@@ -540,7 +559,14 @@ fn arm_geo_of(model: &SplineModel, mirrored: bool, at_end: bool, end: DVec3, out
     // (the lane on the right: its texture is the asphalt the junction is laid with, taken
     // from the middle of a lane, where no markings are)
     let lane_mid = lanes.iter().map(|(x, _)| *x).find(|x| *x > xl && *x < xr).unwrap_or((xl + xr) * 0.5);
-    let central = profs.iter().filter(|p| inside(&p.1)).find(|p| p.1.iter().any(|q| q.0 <= lane_mid) && p.1.iter().any(|q| q.0 >= lane_mid)).or_else(|| profs.iter().find(|p| inside(&p.1)));
+    let spans_mid = |p: &&(usize, Vec<(f64, f64, f64, f64)>)| p.1.iter().any(|q| q.0 <= lane_mid) && p.1.iter().any(|q| q.0 >= lane_mid);
+    // (of the profiles across the lane's middle, the one traffic drives on: nearest the
+    // lanes' height, else the first, as before)
+    let central = match drive_z {
+        Some(dz) => profs.iter().filter(|p| inside(&p.1)).filter(spans_mid).min_by(|a, b| (z_at(&a.1, lane_mid) - dz).abs().total_cmp(&(z_at(&b.1, lane_mid) - dz).abs())),
+        None => profs.iter().filter(|p| inside(&p.1)).find(spans_mid),
+    }
+    .or_else(|| profs.iter().find(|p| inside(&p.1)));
     let side = |right: bool| -> Vec<SideProfile> {
         profs
             .iter()

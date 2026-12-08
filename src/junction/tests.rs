@@ -748,3 +748,32 @@ fn a_forks_asphalt_runs_along_the_road_that_splits() {
     });
     let _ = std::fs::remove_dir_all(&dir);
 }
+
+/// A bridge's road type has its deck's underside (a profile 0.75 m below the lanes) before its
+/// roadway in the file, both across the lanes' middle: the plate is laid at the lanes' height,
+/// with the roadway's texture, not the underside's (it was laid under the road, out of sight).
+/// The profiles are those of ADDON_SimpleStreets' `RQ_10,5_2spur_7,5m_Bridge.sli`, in short.
+#[test]
+fn a_bridge_plate_lies_at_its_lanes_not_under_its_deck() {
+    let pt = |x: f32, z: f32| omsi_scenery::SplineProfilePoint { x, z, ..Default::default() };
+    let lane = |x: f32, direction: i32| omsi_scenery::PathDef { kind: 0, start: [x, 0.0, 0.1], width: 3.5, direction, ..Default::default() };
+    let model = SplineModel {
+        def: omsi_scenery::Spline {
+            profiles: vec![
+                // (the deck's underside and wall: the file's first profile)
+                omsi_scenery::SplineProfile { texture: 0, points: vec![pt(0.0, -0.65), pt(-4.45, -0.65), pt(-4.95, -0.15), pt(-4.95, 0.25)] },
+                omsi_scenery::SplineProfile { texture: 0, points: vec![pt(4.95, 0.25), pt(4.95, -0.15), pt(4.45, -0.65), pt(0.0, -0.65)] },
+                // (the roadway)
+                omsi_scenery::SplineProfile { texture: 1, points: vec![pt(-3.75, 0.1), pt(3.75, 0.1)] },
+            ],
+            paths: vec![lane(1.75, 0), lane(-1.75, 1)],
+            ..Default::default()
+        },
+        materials: Vec::new(),
+        half_width: 4.95,
+    };
+    let g = arm_geo_of(&model, false, false, DVec3::ZERO, 0.0, 0.0);
+    assert!((g.road_z - 0.1).abs() < 1e-6, "the plate at the lanes' height, not the deck's underside: {}", g.road_z);
+    // (and only as wide as the roadway: the underside reaching out to the walls is no roadway)
+    assert!(g.right_w <= 3.8 && g.left_w <= 3.8, "{} {}", g.right_w, g.left_w);
+}
