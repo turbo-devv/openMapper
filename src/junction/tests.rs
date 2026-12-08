@@ -924,3 +924,41 @@ fn both_footways_follow_the_kerbs_around_a_two_arm_bend() {
     }
     assert!(used.into_iter().all(|used| used), "extra footway paths");
 }
+
+#[test]
+fn all_four_footways_follow_the_kerbs_at_a_crossroads() {
+    let [(model, _), _] = two_arm_bend();
+    let dir = test_dir("four-arm-footways");
+    let plate = plate_at(model, &dir, &[(0.0, false), (90.0, false), (180.0, false), (270.0, false)], 20.0);
+    let _ = std::fs::remove_dir_all(&dir);
+
+    let centre = DVec2::splat(50.0);
+    let quadrant = |p: DVec2| ((p.x > centre.x), (p.y > centre.y));
+    let walks: Vec<_> = plate.lanes.iter().filter(|(_, kind, _)| *kind == 1).map(|(seg, _, _)| seg).collect();
+    assert_eq!(plate.mesh.corners.len(), 4);
+    let mut checked = 0;
+    for corner in &plate.mesh.corners {
+        let first = corner.kerb.first().unwrap();
+        let last = corner.kerb.last().unwrap();
+        let side = quadrant((first.start + last.end()) * 0.5);
+        let paths: Vec<_> = walks.iter().filter(|s| quadrant(s.point(s.length * 0.5)) == side).collect();
+        assert!((1..=4).contains(&paths.len()), "corner {side:?} has {} footway paths", paths.len());
+        checked += paths.len();
+
+        let kerb_samples: Vec<_> = corner.kerb.iter().flat_map(|s| {
+            let steps = (s.length / 0.02).ceil() as usize;
+            (0..=steps).map(move |k| s.point(s.length * k as f64 / steps as f64))
+        }).collect();
+        for seg in paths {
+            let steps = (seg.length / 0.5).ceil() as usize;
+            for k in 0..=steps {
+                let point = seg.point((k as f64 * 0.5).min(seg.length));
+                let distance = kerb_samples.iter().map(|p| p.distance(point)).fold(f64::INFINITY, f64::min);
+                // The fixture's sidewalk extends from 5.5 m to 9 m across each arm.
+                assert!((0.0..=3.5).contains(&distance), "corner {side:?}: {point:?} is {distance:.2} m from the kerb");
+                assert!(plate.mesh.roadway_z(point - centre).is_none(), "corner {side:?}: {point:?} is in the carriageway");
+            }
+        }
+    }
+    assert_eq!(checked, walks.len());
+}
