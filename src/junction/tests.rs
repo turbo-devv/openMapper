@@ -777,3 +777,30 @@ fn a_bridge_plate_lies_at_its_lanes_not_under_its_deck() {
     // (and only as wide as the roadway: the underside reaching out to the walls is no roadway)
     assert!(g.right_w <= 3.8 && g.left_w <= 3.8, "{} {}", g.right_w, g.left_w);
 }
+
+#[test]
+fn a_mirrored_one_way_lane_reverses_its_flow() {
+    let mut model = test_road();
+    model.def.paths.truncate(1);
+    model.def.paths.push(omsi_scenery::PathDef { kind: 1, start: [4.0, 0.0, 0.25], width: 1.2, direction: 2, ..Default::default() });
+    let along = 35.0;
+    let place = |x, z| DVec3::new(x, 0.0, z);
+    for direction in [0, 1] {
+        model.def.paths[0].direction = direction;
+        for at_end in [false, true] {
+            let normal = lanes_at(&model, 1.0, 0, at_end, place, along);
+            let mirrored = lanes_at(&model, -1.0, 0, at_end, place, along);
+            assert_eq!(normal.len(), 3);
+            assert_eq!(mirrored.len(), normal.len());
+            for (lane, mirror) in normal.iter().zip(&mirrored) {
+                assert_eq!(mirror.pos.x, -lane.pos.x);
+                if lane.kind == 0 {
+                    assert_eq!(mirror.incoming, !lane.incoming);
+                    assert_eq!(mirror.flow, roads::norm_deg(lane.flow + 180.0));
+                } else {
+                    assert_eq!((mirror.incoming, mirror.flow), (lane.incoming, lane.flow));
+                }
+            }
+        }
+    }
+}

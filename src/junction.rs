@@ -94,7 +94,12 @@ fn lanes_at(model: &SplineModel, mirror: f64, ai: usize, at_end: bool, place: im
         let z = path.start[2] as f64;
         let pos = place(x, z);
         // along the spline: 0 forwards, 1 backwards, 2 both ways; (incoming, flow)
-        let ways: Vec<(bool, f64)> = match path.direction {
+        let direction = match (mirror < 0.0, path.direction) {
+            (true, 0) => 1,
+            (true, 1) => 0,
+            (_, direction) => direction,
+        };
+        let ways: Vec<(bool, f64)> = match direction {
             0 => vec![(at_end, along)],
             1 => vec![(!at_end, along + 180.0)],
             _ => vec![(true, if at_end { along } else { along + 180.0 }), (false, if at_end { along + 180.0 } else { along })],
