@@ -293,10 +293,10 @@ fn auto_ways(lanes: &[LaneEnd], arm_count: usize, fork: bool) -> Vec<(&LaneEnd, 
             if !joint && turn.abs() > 150.0 {
                 continue;
             }
-            let blinker = blinker_of(turn);
-            let pairs: Vec<(&LaneEnd, &LaneEnd)> = if !joint && blinker == 3 {
+            let blinker = if joint { 0 } else { blinker_of(turn) };
+            let pairs: Vec<(&LaneEnd, &LaneEnd)> = if blinker == 3 {
                 vec![(ins[0], outs[0])]
-            } else if !joint && blinker == 2 {
+            } else if blinker == 2 {
                 vec![(ins[ins.len() - 1], outs[outs.len() - 1])]
             } else {
                 (0..ins.len().max(outs.len())).map(|k| (ins[k.min(ins.len() - 1)], outs[k.min(outs.len() - 1)])).collect()

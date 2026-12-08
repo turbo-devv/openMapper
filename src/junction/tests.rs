@@ -856,6 +856,7 @@ fn every_vehicle_lane_continues_around_a_two_arm_bend() {
     // A third arm without paths still makes this a multi-arm junction.
     assert_eq!(auto_ways(&lanes, 3, false).len(), 2);
     let ways = auto_ways(&lanes, 2, false);
+    assert!(ways.iter().all(|&(_, _, blinker, _)| blinker == 0));
     let recs = paths_of(DVec3::ZERO, &[None; 2], ways);
     for lane in lanes.iter().filter(|l| l.kind == 0) {
         assert!(recs.iter().filter(|p| p.kind == 0).any(|p| {
@@ -863,8 +864,7 @@ fn every_vehicle_lane_continues_around_a_two_arm_bend() {
             end.distance(lane.pos.truncate()) < 1e-6
         }), "no path for vehicle lane at {lane:?}");
     }
-    assert!(recs.iter().filter(|p| p.kind == 0 && p.from == Some(0)).all(|p| p.blinker == 3));
-    assert!(recs.iter().filter(|p| p.kind == 0 && p.from == Some(1)).all(|p| p.blinker == 2));
+    assert!(recs.iter().filter(|p| p.kind == 0).all(|p| p.blinker == 0));
 }
 
 #[test]
