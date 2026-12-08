@@ -32,12 +32,9 @@ pub(super) fn plan_of(opts: &Options, plate: &PlateFrame, chosen: &Option<Vec<la
     crate::signal_plan::build(choice, &layout)
 }
 
-/// The paths of these ways through the junction, each waiting at its movement's light, and the
-/// footways round its corners.
-pub(super) fn paths(plate: &PlateFrame, plan: &Plan, ways: Vec<(&LaneEnd, &LaneEnd, i32, usize)>) -> Vec<PathRec> {
-    let mut out: Vec<PathRec> = ways.into_iter().flat_map(|(a, b, blinker, i)| way(a, b, DVec3::ZERO, blinker, plan.light_of(i, b.arm))).collect();
-    out.extend(paths_of(&plate.lanes, DVec3::ZERO, &[], Vec::new()));
-    out
+/// The vehicle paths through the junction, each waiting at its movement's light.
+pub(super) fn paths(plan: &Plan, ways: Vec<(&LaneEnd, &LaneEnd, i32, usize)>) -> Vec<PathRec> {
+    ways.into_iter().flat_map(|(a, b, blinker, i)| way(a, b, DVec3::ZERO, blinker, plan.light_of(i, b.arm))).collect()
 }
 
 /// The light of the pedestrians crossing arm `arm` on the piece of their footpath that crosses
@@ -48,40 +45,6 @@ pub(super) fn walk_light(recs: &mut [PathRec], plan: &Plan, arm: usize, mid: DVe
     if let Some(p) = recs.iter_mut().min_by(|a, b| (mid_of(a) - mid).length().total_cmp(&(mid_of(b) - mid).length())) {
         p.light = Some(l);
     }
-}
-
-/// A crossing piece's footways along both sides: the plate joins one side's itself (the
-/// footways round its one corner), and this the other's.
-pub(super) fn other_footways(plate: &PlateFrame, recs: &[PathRec]) -> Vec<PathRec> {
-    if plate.arms.len() != 2 {
-        return Vec::new();
-    }
-    let r = roads::right(plate.arms[0].out);
-    let walks = |arm: usize| {
-        let mut v: Vec<DVec3> = Vec::new();
-        for l in plate.lanes.iter().filter(|l| l.arm == arm && l.kind == 1) {
-            if !v.iter().any(|p| (*p - l.pos).length() < 0.05) {
-                v.push(l.pos);
-            }
-        }
-        v
-    };
-    let joined = |a: DVec3, b: DVec3| {
-        recs.iter().filter(|p| p.kind == 1).any(|p| {
-            let (s, e) = (p.seg.start, p.seg.end());
-            ((s - a.truncate()).length() < 0.05 && (e - b.truncate()).length() < 0.05) || ((s - b.truncate()).length() < 0.05 && (e - a.truncate()).length() < 0.05)
-        })
-    };
-    let mut out = Vec::new();
-    for a in walks(0) {
-        let side = a.truncate().dot(r).signum();
-        let Some(b) = walks(1).into_iter().filter(|b| b.truncate().dot(r).signum() == side).min_by(|p, q| (*p - a).length().total_cmp(&(*q - a).length())) else { continue };
-        if joined(a, b) {
-            continue;
-        }
-        out.extend(footpath(&[a, b]));
-    }
-    out
 }
 
 /// How far along the road the kerb is lowered each side of a crossing's middle, and how long

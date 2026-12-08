@@ -65,8 +65,8 @@ fn the_junctions_own_ways_chosen_by_hand_make_the_same_paths() {
     assert_eq!(links.len(), 4 * (2 + 1 + 1), "{links:?}");
     let ways = resolve(&lanes, &outs, &links);
     assert_eq!(ways.len(), links.len());
-    let own = paths_of(&lanes, DVec3::ZERO, &[None; 4], auto_ways(&lanes, outs.len(), false));
-    let chosen = paths_of(&lanes, DVec3::ZERO, &[None; 4], chosen_ways(&lanes, outs.len(), &ways, false));
+    let own = paths_of(DVec3::ZERO, &[None; 4], auto_ways(&lanes, outs.len(), false));
+    let chosen = paths_of(DVec3::ZERO, &[None; 4], chosen_ways(&lanes, outs.len(), &ways, false));
     assert_eq!(records(&own), records(&chosen));
     assert!(stopping(&lanes, 4, &ways).is_empty());
 }
@@ -84,7 +84,7 @@ fn chosen_ways_make_their_paths_and_no_others() {
     let seen: Vec<(f64, usize, i32)> = chosen.iter().map(|(a, b, k, _)| (a.side, b.arm, *k)).collect();
     // (the right lane right, blinking right; the left one straight on and left, blinking left)
     assert_eq!(seen, vec![(ins[0].side, 1, 3), (ins[1].side, 0, 0), (ins[1].side, 3, 2)]);
-    let recs = paths_of(&lanes, DVec3::ZERO, &[None; 4], chosen);
+    let recs = paths_of(DVec3::ZERO, &[None; 4], chosen);
     let starts: std::collections::BTreeSet<String> = recs.iter().filter(|r| r.kind == 0).map(|r| format!("{:.2}", r.seg.start)).collect();
     assert!(recs.iter().filter(|r| r.kind == 0).all(|r| r.blinker == 3 || r.blinker == 0 || r.blinker == 2));
     // (each way starts at its lane, one piece or two: nothing from the other arms)
