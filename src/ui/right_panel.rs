@@ -85,6 +85,15 @@ pub(super) fn properties(ui: &mut egui::Ui, st: &mut UiState, ed: &mut Editor, l
                 snap_buttons_for(ui, ed);
                 ui.add_space(6.0);
             }
+            if splines == 2 && objects == 0 {
+                if ui.add(egui::Button::new(icons::labelled(Icon::Link, tr("Connect these two paths", "Соединить эти два пути"))).min_size(egui::vec2(ui.available_width(), 28.0)))
+                    .on_hover_text(tr("A new spline is laid between a free path of each, so those paths meet. The splines themselves are not linked. This is not J", "Между свободным путём каждого кладётся новый сплайн, так что пути сходятся. Сами сплайны не связываются. Это не J"))
+                    .clicked()
+                {
+                    ed.connect_selected_splines();
+                }
+                ui.add_space(6.0);
+            }
             crate::ui_mesh::many_panel(ui, &mut st.keep_cutters, objects, splines, actions)
         });
         return;

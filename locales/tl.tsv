@@ -5509,3 +5509,467 @@ Place buildings and trees with Objects	Maglagay ng gusali at puno gamit ang Mga 
 Add a start point and bus stops with Game logic	Magdagdag ng simulang punto at mga hintuan gamit ang Game logic
 Drive it in openOMSI with Test drive	Imaneho ito sa openOMSI gamit ang Test drive
 What you build follows the ground: roads, paths and tracks take its height (off: they run level from where they start)	Sumusunod sa lupa ang itinatayo mo: kinukuha ng mga kalsada, path at track ang taas nito (naka-off: patag mula sa simula)
+Connect these two paths	Ikonekta ang dalawang landas na ito
+Select one path, then the other with Shift+click	Pumili ng isang landas, tapos ang isa pa gamit ang Shift+click
+A new spline is laid between a free path of each, so those paths meet. The splines themselves are not linked. This is not J	May bagong spline na inilalagay sa pagitan ng isang malayang landas ng bawat isa, para magtagpo ang mga landas. Ang mga spline mismo ay hindi ikinokonekta. Hindi ito J
+These two have no path	Walang landas ang dalawang ito
+UV layout of the building	UV layout ng gusali
+Export the building	I-export ang gusali
+Files written:	Mga file na naisulat:
+the selected building is now a copy of its own to paint (Textures and looks puts the painted picture on)	ang napiling gusali ay kopya na ngayon ng sarili nito para pinturahan (inilalagay ng Texture at itsura ang pinturang larawan)
+The building could not be exported	Hindi ma-export ang gusali
+Select an object to change its textures	Pumili ng object para palitan ang mga texture nito
+Look put on:	Nailagay ang itsura:
+Look deleted; back to the original:	Nabura ang itsura; bumalik sa orihinal:
+The look could not be deleted	Hindi mabura ang itsura
+Export tiles	I-export ang mga tile
+This object has no openMapper source	Walang pinagmulang openMapper ang object na ito
+painted	napintahan
+Hide the selection	Itago ang seleksyon
+Hide everything else (isolate the selection)	Itago ang lahat ng iba (iwan ang seleksyon)
+Show everything hidden	Ipakita ang lahat ng nakatago
+Paste special: copies with an offset, turn and size step…	Espesyal na paste: mga kopya na may offset, ikot at hakbang ng laki…
+Hide everything else	Itago ang lahat ng iba
+Paste special…	Espesyal na paste…
+Randomize…	I-randomize…
+Cordon to the selection	Hangganan sa seleksyon
+Cordon off: the whole map	Patayin ang hangganan: buong mapa
+Paths through this junction…	Mga daan sa junction na ito…
+Textures and looks…	Mga texture at itsura…
+Export the building (OBJ)…	I-export ang gusali (OBJ)…
+UV layout to paint…	UV layout para pinturahan…
+Export as OBJ or .x…	I-export bilang OBJ o .x…
+Back as last saved	Bumalik sa huling na-save
+Only the selection stays in sight, as Hammer's isolate; the map files are not changed	Ang seleksyon lang ang nananatili sa paningin, gaya ng isolate ng Hammer; hindi nagbabago ang mga file ng mapa
+Everything hidden is drawn again (and selected, when it is a handful)	Ang lahat ng nakatago ay iginuhit muli (at napipili, kung kakaunti)
+Copies of the selection with an offset, a turn and a size step, or along a road; one undo step	Mga kopya ng seleksyon na may offset, ikot at hakbang ng laki, o sa kahabaan ng kalsada; isang hakbang ng i-undo
+Each selected object turned, tilted, grown and moved by its own random amount	Bawat napiling object ay iniikot, ikiniling, pinalaki at inilipat nang sarili nitong random na halaga
+Outside a box round the selection nothing is drawn or picked; only the view, the map is saved whole	Sa labas ng kahon sa paligid ng seleksyon ay walang iginuguhit o napipili; tanaw lang, buo ang sine-save na mapa
+The cordon box goes: everything is drawn again	Nawawala ang kahon ng hangganan: iginuguhit muli ang lahat
+Its looks (texture variants) side by side; one click puts one on, or change a picture of it	Ang mga itsura nito (mga variant ng texture) ay magkatabi; isang click ang naglalagay ng isa, o palitan ang isang larawan nito
+The made building as a Wavefront OBJ with its textures (PNG)	Ang nagawang gusali bilang Wavefront OBJ kasama ang mga texture nito (PNG)
+This building becomes a copy of its own with one texture; its UV layout (2048 px PNG) and that texture are written to paint on	Ang gusaling ito ay nagiging kopya ng sarili nito na may isang texture; ang UV layout nito (2048 px PNG) at ang texture na iyon ay isinusulat para pinturahan
+The tile's ground, roads and objects written as an OBJ or DirectX .x model	Ang lupa, mga kalsada at object ng tile ay isinusulat bilang modelong OBJ o DirectX .x
+This tile alone read again from the saved map: its changes since go, the other tiles keep theirs (Undo brings them back)	Ang tile na ito lang ang binabasa muli mula sa na-save na mapa: nawawala ang mga pagbabago mula noon, nananatili ang sa ibang tile (ibinabalik ng I-undo)
+No changes since it was saved	Walang pagbabago mula nang i-save
+Visibility	Pagpapakita
+Hide it, hide everything else, lock it, cut the view down to it	Itago ito, itago ang lahat ng iba, i-lock ito, putulin ang tanaw hanggang dito
+The view is cut down to the cordon; the status bar turns it off	Naputol ang tanaw hanggang sa hangganan; pinapatay ito ng status bar
+No road within 60 m to put the copies along	Walang kalsada sa loob ng 60 m na susundan ng mga kopya
+No copies to make	Walang kopyang gagawin
+Paste special	Espesyal na paste
+Randomize	I-randomize
+Cordon: click one corner on the map, then the other (or drag); Esc calls it off	Hangganan: i-click ang isang sulok sa mapa, saka ang isa (o i-drag); kinakansela ito ng Esc
+The cordon box is too small	Masyadong maliit ang kahon ng hangganan
+Set	Hanay
+Stops placed:	Mga hintuang nailagay:
+already there:	nandoon na:
+no road near:	walang kalsada sa malapit:
+off the map:	sa labas ng mapa:
+trips:	mga biyahe:
+found their way:	nakahanap ng daan:
+tours:	mga takbo:
+departures:	mga alis:
+Stops from GTFS	Mga hintuan mula sa GTFS
+Import GTFS	I-import ang GTFS
+Lines from GTFS	Mga linya mula sa GTFS
+not given	hindi ibinigay
+latitude / longitude	latitud / longhitud
+not supported: placed at the view	hindi suportado: inilalagay sa gitna ng tanaw
+never classified	hindi kailanman nauri
+unclassified	hindi nauri
+low vegetation	mababang halaman
+medium vegetation	katamtamang halaman
+high vegetation	mataas na halaman
+building	gusali
+noise	ingay
+rail	riel
+road surface	ibabaw ng kalsada
+bridge deck	deck ng tulay
+high noise	malakas na ingay
+class	klase
+the cloud cannot be placed on the map	hindi mailagay ang ulap ng mga punto sa mapa
+the cloud is empty	walang laman ang ulap
+the cloud lies outside the map's tiles	nasa labas ng mga tile ng mapa ang ulap
+Import LiDAR	I-import ang LiDAR
+Road type from LiDAR	Uri ng kalsada mula sa LiDAR
+street lamps	mga ilaw sa kalsada
+benches	mga bangko
+bins	mga basurahan
+hydrants	mga hydrant
+bollards	mga bollard
+post boxes	mga post box
+bicycle stands	mga tambayan ng bisikleta
+fields	mga bukid
+grass	damo
+forest floor	sahig ng gubat
+sand	buhangin
+gravel	graba
+Ground from LiDAR	Lupa mula sa LiDAR
+No asphalt texture was found in the installation's Texture folder: roads were left out	Walang texture ng aspalto sa folder na Texture ng installation: hindi ginawa ang mga kalsada
+No track spline in the catalogue: rails and tram tracks were left out	Walang spline ng riles sa catalogue: hindi ginawa ang mga riles at riles ng tram
+Map generator: objects	Tagagawa ng mapa: mga object
+Map generator	Tagagawa ng mapa
+Ground layer for the map generator	Layer ng lupa para sa tagagawa ng mapa
+Ground by land use	Lupa ayon sa gamit ng lupa
+roads	mga kalsada
+divided	may hati
+made	ginagawa
+water areas	mga lugar ng tubig
+crossings	mga tawiran
+fences and walls	mga bakod at pader
+ground areas painted	mga lugar ng lupang napintahan
+Vegetation	Mga halaman
+Street lamps, furniture and street trees	Mga ilaw sa kalsada, muwebles sa kalye at mga puno sa kalye
+Plan ready	Handa na ang plano
+Roads:	Mga kalsada:
+lamps and furniture:	mga ilaw at muwebles:
+fences and walls:	mga bakod at pader:
+tracks:	mga riles:
+buildings made:	mga gusaling nagawa:
+ground painted by land use	lupang napinta ayon sa gamit ng lupa
+streets	mga kalye
+divided (two carriageways made one)	may hati (dalawang daanan ng sasakyan ang ginawang isang kalsada)
+lanes from tags	mga lane mula sa mga tag
+measured on LiDAR	sinukat sa LiDAR
+Slip roads merging:	Mga slip road na nagsasama:
+[switch] but no path sets the points ([switchdir])	may [switch] ngunit walang path na nagtatakda ng mga points ([switchdir])
+[switchdir] on path	[switchdir] sa path
+that is no track	hindi iyon riles
+only one path sets the points: the train cannot be sent the other way	isang path lang ang nagtatakda ng mga points: hindi maipapadala ang tren sa kabilang daan
+every [switchdir] is	pare-pareho ang bawat [switchdir]
+the points never change	hindi nagbabago ang mga points
+the paths that set the points do not part at one point	ang mga path na nagtatakda ng mga points ay hindi naghihiwalay sa isang punto
+tracks go on, no switch sets which	tumutuloy ang mga riles, walang switch na nagtatakda kung alin
+Tracks ending in the open	Mga riles na nagtatapos sa hangin
+Switch branches leading nowhere	Mga sanga ng switch na walang patutunguhan
+Switches whose data cannot work	Mga switch na hindi gagana ang datos
+Tracks parting without a switch	Mga riles na naghihiwalay nang walang switch
+A track ends here joined to no other (the ends must meet within 1.5 m, running on within 40°), away from the edge of the map and from any buffer stop: a tram or train runs off its end. Join it to the track it should run on into, or put a buffer stop there.	Isang riles ang nagtatapos dito nang hindi nakakabit sa iba (dapat magtagpo ang mga dulo sa loob ng 1.5 m, ang takbo sa loob ng 40°), malayo sa gilid ng mapa at sa anumang harang sa dulo: tatakbo palabas ang tram o tren sa dulo nito. Ikabit ito sa riles na dapat nitong tuluyan, o maglagay ng harang sa dulo roon.
+A branch of a switch object leads on to no track: a train sent that way runs off its end. Lay a track from the branch, or draw the track off another one so that openMapper lays the switch.	Isang sanga ng object na switch ay hindi tumutuloy sa anumang riles: ang tren na ipinadala roon ay tatakbo palabas sa dulo. Maglatag ng riles mula sa sanga, o gumuhit ng riles mula sa iba para mailagay ng openMapper ang switch.
+A switch object's file is not right: its paths set the points ([switchdir] after a [path]) so that the game cannot send a train both ways. It needs at least two tracks parting at its toe, each with its own [switchdir] within the [switch]'s positions. Use another switch, or put the file right.	Hindi tama ang file ng object na switch: ang mga path nito ay nagtatakda ng mga points ([switchdir] pagkatapos ng isang [path]) kaya hindi maipapadala ng laro ang tren sa parehong direksyon. Kailangan ng hindi bababa sa dalawang riles na naghihiwalay sa dulo nito, bawat isa ay may sariling [switchdir] sa loob ng mga posisyon ng [switch]. Gumamit ng ibang switch, o ayusin ang file.
+Two or more tracks go on from the end of one, and no switch object stands there to set which: trams and trains cannot be sent one way or the other. Draw the branch off the track with the Tracks tool (it lays a switch), or put a switch object there and join the tracks to it.	Dalawa o higit pang riles ang tumutuloy mula sa dulo ng isa, at walang object na switch doon na nagtatakda kung alin: hindi maipapadala ang mga tram at tren sa alinmang daan. Gumuhit ng sanga mula sa riles gamit ang kasangkapan ng Riles (naglalagay ito ng switch), o maglagay ng object na switch doon at ikabit ang mga riles dito.
+Tile back as saved	Tile na gaya ng na-save
+The tile has no saved file to go back to	Walang na-save na file ang tile na babalikan
+Tile back as saved:	Tile na gaya ng na-save:
+Tools (the left bar)	Mga kasangkapan (kaliwang bar)
+Toolbox of presets…	Kahon ng mga preset…
+Save the selection as a preset…	I-save ang seleksyon bilang preset…
+Editors	Mga editor
+Paths through a junction object…	Mga daan sa isang object na junction…
+The top bar	Ang itaas na bar
+From the real world	Mula sa tunay na mundo
+Real place: satellite, terrain, OSM…	Tunay na lugar: satellite, terrain, OSM…
+Import LiDAR…	I-import ang LiDAR…
+This map	Ang mapang ito
+Check and fix	Suriin at ayusin
+Road types from LiDAR…	Mga uri ng kalsada mula sa LiDAR…
+Drive it	Imaneho
+Transit	Sasakyan
+Import GTFS (stops, lines, timetable)…	I-import ang GTFS (mga hintuan, linya, talaorasan)…
+On the road	Sa kalsada
+Draw custom shape	Gumuhit ng custom na hugis
+Primitives and lamps	Mga primitibo at ilaw
+Export tiles as OBJ or DirectX .x…	I-export ang mga tile bilang OBJ o DirectX .x…
+Click a tile, Shift+click to add more. Writes the ground and every object, road and row of objects on those tiles into one OBJ for Blender, or one DirectX .x (choose the type in the file dialog).	I-click ang isang tile, Shift+click para magdagdag. Ang lupa at bawat object, kalsada at hanay ng object sa mga tile na iyon ay isinusulat sa isang OBJ para sa Blender, o isang DirectX .x (piliin ang uri sa dialog ng file).
+Spray brush: paint trees or any objects	Spray brush: magpinta ng mga puno o anumang object
+Change the object's pictures or put on another look of it: one model, as many looks as you like, for one object or every one of its kind	Palitan ang mga larawan ng object o maglagay ng ibang itsura: isang model, kahit ilang itsura, para sa isang object o sa bawat isa na katulad nito
+Export OBJ…	I-export ang OBJ…
+The building as a Wavefront OBJ with its textures (PNG)	Ang gusali bilang Wavefront OBJ kasama ang mga texture nito (PNG)
+UV layout…	Layout ng UV…
+The selected building becomes a copy of its own with one texture (its look baked in; the others of its kind stay as they are), and its UV layout is written as a 2048 px PNG with that texture beside it: paint it, then put it on in Textures and looks	Ang napiling gusali ay nagiging kopya ng sarili nito na may isang texture (na-bake ang kasalukuyang itsura; ang iba pang katulad ay nananatili), at ang UV layout nito ay isinusulat bilang 2048 px PNG kasama ang texture na iyon: pinturahan, saka ilagay sa Mga texture at itsura
+Texture offset	Offset ng texture
+Where along its textures the spline starts: the markings, sleepers or kerb stones slide along it (OMSI counts it on along a linked road)	Kung saan sa mga texture nito nagsisimula ang spline: ang mga marka, sleeper o batong kurb ay dumudulas sa kahabaan nito (binibilang ito ng OMSI sa kahabaan ng nakakabit na kalsada)
+Spray it with the brush	I-spray gamit ang brush
+Paint it over the map with the mouse held down, scattered and turned at random (the Objects tool's spray brush)	Ipinta ito sa mapa habang nakapindot ang mouse, nakakalat at random na iniikot (ang spray brush ng kasangkapan ng Object)
+Add to the spray mix	Idagdag sa pinaghalong spray
+Shift+click more assets in the grid to spray a mix	Shift+click ng iba pang asset sa grid para mag-spray ng pinaghalo
+Play the program: the drawing and the signal heads on the map show each second of it	I-play ang program: ipinapakita ng guhit at ng mga signal head sa mapa ang bawat segundo nito
+Stop: the map shows the lights as the game runs them again	Itigil: ipinapakita muli ng mapa ang mga ilaw gaya ng pagpapatakbo ng laro
+Drag a ball of one of them: the matching balls of the others beside it come along, and splines lying side by side stay parallel	I-drag ang isang bola ng isa sa mga ito: sumasama ang katugmang mga bola ng mga nasa tabi, at nananatiling parallel ang mga spline na magkatabi
+Custom shape between them	Custom na hugis sa pagitan nila
+A custom shape filling the space between the selected splines (two kerbs, road edges), or what they close when they join round an outline. Its vertices, texture and Flip UV are then on the right	Custom na hugis na pumupuno sa puwang sa pagitan ng mga napiling spline (dalawang kurb, mga gilid ng kalsada), o ang isinasara nila kapag nagtatagpo sa isang guhit. Ang mga vertex, texture at Flip UV nito ay nasa kanan pagkatapos
+Place the map on the Earth first (Real place: satellite, terrain, OSM…)	Ilagay muna ang mapa sa Daigdig (Tunay na lugar: satellite, terrain, OSM…)
+Real place: satellite, terrain, OSM	Tunay na lugar: satellite, terrain, OSM
+Take out single-pixel spikes and pits	Alisin ang mga taluktok at butas na isang pixel
+A point of the data far above or below all the points round it (a building, a bridge or a hole the satellite saw) takes their height	Ang puntong malayong mas mataas o mas mababa kaysa sa lahat ng punto sa paligid (gusali, tulay o butas na nakita ng satellite) ay kinukuha ang taas ng mga iyon
+Lay lakes and rivers flat at their banks (OpenStreetMap)	Patagin ang mga lawa at ilog sa taas ng pampang (OpenStreetMap)
+The water areas of OpenStreetMap are fetched with the heights; the ground under each is laid flat at the height of its banks	Kinukuha ang mga lugar ng tubig ng OpenStreetMap kasama ang mga taas; ang lupa sa ilalim ng bawat isa ay pinapatag sa taas ng pampang nito
+Generate the map from OpenStreetMap (+ LiDAR)	Gawin ang mapa mula sa OpenStreetMap (+ LiDAR)
+Precise placement	Tumpak na paglalagay
+Map point	Punto ng mapa
+The middle of what is selected in the view	Gitna ng napili sa tanaw
+lies at	nasa
+latitude, longitude (paste from a web map)	latitud, longhitud (i-paste mula sa web map)
+Put it there	Ilagay doon
+The map moves so that this point lies at these coordinates; its turn and scale stay	Gumagalaw ang mapa para ang puntong ito ay mapunta sa mga koordinat na ito; nananatili ang ikot at scale nito
+Keep as point 1	Tandaan bilang punto 1
+Keep as point 2	Tandaan bilang punto 2
+Fit turn and scale to the two points	Iangkop ang ikot at scale sa dalawang punto
+scale	iskala
+The two points lie on one another	Nagtutumpang ang dalawang punto
+Move the map by	Ilipat ang mapa nang
+South	Timog
+West	Kanluran
+Metres on the ground to a metre of the map (1: true size)	Mga metro sa lupa sa isang metro ng mapa (1: tunay na laki)
+True size	Tunay na laki
+tiles show imagery made for an earlier placement.	mga tile ang nagpapakita ng larawang ginawa para sa naunang puwesto.
+Make it again	Gawin muli
+Bus	Bus
+Trolleybus	Troliybus
+Tram	Trambiya
+Monday	Lunes
+Tuesday	Martes
+Wednesday	Miyerkules
+Thursday	Huwebes
+Friday	Biyernes
+Saturday	Sabado
+Sunday	Linggo
+Reading the feed…	Binabasa ang feed…
+stops near the map	mga hintuan malapit sa mapa
+routes through it	mga rutang dumadaan dito
+Could not read the feed	Hindi mabasa ang feed
+A transit agency's GTFS timetable (a .zip): its stops put down at the roads of the map, its routes made lines with their trips, and its departures of a day the lines' tours. Build the roads first.	Talaorasan ng GTFS ng isang ahensiya (isang .zip): inilalagay ang mga hintuan nito sa mga kalsada ng mapa, ginagawang mga linya ang mga ruta kasama ang mga biyahe, at ang mga alis ng isang araw ay nagiging mga takbo ng mga linya. Gawin muna ang mga kalsada.
+The map does not lie on the Earth yet: place it in Real place (Map menu, I) first.	Wala pa sa Daigdig ang mapa: ilagay muna ito sa Tunay na lugar (menu ng Mapa, I).
+Open a GTFS zip…	Magbukas ng GTFS zip…
+A folder…	Isang folder…
+A GTFS feed unpacked into a folder	Feed ng GTFS na na-unpack sa isang folder
+Day	Araw
+The busiest weekday, every day	Ang pinakaabalang araw ng trabaho, araw-araw
+The weekday of the feed with the most trips; its tours run every day	Ang araw ng trabaho ng feed na may pinakamaraming biyahe; tumatakbo ang mga takbo nito araw-araw
+Weekdays, Saturday and Sunday	Mga araw ng trabaho, Sabado at Linggo
+The busiest of each, each with its own tours (Sunday's on holidays too)	Ang pinakaabala ng bawat uri, bawat isa ay may sariling mga takbo (ang sa Linggo ay sa mga pista rin)
+On a date	Sa isang petsa
+No such day in the feed's calendar	Walang ganoong araw sa kalendaryo ng feed
+Place stops at the nearest road	Ilagay ang mga hintuan sa pinakamalapit na kalsada
+Each stop at the kerb of the road beside it, on the side its buses go, as one placed by hand; a stop with no road within 25 m is left out. Off: each where the feed has it.	Bawat hintuan sa kurb ng kalsada sa tabi nito, sa panig na dinadaanan ng mga bus nito, gaya ng inilagay nang kamay; ang hintuang walang kalsada sa loob ng 25 m ay iniiwan. Naka-off: bawat isa kung saan ito sa feed.
+Leave out stops nearer the map's edge than	Iwan ang mga hintuang mas malapit sa gilid ng mapa kaysa
+Make lines, trips and tours	Gumawa ng mga linya, biyahe at takbo
+A line for each route, a trip for each way it goes through the map's stops (the way found along the roads), and the day's departures put into tours	Isang linya sa bawat ruta, isang biyahe sa bawat direksyong dumadaan sa mga hintuan ng mapa (hinahanap ang daan sa kahabaan ng mga kalsada), at inilalagay sa mga takbo ang mga alis ng araw
+Timetable from stop_times (exact)	Talaorasan mula sa stop_times (eksakto)
+Each departure at the feed's own time, the times at the stops too	Bawat alis sa sariling oras ng feed, pati ang mga oras sa mga hintuan
+By headway (first to last, evenly)	Ayon sa agwat (mula una hanggang huli, pantay-pantay)
+As many departures as the feed has, spread evenly from its first to its last	Kasing dami ng alis ng feed, pantay na nakakalat mula una hanggang huli
+Stop object	Object ng hintuan
+none in the catalogue	wala sa catalogue
+Stops on the map:	Mga hintuan sa mapa:
+off it	sa labas nito
+None of the chosen routes' stops on that day lie on the map	Walang hintuan ng mga napiling ruta sa araw na iyon ang nasa mapa
+A real place? Map > Real place: find it, load the satellite and the terrain, then Generate the map from OpenStreetMap (+ LiDAR) builds its roads, buildings, trees, water and stops.	Tunay na lugar? Mapa > Tunay na lugar: hanapin ito, i-load ang satellite at ang terrain, saka ang Gawin ang mapa mula sa OpenStreetMap (+ LiDAR) ay gagawa ng mga kalsada, gusali, puno, tubig at hintuan.
+The selection copied again and again, each copy a step on from the one before: the green ghosts show where they go	Ang seleksyon ay kinokopya nang paulit-ulit, bawat kopya ay isang hakbang mula sa nauna: ipinapakita ng mga berdeng multo kung saan sila pupunta
+From one copy to the next: east, north and up	Mula sa isang kopya hanggang sa susunod: silangan, hilaga at pataas
+Each copy turned this much more than the one before, round its own middle	Bawat kopya ay iniikot nang ganito karami kaysa sa nauna, sa paligid ng sarili nitong gitna
+Grow each	Palakihin ang bawat isa
+Each object copy this much bigger than the one before (scaled copies of its type are made, as the scale handles make them)	Bawat kopya ng object ay ganito kalaki kaysa sa nauna (ginagawa ang mga naka-scale na kopya ng uri nito, gaya ng ginagawa ng mga handle ng scale)
+The copies follow a road and turn as it does: the selected road (it is not copied), else the nearest one	Sinusundan ng mga kopya ang isang kalsada at umiikot kasabay nito: ang napiling kalsada (hindi ito kinokopya), kung wala ay ang pinakamalapit
+every 	bawat 
+selected	napili
+copies, one undo step	mga kopya, isang hakbang ng i-undo
+Make the copies	Gawin ang mga kopya
+Select what is to be copied	Piliin ang kokopyahin
+Made:	Nagawa:
+Each selected object turned, tilted, grown and moved by its own random amount, up to these (a wood, rocks, a car park that looks lived in)	Bawat napiling object ay iniikot, ikiniling, pinalaki at inilipat nang sarili nitong random na halaga, hanggang sa mga ito (isang gubat, mga bato, paradahan na mukhang ginagamit)
+Tilt	Ikiling
+From the smaller to the larger, 1 being as it is (scaled copies of its type are made)	Mula sa mas maliit hanggang mas malaki, ang 1 ay kung paano ito (ginagawa ang mga naka-scale na kopya ng uri nito)
+One undo step; again for another throw	Isang hakbang ng i-undo; ulitin para sa ibang resulta
+Select some objects	Pumili ng ilang object
+Randomized:	Na-randomize:
+Select what is to stay in sight first	Piliin muna ang dapat manatili sa paningin
+shows it all again	ipinapakita muli ang lahat
+Choose an object in the catalogue first	Pumili muna ng object sa catalogue
+Copies of the selection with an offset, a turn and a size step, or along a road	Mga kopya ng seleksyon na may offset, ikot at hakbang ng laki, o sa kahabaan ng kalsada
+Random turns, tilts, sizes and places for the selected objects	Mga random na ikot, pagkiling, laki at puwesto para sa mga napiling object
+Replace with the chosen asset	Palitan ng napiling asset
+The selected objects become the object chosen in the catalogue, where they stand and turned as they were	Ang mga napiling object ay nagiging object na napili sa catalogue, kung saan sila nakatayo at kung paano nakaiikot
+Not drawn and not picked until shown again; the map files are not changed	Hindi iginuguhit at hindi napipili hanggang ipakitang muli; hindi nagbabago ang mga file ng mapa
+Only the selection stays in sight (isolate it)	Ang seleksyon lang ang nananatili sa paningin (ihiwalay ito)
+Everything hidden is drawn again	Ang lahat ng nakatago ay iginuhit muli
+Hidden things	Mga nakatago
+Cordon	Hangganan
+A box on the map: outside it nothing is drawn or picked. Only the view; the map is saved whole	Isang kahon sa mapa: sa labas nito ay walang iginuguhit o napipili. Tanaw lang; buo ang sine-save na mapa
+Cordon on	Naka-on ang hangganan
+Draw a cordon box first	Gumuhit muna ng kahon ng hangganan
+Draw a cordon box	Gumuhit ng kahon ng hangganan
+Click two corners on the map, or drag from one to the other	I-click ang dalawang sulok sa mapa, o i-drag mula sa isa papunta sa isa
+The box round what is selected, 10 m more each way	Ang kahon sa paligid ng napili, dagdag na 10 m sa bawat panig
+Clear the cordon	Alisin ang hangganan
+The whole map in sight again	Ang buong mapa ay nasa paningin muli
+Click to show them all again	I-click para ipakitang muli ang lahat
+cordon	hangganan
+The view is cut down to the cordon box. Click to see the whole map (right-click: more)	Naputol ang tanaw hanggang sa kahon ng hangganan. I-click para makita ang buong mapa (kanang click: higit pa)
+The cordon is off. Click to cut the view down to its box again (right-click: more)	Naka-off ang hangganan. I-click para putulin muli ang tanaw hanggang sa kahon nito (kanang click: higit pa)
+A point cloud (LAS, LAZ, XYZ) or an elevation GeoTIFF laid on the map as its ground	Isang ulap ng mga punto (LAS, LAZ, XYZ) o GeoTIFF ng taas na inilatag sa mapa bilang lupa nito
+Road types…	Mga uri ng kalsada…
+The roads whose type does not fit what the LiDAR measured	Ang mga kalsada na hindi angkop ang uri sa sinukat ng LiDAR
+LiDAR point clouds or elevation rasters	Mga ulap ng punto ng LiDAR o mga raster ng taas
+Reading the files…	Binabasa ang mga file…
+By its coordinates on the map's place on the Earth	Ayon sa mga koordinat nito sa puwesto ng mapa sa Daigdig
+By its coordinates, moved by hand	Ayon sa mga koordinat nito, inilipat nang kamay
+Its middle on the view's middle	Ang gitna nito sa gitna ng tanaw
+Its coordinate system is not known: its middle goes on the view's middle	Hindi alam ang sistema ng koordinat nito: napupunta ang gitna nito sa gitna ng tanaw
+The map is not placed on the Earth (Real place): its middle goes on the view's middle	Hindi nakalagay ang mapa sa Daigdig (Tunay na lugar): napupunta ang gitna nito sa gitna ng tanaw
+The map has no tiles	Walang tile ang mapa
+no ground points fell on the map's tiles	walang puntong lupa ang nahulog sa mga tile ng mapa
+Gathering the points…	Tinitipon ang mga punto…
+The LiDAR import stopped	Huminto ang pag-import ng LiDAR
+The LiDAR could not be imported	Hindi ma-import ang LiDAR
+The LiDAR surface could not be kept with the map	Hindi maitabi ang ibabaw ng LiDAR kasama ng mapa
+The cloud covers none of the map's terrain	Hindi natatakpan ng ulap ang anumang terrain ng mapa
+LiDAR laid on	Nailatag ang LiDAR sa
+cells of ground	mga cell ng lupa
+Road types from LiDAR	Mga uri ng kalsada mula sa LiDAR
+Choose files…	Pumili ng mga file…
+Choose one or more files of one area. Classified clouds (ground = class 2) give the cleanest ground; LAZ is read as it is.	Pumili ng isa o higit pang file ng isang lugar. Ang mga nauring ulap (lupa = klase 2) ang nagbibigay ng pinakamalinis na lupa; binabasa ang LAZ nang kung ano ito.
+points/m²	mga punto/m²
+Coordinates	Mga koordinat
+No ground class: the lowest point of each cell is taken as the ground	Walang klase ng lupa: ang pinakamababang punto ng bawat cell ang kinukuha bilang lupa
+Classes	Mga klase
+Placement	Paglalagay
+By coordinates	Ayon sa mga koordinat
+Move by	Ilipat nang
+east 	silangan 
+north 	hilaga 
+Blend at the edges	Paghaluin sa mga gilid
+Heights	Mga taas
+The map's (base taken off)	Sa mapa (binawas ang base)
+The height the map's fetched terrain was lowered by (or an earlier LiDAR import's) is taken off, so the ground lies near 0 m	Binabawas ang taas na ibinaba sa kinuhang terrain ng mapa (o ng naunang import ng LiDAR), kaya malapit sa 0 m ang lupa
+Above the sea	Itaas ng dagat
+Raise by	Itaas nang
+Detail	Detalye
+Ground points only (class 2)	Mga punto ng lupa lang (klase 2)
+Roads and objects keep their heights: best done before building. The fine surface is kept with the map for the road types' fit.	Nanatili ang taas ng mga kalsada at object: mas mainam bago magtayo. Ang pinong ibabaw ay itinabi kasama ng mapa para sa pagkakatugma ng mga uri ng kalsada.
+Measured:	Nasukat:
+Few kerbs found: the edges are read from the asphalt	Kakaunting kurb ang nakita: binasa ang mga gilid mula sa aspalto
+Recommended:	Inirerekomenda:
+The road's type fits	Angkop ang uri ng kalsada
+▾ other fits	▾ iba pang angkop
+ · now	 · ngayon
+The map has no LiDAR yet: Terrain tool > Import LiDAR…	Wala pang LiDAR ang mapa: kasangkapan ng Terrain > I-import ang LiDAR…
+Look at every road	Tingnan ang bawat kalsada
+Apply all	Ilapat lahat
+Roads given another type:	Mga kalsadang binigyan ng ibang uri:
+Each road read across every 3 m: kerbs, the asphalt's width and the footways, compared with the road types of the catalogue	Binabasa ang bawat kalsada kada 3 m: mga kurb, lapad ng aspalto at mga bangketa, ikinumpara sa mga uri ng kalsada ng catalogue
+Every road the LiDAR covers has a type that fits	Bawat kalsadang natatakpan ng LiDAR ay may angkop na uri
+Measured	Nasukat
+Recommended	Inirerekomenda
+Download OSM for the map's area	I-download ang OSM para sa lugar ng mapa
+Find the map's place above first	Hanapin muna sa itaas ang puwesto ng mapa
+Open a file (.osm, .json)…	Magbukas ng file (.osm, .json)…
+areas	mga lugar
+the map's surface is used (heights of ground, buildings and trees)	ginagamit ang ibabaw ng mapa (mga taas ng lupa, mga gusali at mga puno)
+LiDAR: none for this map (Map → LiDAR… imports it); OSM alone is used	LiDAR: wala para sa mapang ito (Mapa → LiDAR… ang nag-i-import); OSM lang ang ginagamit
+Reading the installation's models	Binabasa ang mga model ng installation
+building models	mga model ng gusali
+tree models	mga model ng puno
+street furniture models	mga model ng muwebles sa kalye
+ground textures	mga texture ng lupa
+asphalt found	may nakitang aspalto
+no asphalt texture	walang texture ng aspalto
+A street lamp model was found	May nakitang model ng ilaw sa kalsada
+No street lamp model: openMapper's own lamp is made	Walang model ng ilaw sa kalsada: ginagawa ang sariling ilaw ng openMapper
+What to make	Ang gagawin
+Roads and junctions	Mga kalsada at junction
+Footpaths and cycleways	Mga daanan at mga cycleway
+Zebra crossings at junctions	Mga tawiran ng zebra sa mga junction
+Street lamps	Mga ilaw sa kalsada
+Along every street at its kerb, both sides of wide and divided ones; OSM's own lamps where a street has them. Without a lamp model in the installation, openMapper's own lamp that lights up at night	Sa kahabaan ng bawat kalye sa kurb nito, magkabilang panig ng malalapad at may hati; ang sariling mga ilaw ng OSM kung saan mayroon ang kalye. Kapag walang model ng ilaw sa installation, ang sariling ilaw ng openMapper na lumiliwanag sa gabi
+Benches, bins, hydrants, bollards, post boxes	Mga bangko, basurahan, hydrant, bollard, post box
+Where OSM has them, turned to the street; each with a fitting model of the installation	Kung saan mayroon ang OSM, nakaharap sa kalye; bawat isa ay may angkop na model ng installation
+Fences and walls	Mga bakod at pader
+Where OSM draws them, with the installation's fence and wall splines; cut where they would cross a road	Kung saan iginuhit ng OSM, gamit ang mga spline ng bakod at pader ng installation; pinuputol kung saan tatawid sila ng kalsada
+Bus and tram stops	Mga hintuan ng bus at tram
+Buildings from OSM footprints (with their parts)	Mga gusali mula sa mga bakas ng OSM (kasama ang mga bahagi)
+Make 3D buildings (heights, roof shapes)	Gumawa ng mga 3D na gusali (mga taas, mga hugis ng bubong)
+library models where they fit	mga model ng library kung saan kasya
+0: every building made from its footprint. Higher: a model of the installation is put where its size fits the footprint this well	0: bawat gusali ay ginawa mula sa bakas nito. Mas mataas: inilalagay ang model ng installation kung saan ang laki nito ay kasya sa bakas nang ganito
+Woods, parks, tree rows, hedges	Mga gubat, parke, hanay ng puno, mga bakod na halaman
+trees a hectare in woods	mga puno sa isang ektarya sa gubat
+Where LiDAR does not show the crowns themselves	Kung saan hindi ipinapakita ng LiDAR ang mga korona mismo
+Trees along residential streets	Mga puno sa kahabaan ng mga kalye sa tirahan
+In the verge behind the sidewalk, where there is room before the houses	Sa berm sa likod ng bangketa, kung saan may puwang bago ang mga bahay
+Paint the ground by land use	Ipinta ang lupa ayon sa gamit ng lupa
+Grass in parks and lawns, forest floor in woods, fields, sand, gravel by railways: with the installation's ground textures, each on its own layer	Damo sa mga parke at damuhan, sahig ng gubat sa mga gubat, mga bukid, buhangin, graba sa tabi ng riles: gamit ang mga texture ng lupa ng installation, bawat isa sa sariling layer
+The map has no LiDAR surface (Map → LiDAR…)	Walang ibabaw na LiDAR ang mapa (Mapa → LiDAR…)
+Left-hand traffic	Trapik sa kaliwa
+Variation 	Varyasyon 
+The same variation gives the same map every time; another one picks other models and turns	Ang parehong varyasyon ay nagbibigay ng parehong mapa sa bawat pagkakataon; ang iba ay pumipili ng ibang mga model at ikot
+Plan, then generate	Magplano, saka gumawa
+Work out the plan	Buuin ang plano
+How it was read	Paano ito binasa
+Generate (one undo step)	Gawin (isang hakbang ng i-undo)
+Import roads by hand instead (types per road class, bus lines)…	Sa halip ay i-import nang kamay ang mga kalsada (mga uri ayon sa klase ng kalsada, mga linya ng bus)…
+Download failed:	Nabigo ang pag-download:
+The plan could not be made (see the log)	Hindi nagawa ang plano (tingnan ang log)
+LiDAR	LiDAR
+Load the terrain heights first (Real place): the roads follow the ground as it is when they are built.	I-load muna ang mga taas ng terrain (Tunay na lugar): sinusundan ng mga kalsada ang lupa kung ano ito nang itinatayo.
+Objects only	Mga object lang
+Splines	Mga spline
+Roads and splines only	Mga kalsada at spline lang
+hidden	nakatago
+Show all	Ipakita lahat
+Selection sets	Mga set ng seleksyon
+Save the selection as a set	I-save ang seleksyon bilang set
+Kept until the map is closed: a click selects it again (Shift: adds it). Unlike a group, its things are picked one by one as before	Itinatago hanggang isara ang mapa: pinipili itong muli ng isang click (Shift: idinadagdag). Hindi gaya ng grupo, isa-isa pa ring napipili ang mga bagay nito gaya ng dati
+Select something first	Pumili muna ng isang bagay
+Select it again (Shift: add it to the selection)	Piliin muli (Shift: idagdag sa seleksyon)
+Forget this set	Kalimutan ang set na ito
+Saved as	Na-save bilang
+Hidden: click to show it	Nakatago: i-click para ipakita
+Partly hidden: click to hide all of it	Bahagyang nakatago: i-click para itago ang lahat
+Click to hide it in the view (the map files are not changed)	I-click para itago sa tanaw (hindi nagbabago ang mga file ng mapa)
+Hide or show it	Itago o ipakita
+Hide or show all of them	Itago o ipakita ang lahat
+Replace the selection with the chosen asset	Palitan ang seleksyon ng napiling asset
+Custom shape: draw on the map	Custom na hugis: gumuhit sa mapa
+Custom shape from the selected splines	Custom na hugis mula sa mga napiling spline
+Generate the map from OpenStreetMap…	Gawin ang mapa mula sa OpenStreetMap…
+Import GTFS…	I-import ang GTFS…
+Cordon on / off	Hangganan naka-on / naka-off
+Suggest types for all roads from LiDAR	Magmungkahi ng mga uri para sa lahat ng kalsada mula sa LiDAR
+Original	Orihinal
+look:	itsura:
+Looks — click one to put it on	Mga itsura — i-click ang isa para ilagay
+Put on:	Ilagay sa:
+all of this kind on the map	lahat ng ganitong uri sa mapa
+Every object on the map of the same file as the selected ones	Bawat object sa mapa na kapareho ng file ng mga napili
+Select the objects to put the look on first	Piliin muna ang mga object na lalagyan ng itsura
+This object has no textures to change.	Walang texture na papalitan ang object na ito.
+Before	Bago
+After	Pagkatapos
+Another picture…	Ibang larawan…
+Put a picture of your own in its place (or drop one onto this window): it is made the original's size	Maglagay ng sarili mong larawan sa lugar nito (o mag-drop ng isa sa window na ito): ginagawa itong laki ng orihinal
+Own picture off	Patayin ang sariling larawan
+Hue	Kulay
+Saturation	Saturasyon
+Brightness	Liwanag
+Contrast	Kontraste
+Laid over the picture, its light and dark kept: a white sign takes the colour, its black letters stay black	Inilalatag sa larawan, nananatili ang liwanag at dilim nito: kumukuha ng kulay ang puting karatula, nananatiling itim ang mga itim na titik
+left–right	kaliwa–kanan
+up–down	itaas–ibaba
+As the original	Gaya ng orihinal
+New look:	Bagong itsura:
+The pictures as changed here saved as a look of their own (the original is not touched) and put on the objects chosen above	Ang mga larawang binago rito ay sine-save bilang sariling itsura (hindi ginagalaw ang orihinal) at inilalagay sa mga object na napili sa itaas
+Save as new look	I-save bilang bagong itsura
+A look of that name is there already	May itsura na ng pangalang iyon
+Look saved:	Na-save ang itsura:
+Every object wearing this look changes with it	Nagbabago kasama nito ang bawat object na may itsurang ito
+Save into	I-save sa
+Delete look	Burahin ang itsura
+The objects wearing it go back to the original	Bumabalik sa orihinal ang mga object na may suot nito
+Delete its files?	Burahin ang mga file nito?
+The original stays as it is: changes are saved as a look of its own.	Nanatili ang orihinal: ang mga pagbabago ay sine-save bilang sariling itsura.
+Custom shapes	Mga custom na hugis
+A surface of your own (a square, a platform, a pavement, an island): click its outline on the map, or pick roads or kerbs first and make it between them. Its vertices, texture, Flip UV and Fit To Mesh are on the right once it is made	Sarili mong ibabaw (isang plaza, isang platform, isang bangketa, isang isla): i-click ang guhit nito sa mapa, o pumili muna ng mga kalsada o kurb at gawin ito sa pagitan nila. Ang mga vertex, texture, Flip UV at Fit To Mesh nito ay nasa kanan kapag nagawa na
+Click the hole's vertices inside the shape, one after another round it	I-click ang mga vertex ng butas sa loob ng hugis, isa-isa sa paligid nito
+Click the shape's vertices on the ground or a road, one after another round it	I-click ang mga vertex ng hugis sa lupa o sa isang kalsada, isa-isa sa paligid nito
+The first vertex clicked again, or Enter, closes the outline. A right click, Esc or Backspace takes the last vertex back	Ang unang vertex na na-click muli, o ang Enter, ay nagsasara ng guhit. Ang kanang click, Esc o Backspace ay ibinabalik ang huling vertex
+Vertices:	Mga vertex:
+Close the outline (Enter)	Isara ang guhit (Enter)
+Last vertex back (Esc)	Ibalik ang huling vertex (Esc)
+Stop drawing: no shape is made	Itigil ang pagguhit: walang hugis na nagagawa
+Then: drag its vertices, Ctrl+click on an edge adds one, Tab when done. Its texture, Flip UV and Fit To Mesh are in the properties on the right	Pagkatapos: i-drag ang mga vertex nito, ang Ctrl+click sa isang gilid ay nagdadagdag ng isa, Tab kapag tapos na. Ang texture, Flip UV at Fit To Mesh ay nasa mga property sa kanan
+Flip U	Flip U
+Flip the texture left to right (mirror along U); again to put it back	Baligtarin ang texture mula kaliwa pakanan (salamin sa kahabaan ng U); ulitin para ibalik
+Flip V	Flip V
+Flip the texture top to bottom (mirror along V); again to put it back	Baligtarin ang texture mula itaas pababa (salamin sa kahabaan ng V); ulitin para ibalik
+Place the map on the Earth first (Map > Real place)	Ilagay muna ang mapa sa Daigdig (Mapa > Tunay na lugar)

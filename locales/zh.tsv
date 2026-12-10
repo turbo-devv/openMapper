@@ -5505,3 +5505,467 @@ Place buildings and trees with Objects	用“物体”放置建筑和树木
 Add a start point and bus stops with Game logic	用“游戏逻辑”添加起点和公交站
 Drive it in openOMSI with Test drive	用“试驾”在 openOMSI 中驾驶
 What you build follows the ground: roads, paths and tracks take its height (off: they run level from where they start)	新建内容贴合地面：道路、路径和轨道采用地面高度（关闭：从起点起保持水平）
+Connect these two paths	接上这两条路径
+Select one path, then the other with Shift+click	请先选择一条路径，再按 Shift+点击另一条
+A new spline is laid between a free path of each, so those paths meet. The splines themselves are not linked. This is not J	两个空着的末端之间会加一段新 Spline，让两边的路径接上。两边的 Spline 不会连在一起。这不是 J
+These two have no path	这两条没有路径
+UV layout of the building	建筑物的 UV 展开
+Export the building	导出建筑物
+Files written:	已写入文件：
+the selected building is now a copy of its own to paint (Textures and looks puts the painted picture on)	选择的建筑物现已是一份可供上色的副本（在「纹理与外观」应用画好的图）
+The building could not be exported	无法导出建筑物
+Select an object to change its textures	选择物体以更改其纹理
+Look put on:	已应用外观：
+Look deleted; back to the original:	已删除外观，恢复原样：
+The look could not be deleted	无法删除外观
+Export tiles	导出图块
+This object has no openMapper source	此物体没有 openMapper 源文件
+painted	已上色
+Hide the selection	隐藏选择项目
+Hide everything else (isolate the selection)	隐藏其余一切（只留选择项目）
+Show everything hidden	显示所有隐藏项目
+Paste special: copies with an offset, turn and size step…	特殊粘贴：带位移、旋转与尺寸步进的副本…
+Hide everything else	隐藏其余一切
+Paste special…	特殊粘贴…
+Randomize…	随机化…
+Cordon to the selection	以选择范围作隔离框
+Cordon off: the whole map	取消隔离框：整张地图
+Paths through this junction…	经过此路口的路径…
+Textures and looks…	纹理与外观…
+Export the building (OBJ)…	导出建筑物（OBJ）…
+UV layout to paint…	UV 展开以供上色…
+Export as OBJ or .x…	导出为 OBJ 或 .x…
+Back as last saved	恢复至上次保存
+Only the selection stays in sight, as Hammer's isolate; the map files are not changed	画面上只留下选择项目，如同 Hammer 的隔离；地图档不会改动
+Everything hidden is drawn again (and selected, when it is a handful)	所有隐藏项目会再画出来（若数量不多，并会一并选择）
+Copies of the selection with an offset, a turn and a size step, or along a road; one undo step	选择项目的副本，带位移、旋转与尺寸步进，或沿道路排列；一个复原步骤
+Each selected object turned, tilted, grown and moved by its own random amount	每个选择的物体各自随机旋转、倾斜、放大并移动
+Outside a box round the selection nothing is drawn or picked; only the view, the map is saved whole	选择范围四周的方框以外什么都不画、也不能点击；只影响查看，地图仍会完整保存
+The cordon box goes: everything is drawn again	隔离框会消失：一切再显示出来
+Its looks (texture variants) side by side; one click puts one on, or change a picture of it	它的外观（纹理变体）并排显示；按一下即可应用，或更换其中一张图
+The made building as a Wavefront OBJ with its textures (PNG)	做好的建筑物，连同纹理（PNG）存成 Wavefront OBJ
+This building becomes a copy of its own with one texture; its UV layout (2048 px PNG) and that texture are written to paint on	此建筑物会变成只有一张纹理的副本；其 UV 展开（2048 px PNG）与该纹理会写出以供上色
+The tile's ground, roads and objects written as an OBJ or DirectX .x model	图块的地面、道路与物体会写成 OBJ 或 DirectX .x 模型
+This tile alone read again from the saved map: its changes since go, the other tiles keep theirs (Undo brings them back)	只把这个图块从已保存的地图重新读入：此后的改动会消失，其他图块保持不变（复原可找回）
+No changes since it was saved	自上次保存后没有改动
+Visibility	可见性
+Hide it, hide everything else, lock it, cut the view down to it	隐藏它、隐藏其余、锁定它、把查看裁到它
+The view is cut down to the cordon; the status bar turns it off	查看已裁到隔离框；状态栏可把它关掉
+No road within 60 m to put the copies along	60 公尺内没有道路可沿路放置副本
+No copies to make	没有要做的副本
+Paste special	特殊粘贴
+Randomize	随机化
+Cordon: click one corner on the map, then the other (or drag); Esc calls it off	隔离框：在地图上按一个角，再按另一个角（或拖曳）；Esc 取消
+The cordon box is too small	隔离框太小
+Set	组
+Stops placed:	已放置车站：
+already there:	已经存在：
+no road near:	附近没有道路：
+off the map:	在地图外：
+trips:	班次：
+found their way:	已找到路线：
+tours:	出车：
+departures:	开出：
+Stops from GTFS	来自 GTFS 的车站
+Import GTFS	导入 GTFS
+Lines from GTFS	来自 GTFS 的路线
+not given	未提供
+latitude / longitude	纬度 / 经度
+not supported: placed at the view	不支持：放在查看中心
+never classified	从未分类
+unclassified	未分类
+low vegetation	低植被
+medium vegetation	中植被
+high vegetation	高植被
+building	建筑物
+noise	杂讯
+rail	路轨
+road surface	路面
+bridge deck	桥面
+high noise	高杂讯
+class	类别
+the cloud cannot be placed on the map	点云无法放到地图上
+the cloud is empty	点云是空的
+the cloud lies outside the map's tiles	点云落在地图图块之外
+Import LiDAR	导入 LiDAR
+Road type from LiDAR	依 LiDAR 判断道路类型
+street lamps	街灯
+benches	长椅
+bins	垃圾桶
+hydrants	消防栓
+bollards	护柱
+post boxes	邮筒
+bicycle stands	单车架
+fields	田地
+grass	草地
+forest floor	林床
+sand	沙
+gravel	碎石
+Ground from LiDAR	依 LiDAR 创建地形
+No asphalt texture was found in the installation's Texture folder: roads were left out	安装目录的 Texture 文件夹找不到沥青纹理：道路未创建
+No track spline in the catalogue: rails and tram tracks were left out	目录里没有路轨 spline：铁路与电车轨未创建
+Map generator: objects	地图产生器：物体
+Map generator	地图产生器
+Ground layer for the map generator	地图产生器用的地面图层
+Ground by land use	按土地用途画地面
+roads	道路
+divided	有分隔带
+made	创建中
+water areas	水域
+crossings	行人穿越
+fences and walls	围栏与墙壁
+ground areas painted	已上色的地面区块
+Vegetation	植被
+Street lamps, furniture and street trees	街灯、街道家具与行道树
+Plan ready	计划已就绪
+Roads:	道路：
+lamps and furniture:	街灯与家具：
+fences and walls:	围栏与墙壁：
+tracks:	路轨：
+buildings made:	已产生的建筑物：
+ground painted by land use	地面已按土地用途上色
+streets	街道
+divided (two carriageways made one)	有分隔带（两条行车道做成一条路）
+lanes from tags	由标签取得的车道
+measured on LiDAR	以 LiDAR 量得
+Slip roads merging:	汇流的匝道：
+[switch] but no path sets the points ([switchdir])	有 [switch]，但没有路径设置道岔位置（[switchdir]）
+[switchdir] on path	路径上的 [switchdir]
+that is no track	那不是路轨
+only one path sets the points: the train cannot be sent the other way	只有一条路径设置道岔：列车不能改走另一边
+every [switchdir] is	所有 [switchdir] 都是
+the points never change	道岔永远不会扳动
+the paths that set the points do not part at one point	设置道岔的路径并非由同一点分开
+tracks go on, no switch sets which	路轨继续分开，却没有道岔决定走哪边
+Tracks ending in the open	在空处终止的路轨
+Switch branches leading nowhere	通往无处的道岔分支
+Switches whose data cannot work	数据无法运作的道岔
+Tracks parting without a switch	没有道岔的路轨分岔
+A track ends here joined to no other (the ends must meet within 1.5 m, running on within 40°), away from the edge of the map and from any buffer stop: a tram or train runs off its end. Join it to the track it should run on into, or put a buffer stop there.	路轨在这里终止，没有接到其他路轨（两端须在 1.5 公尺内相接，行进方向夹角在 40° 以内），而且离地图边缘和止冲挡都远：电车或列车会冲出路轨末端。请把它接到应继续行驶的路轨，或在该处放置止冲挡。
+A branch of a switch object leads on to no track: a train sent that way runs off its end. Lay a track from the branch, or draw the track off another one so that openMapper lays the switch.	道岔物体的一条分支没有接到任何路轨：列车被送到那边会冲出末端。请由该分支铺设路轨，或从另一条路轨岔出，让 openMapper 自行放置道岔。
+A switch object's file is not right: its paths set the points ([switchdir] after a [path]) so that the game cannot send a train both ways. It needs at least two tracks parting at its toe, each with its own [switchdir] within the [switch]'s positions. Use another switch, or put the file right.	道岔物体的文件不正确：它的路径设置道岔位置（[path] 之后的 [switchdir]），使游戏无法把列车送往两边。至少要有两条由岔尖分开的路轨，各自带有落在 [switch] 位置范围内的 [switchdir]。请改用其他道岔，或修正该文件。
+Two or more tracks go on from the end of one, and no switch object stands there to set which: trams and trains cannot be sent one way or the other. Draw the branch off the track with the Tracks tool (it lays a switch), or put a switch object there and join the tracks to it.	一条路轨的末端分出两条或更多路轨，却没有道岔物体决定走哪边：电车和列车无法被送往其中一边。请用路轨工具由该路轨岔出分支（它会放置道岔），或在该处放一道岔物体并把路轨接上去。
+Tile back as saved	图块恢复至已保存
+The tile has no saved file to go back to	此图块没有可恢复的已保存文件
+Tile back as saved:	图块恢复至已保存：
+Tools (the left bar)	工具（左侧列）
+Toolbox of presets…	预设组合…
+Save the selection as a preset…	把选择项目存成预设…
+Editors	编辑器
+Paths through a junction object…	经过路口物体的路径…
+The top bar	顶端列
+From the real world	来自真实世界
+Real place: satellite, terrain, OSM…	真实地点：卫星、地形、OSM…
+Import LiDAR…	导入 LiDAR…
+This map	此地图
+Check and fix	检查并修正
+Road types from LiDAR…	依 LiDAR 判断道路类型…
+Drive it	驾驶
+Transit	公共交通
+Import GTFS (stops, lines, timetable)…	导入 GTFS（车站、路线、时刻表）…
+On the road	在道路上
+Draw custom shape	绘制自订形状
+Primitives and lamps	基本形与灯具
+Export tiles as OBJ or DirectX .x…	把图块导出为 OBJ 或 DirectX .x…
+Click a tile, Shift+click to add more. Writes the ground and every object, road and row of objects on those tiles into one OBJ for Blender, or one DirectX .x (choose the type in the file dialog).	按一下图块，Shift+点击可再加。会把这些图块的地面，以及每个物体、道路和物体列，写进一个给 Blender 的 OBJ，或一个 DirectX .x（在存盘对话框选择类型）。
+Spray brush: paint trees or any objects	喷洒笔刷：用树木或任何物体来画
+Change the object's pictures or put on another look of it: one model, as many looks as you like, for one object or every one of its kind	更换物体的图片，或应用它的另一个外观：一个模型可以有任意多个外观，用于一个物体或每一个同类物体
+Export OBJ…	导出 OBJ…
+The building as a Wavefront OBJ with its textures (PNG)	建筑物连同纹理（PNG）存成 Wavefront OBJ
+UV layout…	UV 展开…
+The selected building becomes a copy of its own with one texture (its look baked in; the others of its kind stay as they are), and its UV layout is written as a 2048 px PNG with that texture beside it: paint it, then put it on in Textures and looks	选择的建筑物会变成只有一张纹理的副本（已烘入目前外观；其他同类物体维持原样），并把 UV 展开写成 2048 px PNG，旁边附上该纹理：上色后，再到「纹理与外观」应用
+Texture offset	纹理偏移
+Where along its textures the spline starts: the markings, sleepers or kerb stones slide along it (OMSI counts it on along a linked road)	spline 由纹理的哪个位置开始：标线、枕木或路缘石会沿它滑动（OMSI 会沿着相连的道路继续计算）
+Spray it with the brush	用笔刷喷洒
+Paint it over the map with the mouse held down, scattered and turned at random (the Objects tool's spray brush)	按住鼠标在地图上画它，随机散开并旋转（物体工具的喷洒笔刷）
+Add to the spray mix	加入喷洒混合
+Shift+click more assets in the grid to spray a mix	在格线里 Shift+点击更多素材，以混合喷洒
+Play the program: the drawing and the signal heads on the map show each second of it	播放程序：地图上的图和号志灯会显示每一秒
+Stop: the map shows the lights as the game runs them again	停止：地图再次显示游戏实际运行的灯号
+Drag a ball of one of them: the matching balls of the others beside it come along, and splines lying side by side stay parallel	拖曳其中一个的控制球：旁边其他 spline 的对应控制球会跟着走，并排的 spline 保持平行
+Custom shape between them	在它们之间做自订形状
+A custom shape filling the space between the selected splines (two kerbs, road edges), or what they close when they join round an outline. Its vertices, texture and Flip UV are then on the right	用自订形状填满所选 spline 之间的空间（两条路缘、道路边缘），或在它们围成轮廓时填满封闭的范围。完成后，顶点、纹理和 Flip UV 在右侧
+Place the map on the Earth first (Real place: satellite, terrain, OSM…)	请先把地图放到地球上（真实地点：卫星、地形、OSM…）
+Real place: satellite, terrain, OSM	真实地点：卫星、地形、OSM
+Take out single-pixel spikes and pits	去掉单点的尖峰和凹坑
+A point of the data far above or below all the points round it (a building, a bridge or a hole the satellite saw) takes their height	数据里远高于或远低于四周所有点的一点（卫星看到的建筑物、桥梁或坑洞）会改用四周的高度
+Lay lakes and rivers flat at their banks (OpenStreetMap)	把湖泊和河流按河岸铺平（OpenStreetMap）
+The water areas of OpenStreetMap are fetched with the heights; the ground under each is laid flat at the height of its banks	会连同高度一并取得 OpenStreetMap 的水域；每块水域下的地面会按其河岸高度铺平
+Generate the map from OpenStreetMap (+ LiDAR)	由 OpenStreetMap（+ LiDAR）产生地图
+Precise placement	精确放置
+Map point	地图点
+The middle of what is selected in the view	查看中所选内容的中心
+lies at	位于
+latitude, longitude (paste from a web map)	纬度、经度（由网络地图粘贴）
+Put it there	放到那里
+The map moves so that this point lies at these coordinates; its turn and scale stay	地图会移动，使这一点落在这些座标上；旋转和比例维持不变
+Keep as point 1	记为点 1
+Keep as point 2	记为点 2
+Fit turn and scale to the two points	用两点配合旋转和比例
+scale	比例
+The two points lie on one another	这两点重合了
+Move the map by	移动地图
+South	南
+West	西
+Metres on the ground to a metre of the map (1: true size)	地面多少公尺对应地图一公尺（1：真实大小）
+True size	真实大小
+tiles show imagery made for an earlier placement.	个图块显示的是较早一次放置时制作的影像。
+Make it again	重新制作
+Bus	巴士
+Trolleybus	无轨电车
+Tram	电车
+Monday	星期一
+Tuesday	星期二
+Wednesday	星期三
+Thursday	星期四
+Friday	星期五
+Saturday	星期六
+Sunday	星期日
+Reading the feed…	正在读取数据…
+stops near the map	地图附近的车站
+routes through it	经过此地的路线
+Could not read the feed	无法读取数据
+A transit agency's GTFS timetable (a .zip): its stops put down at the roads of the map, its routes made lines with their trips, and its departures of a day the lines' tours. Build the roads first.	运输业者的 GTFS 时刻表（.zip）：车站会放在地图的道路旁，路线会变成带班次的路线，当天的开出则成为路线的出车。请先创建道路。
+The map does not lie on the Earth yet: place it in Real place (Map menu, I) first.	地图尚未放在地球上：请先在「真实地点」（地图菜单，I）放置。
+Open a GTFS zip…	打开 GTFS zip…
+A folder…	文件夹…
+A GTFS feed unpacked into a folder	已解压到文件夹的 GTFS
+Day	日
+The busiest weekday, every day	最繁忙的平日，应用到每一天
+The weekday of the feed with the most trips; its tours run every day	数据中班次最多的平日；其出车每天运行
+Weekdays, Saturday and Sunday	平日、星期六和星期日
+The busiest of each, each with its own tours (Sunday's on holidays too)	每一种最繁忙的一天，各自有自己的出车（星期日的也用于假日）
+On a date	在指定日期
+No such day in the feed's calendar	数据的日历中没有这一天
+Place stops at the nearest road	把车站放到最近的道路
+Each stop at the kerb of the road beside it, on the side its buses go, as one placed by hand; a stop with no road within 25 m is left out. Off: each where the feed has it.	每个车站放在旁边道路的路缘、其巴士行驶的一侧，如同手动放置；25 公尺内没有道路的车站会略过。关闭时：放在数据所给的位置。
+Leave out stops nearer the map's edge than	略过比这更靠近地图边缘的车站
+Make lines, trips and tours	创建路线、班次和出车
+A line for each route, a trip for each way it goes through the map's stops (the way found along the roads), and the day's departures put into tours	每条路线一条线，每个穿过地图车站的走向一个班次（沿道路自行找出路径），当天的开出则编入出车
+Timetable from stop_times (exact)	由 stop_times 取得时刻表（精确）
+Each departure at the feed's own time, the times at the stops too	每次开出用数据自己的时间，车站时刻也是
+By headway (first to last, evenly)	按班距（由第一班到最后一班，均匀分布）
+As many departures as the feed has, spread evenly from its first to its last	开出次数与数据相同，由第一班到最后一班均匀分布
+Stop object	车站物体
+none in the catalogue	目录中没有
+Stops on the map:	地图上的车站：
+off it	在地图外
+None of the chosen routes' stops on that day lie on the map	所选路线在这一天没有任何车站落在地图上
+A real place? Map > Real place: find it, load the satellite and the terrain, then Generate the map from OpenStreetMap (+ LiDAR) builds its roads, buildings, trees, water and stops.	要做真实地点吗？「地图 > 真实地点」：找到它，加载卫星和地形，然后「由 OpenStreetMap（+ LiDAR）产生地图」会创建道路、建筑物、树木、水域和车站。
+The selection copied again and again, each copy a step on from the one before: the green ghosts show where they go	选择项目一再拷贝，每个副本比前一个再进一步：绿色虚影显示它们会放在哪里
+From one copy to the next: east, north and up	由一个副本到下一个：东、北和向上
+Each copy turned this much more than the one before, round its own middle	每个副本比前一个再转这么多，绕着自己的中心
+Grow each	每个的放大
+Each object copy this much bigger than the one before (scaled copies of its type are made, as the scale handles make them)	每个物体副本比前一个大这么多（会做成该类型的缩放副本，如同缩放控制点）
+The copies follow a road and turn as it does: the selected road (it is not copied), else the nearest one	副本沿着道路走，并跟着道路转向：所选的道路（它本身不会被拷贝），否则用最近的一条
+every 	每 
+selected	已选择
+copies, one undo step	个副本，一个复原步骤
+Make the copies	制作副本
+Select what is to be copied	请选择要拷贝的内容
+Made:	已制作：
+Each selected object turned, tilted, grown and moved by its own random amount, up to these (a wood, rocks, a car park that looks lived in)	每个选择的物体在这些限度内各自随机旋转、倾斜、放大并移动（树林、石块、看起来有人使用的停车场）
+Tilt	倾斜
+From the smaller to the larger, 1 being as it is (scaled copies of its type are made)	由较小到较大，1 表示维持原样（会做成该类型的缩放副本）
+One undo step; again for another throw	一个复原步骤；再做一次是另一次随机
+Select some objects	请选择一些物体
+Randomized:	已随机化：
+Select what is to stay in sight first	请先选择要留在画面上的内容
+shows it all again	会把一切再显示出来
+Choose an object in the catalogue first	请先在目录中选择一个物体
+Copies of the selection with an offset, a turn and a size step, or along a road	选择项目的副本，带位移、旋转与尺寸步进，或沿道路排列
+Random turns, tilts, sizes and places for the selected objects	选择物体的随机旋转、倾斜、大小和位置
+Replace with the chosen asset	用所选素材取代
+The selected objects become the object chosen in the catalogue, where they stand and turned as they were	选择的物体会变成目录中所选的物体，位置和旋转维持原样
+Not drawn and not picked until shown again; the map files are not changed	在再次显示之前不画出来也不能点击；地图档不会改动
+Only the selection stays in sight (isolate it)	画面上只留下选择项目（隔离它）
+Everything hidden is drawn again	所有隐藏项目会再画出来
+Hidden things	隐藏的东西
+Cordon	隔离框
+A box on the map: outside it nothing is drawn or picked. Only the view; the map is saved whole	地图上的一个方框：框外什么都不画、也不能点击。只影响查看；地图仍会完整保存
+Cordon on	隔离框打开
+Draw a cordon box first	请先画一个隔离框
+Draw a cordon box	画隔离框
+Click two corners on the map, or drag from one to the other	在地图上按两个角，或由一个角拖到另一个角
+The box round what is selected, 10 m more each way	所选内容四周的方框，每边再多 10 公尺
+Clear the cordon	清除隔离框
+The whole map in sight again	整张地图再次出现在画面中
+Click to show them all again	按一下即可全部再显示
+cordon	隔离框
+The view is cut down to the cordon box. Click to see the whole map (right-click: more)	查看已裁到隔离框。按一下可看整张地图（右键：更多）
+The cordon is off. Click to cut the view down to its box again (right-click: more)	隔离框已关闭。按一下可再把查看裁到它的方框（右键：更多）
+A point cloud (LAS, LAZ, XYZ) or an elevation GeoTIFF laid on the map as its ground	点云（LAS、LAZ、XYZ）或高程 GeoTIFF，铺到地图上作为地形
+Road types…	道路类型…
+The roads whose type does not fit what the LiDAR measured	类型与 LiDAR 所量不符的道路
+LiDAR point clouds or elevation rasters	LiDAR 点云或高程栅格
+Reading the files…	正在读取文件…
+By its coordinates on the map's place on the Earth	按其在地图于地球上位置的座标
+By its coordinates, moved by hand	按其座标，再手动移动
+Its middle on the view's middle	点云中心放在查看中心
+Its coordinate system is not known: its middle goes on the view's middle	不知道它的座标系统：点云中心会放在查看中心
+The map is not placed on the Earth (Real place): its middle goes on the view's middle	地图尚未放到地球上（真实地点）：点云中心会放在查看中心
+The map has no tiles	地图没有图块
+no ground points fell on the map's tiles	没有地面点落在地图的图块上
+Gathering the points…	正在收集点…
+The LiDAR import stopped	LiDAR 导入已中止
+The LiDAR could not be imported	无法导入 LiDAR
+The LiDAR surface could not be kept with the map	LiDAR 表面无法随地图保存
+The cloud covers none of the map's terrain	点云没有覆盖地图的任何地形
+LiDAR laid on	LiDAR 已铺在
+cells of ground	格地面
+Road types from LiDAR	依 LiDAR 判断道路类型
+Choose files…	选择文件…
+Choose one or more files of one area. Classified clouds (ground = class 2) give the cleanest ground; LAZ is read as it is.	选择同一地区的一个或多个文件。已分类的点云（地面 = 类别 2）地形最干净；LAZ 会照原样读取。
+points/m²	点/平方公尺
+Coordinates	座标
+No ground class: the lowest point of each cell is taken as the ground	没有地面类别：每格的最低点当作地面
+Classes	类别
+Placement	放置
+By coordinates	按座标
+Move by	移动
+east 	东 
+north 	北 
+Blend at the edges	在边缘融合
+Heights	高度
+The map's (base taken off)	地图的（已去掉基准）
+The height the map's fetched terrain was lowered by (or an earlier LiDAR import's) is taken off, so the ground lies near 0 m	地图取得的地形被降低的高度（或先前一次 LiDAR 导入的）会被减去，使地面接近 0 公尺
+Above the sea	海拔
+Raise by	擡高
+Detail	细节
+Ground points only (class 2)	只用地面点（类别 2）
+Roads and objects keep their heights: best done before building. The fine surface is kept with the map for the road types' fit.	道路和物体保持原有高度：最好在建造之前做。精细表面会随地图保存，供道路类型比对。
+Measured:	已量得：
+Few kerbs found: the edges are read from the asphalt	找到的路缘很少：边缘改由沥青读取
+Recommended:	建议：
+The road's type fits	这条道路的类型相符
+▾ other fits	▾ 其他相符
+ · now	 · 目前
+The map has no LiDAR yet: Terrain tool > Import LiDAR…	地图还没有 LiDAR：地形工具 > 导入 LiDAR…
+Look at every road	检查每一条道路
+Apply all	全部应用
+Roads given another type:	已改成其他类型的道路：
+Each road read across every 3 m: kerbs, the asphalt's width and the footways, compared with the road types of the catalogue	每条道路每隔 3 公尺读一次：路缘、沥青宽度和人行道，并与目录中的道路类型比较
+Every road the LiDAR covers has a type that fits	LiDAR 覆盖的每一条道路都有相符的类型
+Measured	已量得
+Recommended	建议
+Download OSM for the map's area	下载地图范围的 OSM
+Find the map's place above first	请先在上方找到地图的位置
+Open a file (.osm, .json)…	打开文件（.osm、.json）…
+areas	区域
+the map's surface is used (heights of ground, buildings and trees)	使用地图的表面（地面、建筑物和树木的高度）
+LiDAR: none for this map (Map → LiDAR… imports it); OSM alone is used	LiDAR：此地图没有（地图 → LiDAR… 可导入）；只使用 OSM
+Reading the installation's models	正在读取安装目录的模型
+building models	建筑物模型
+tree models	树木模型
+street furniture models	街道家具模型
+ground textures	地面纹理
+asphalt found	已找到沥青
+no asphalt texture	没有沥青纹理
+A street lamp model was found	已找到街灯模型
+No street lamp model: openMapper's own lamp is made	没有街灯模型：会制作 openMapper 自己的街灯
+What to make	要制作什么
+Roads and junctions	道路与路口
+Footpaths and cycleways	人行道与单车径
+Zebra crossings at junctions	路口的斑马线
+Street lamps	街灯
+Along every street at its kerb, both sides of wide and divided ones; OSM's own lamps where a street has them. Without a lamp model in the installation, openMapper's own lamp that lights up at night	沿每条街道的路缘，宽路和分隔道路的两边都放；街道在 OSM 已有街灯的，按其放置。安装目录没有街灯模型时，使用 openMapper 自己的街灯，夜间会亮
+Benches, bins, hydrants, bollards, post boxes	长椅、垃圾桶、消防栓、护柱、邮筒
+Where OSM has them, turned to the street; each with a fitting model of the installation	OSM 有它们的地方，转向街道；各自使用安装目录中合适的模型
+Fences and walls	围栏与墙壁
+Where OSM draws them, with the installation's fence and wall splines; cut where they would cross a road	OSM 画出它们的地方，使用安装目录的围栏和墙壁 spline；会在即将横过道路处截断
+Bus and tram stops	巴士与电车站
+Buildings from OSM footprints (with their parts)	由 OSM 轮廓创建建筑物（含其部分）
+Make 3D buildings (heights, roof shapes)	制作 3D 建筑物（高度、屋顶形状）
+library models where they fit	合适时使用数据库模型
+0: every building made from its footprint. Higher: a model of the installation is put where its size fits the footprint this well	0：每栋建筑物都按其轮廓制作。较高：安装目录的模型在尺寸与轮廓相符到这个程度时才会使用
+Woods, parks, tree rows, hedges	树林、公园、树列、树篱
+trees a hectare in woods	树林中每公顷的树木
+Where LiDAR does not show the crowns themselves	LiDAR 本身没有显示树冠的地方
+Trees along residential streets	住宅街道沿线的树木
+In the verge behind the sidewalk, where there is room before the houses	在人行道后的草地，房屋之前还有空间的地方
+Paint the ground by land use	按土地用途画地面
+Grass in parks and lawns, forest floor in woods, fields, sand, gravel by railways: with the installation's ground textures, each on its own layer	公园和草坪的草、树林的林床、田地、铁路旁的沙和碎石：使用安装目录的地面纹理，各自一层
+The map has no LiDAR surface (Map → LiDAR…)	地图没有 LiDAR 表面（地图 → LiDAR…）
+Left-hand traffic	靠左行驶
+Variation 	变化 
+The same variation gives the same map every time; another one picks other models and turns	同一个变化每次都会得到同一张地图；另一个会选用其他模型和旋转
+Plan, then generate	先做计划，再产生
+Work out the plan	算出计划
+How it was read	读取方式
+Generate (one undo step)	产生（一个复原步骤）
+Import roads by hand instead (types per road class, bus lines)…	改为手动导入道路（按道路等级指定类型、巴士路线）…
+Download failed:	下载失败：
+The plan could not be made (see the log)	无法作出计划（请看记录）
+LiDAR	LiDAR
+Load the terrain heights first (Real place): the roads follow the ground as it is when they are built.	请先加载地形高度（真实地点）：道路建造时会跟着当时的地面走。
+Objects only	只做物体
+Splines	Spline
+Roads and splines only	只做道路和 spline
+hidden	已隐藏
+Show all	全部显示
+Selection sets	选择组
+Save the selection as a set	把选择项目存成一组
+Kept until the map is closed: a click selects it again (Shift: adds it). Unlike a group, its things are picked one by one as before	保留到地图关闭：按一下会再选择（Shift：加入）。与群组不同，其中的东西仍像以前一样逐个点击
+Select something first	请先选择一些东西
+Select it again (Shift: add it to the selection)	再选择它（Shift：加入选择）
+Forget this set	忘掉这一组
+Saved as	已存成
+Hidden: click to show it	已隐藏：按一下以显示
+Partly hidden: click to hide all of it	部分隐藏：按一下以全部隐藏
+Click to hide it in the view (the map files are not changed)	按一下以在查看中隐藏（地图档不会改动）
+Hide or show it	隐藏或显示它
+Hide or show all of them	隐藏或显示全部
+Replace the selection with the chosen asset	用所选素材取代选择项目
+Custom shape: draw on the map	自订形状：在地图上绘制
+Custom shape from the selected splines	由所选 spline 做自订形状
+Generate the map from OpenStreetMap…	由 OpenStreetMap 产生地图…
+Import GTFS…	导入 GTFS…
+Cordon on / off	隔离框 开 / 关
+Suggest types for all roads from LiDAR	依 LiDAR 为所有道路建议类型
+Original	原版
+look:	外观：
+Looks — click one to put it on	外观 — 按一下以应用
+Put on:	应用到：
+all of this kind on the map	地图上所有同类
+Every object on the map of the same file as the selected ones	地图上与所选物体同一文件的每一个物体
+Select the objects to put the look on first	请先选择要应用此外观的物体
+This object has no textures to change.	此物体没有可更改的纹理。
+Before	之前
+After	之后
+Another picture…	另一张图…
+Put a picture of your own in its place (or drop one onto this window): it is made the original's size	用你自己的图取代（或把文件拖到这个窗口）：会做成与原图相同的大小
+Own picture off	去掉自订图
+Hue	色相
+Saturation	饱和度
+Brightness	亮度
+Contrast	对比
+Laid over the picture, its light and dark kept: a white sign takes the colour, its black letters stay black	叠在图片上，保留明暗：白色标志会染上颜色，黑色文本仍是黑色
+left–right	左右
+up–down	上下
+As the original	如同原版
+New look:	新外观：
+The pictures as changed here saved as a look of their own (the original is not touched) and put on the objects chosen above	这里改过的图片会存成自己的外观（不会改动原版），并应用到上面所选的物体
+Save as new look	存成新外观
+A look of that name is there already	已经有这个名称的外观
+Look saved:	外观已保存：
+Every object wearing this look changes with it	每一个使用此外观的物体都会跟着改变
+Save into	保存到
+Delete look	删除外观
+The objects wearing it go back to the original	使用它的物体会回到原版
+Delete its files?	删除它的文件？
+The original stays as it is: changes are saved as a look of its own.	原版维持不变：改动会存成自己的外观。
+Custom shapes	自订形状
+A surface of your own (a square, a platform, a pavement, an island): click its outline on the map, or pick roads or kerbs first and make it between them. Its vertices, texture, Flip UV and Fit To Mesh are on the right once it is made	你自己的表面（广场、月台、行人道、安全岛）：在地图上点出轮廓，或先选择道路或路缘再在它们之间制作。做好之后，顶点、纹理、Flip UV 和贴合网格在右侧
+Click the hole's vertices inside the shape, one after another round it	在形状内部依序点出洞的顶点，绕一圈
+Click the shape's vertices on the ground or a road, one after another round it	在地面或道路上依序点出形状的顶点，绕一圈
+The first vertex clicked again, or Enter, closes the outline. A right click, Esc or Backspace takes the last vertex back	再按第一个顶点，或按 Enter，即可封闭轮廓。右键、Esc 或 Backspace 会撤回最后一个顶点
+Vertices:	顶点：
+Close the outline (Enter)	封闭轮廓（Enter）
+Last vertex back (Esc)	撤回最后一个顶点（Esc）
+Stop drawing: no shape is made	停止绘制：不会做出形状
+Then: drag its vertices, Ctrl+click on an edge adds one, Tab when done. Its texture, Flip UV and Fit To Mesh are in the properties on the right	然后：拖曳它的顶点，Ctrl+点击边可增加一个，完成时按 Tab。纹理、Flip UV 和贴合网格在右侧的属性里
+Flip U	翻转 U
+Flip the texture left to right (mirror along U); again to put it back	把纹理由左翻到右（沿 U 镜像）；再做一次即还原
+Flip V	翻转 V
+Flip the texture top to bottom (mirror along V); again to put it back	把纹理由上翻到下（沿 V 镜像）；再做一次即还原
+Place the map on the Earth first (Map > Real place)	请先把地图放到地球上（地图 > 真实地点）

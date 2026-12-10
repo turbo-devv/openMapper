@@ -5509,3 +5509,467 @@ Place buildings and trees with Objects	Umístěte budovy a stromy nástrojem Obj
 Add a start point and bus stops with Game logic	Přidejte startovní bod a zastávky nástrojem Logika hry
 Drive it in openOMSI with Test drive	Projeďte ji v openOMSI: Zkušební jízda
 What you build follows the ground: roads, paths and tracks take its height (off: they run level from where they start)	To, co stavíte, sleduje zem: silnice, cesty a koleje přebírají její výšku (vypnuto: vedou rovně od počátku)
+Connect these two paths	Spojit tyto dvě cesty
+Select one path, then the other with Shift+click	Vyberte jednu cestu a pak druhou se Shift+klikem
+A new spline is laid between a free path of each, so those paths meet. The splines themselves are not linked. This is not J	Mezi volnou cestu každého se položí nový splin, aby se cesty setkaly. Samotné spliny se nespojí. Toto není J
+These two have no path	Tyto dvě nemají cestu
+UV layout of the building	UV rozložení budovy
+Export the building	Exportovat budovu
+Files written:	Zapsané soubory:
+the selected building is now a copy of its own to paint (Textures and looks puts the painted picture on)	vybraná budova je teď vlastní kopií k malování (Textury a vzhledy nasadí namalovaný obrázek)
+The building could not be exported	Budovu se nepodařilo exportovat
+Select an object to change its textures	Vyberte objekt, jehož textury chcete změnit
+Look put on:	Vzhled nasazen:
+Look deleted; back to the original:	Vzhled smazán; zpět k originálu:
+The look could not be deleted	Vzhled se nepodařilo smazat
+Export tiles	Exportovat dlaždice
+This object has no openMapper source	Tento objekt nemá zdroj openMapper
+painted	namalováno
+Hide the selection	Skrýt výběr
+Hide everything else (isolate the selection)	Skrýt vše ostatní (ponechat jen výběr)
+Show everything hidden	Zobrazit vše skryté
+Paste special: copies with an offset, turn and size step…	Vložit jinak: kopie s posunem, otočením a krokem velikosti…
+Hide everything else	Skrýt vše ostatní
+Paste special…	Vložit jinak…
+Randomize…	Náhodně rozházet…
+Cordon to the selection	Kordon na výběr
+Cordon off: the whole map	Kordon vypnut: celá mapa
+Paths through this junction…	Cesty přes tuto křižovatku…
+Textures and looks…	Textury a vzhledy…
+Export the building (OBJ)…	Exportovat budovu (OBJ)…
+UV layout to paint…	UV rozložení k malování…
+Export as OBJ or .x…	Exportovat jako OBJ nebo .x…
+Back as last saved	Zpět k naposledy uloženému
+Only the selection stays in sight, as Hammer's isolate; the map files are not changed	Viditelný zůstane jen výběr, jako isolate v Hammer; soubory mapy se nemění
+Everything hidden is drawn again (and selected, when it is a handful)	Vše skryté se znovu kreslí (a vybere se, je-li toho málo)
+Copies of the selection with an offset, a turn and a size step, or along a road; one undo step	Kopie výběru s posunem, otočením a krokem velikosti, nebo podél silnice; jeden krok zpět
+Each selected object turned, tilted, grown and moved by its own random amount	Každý vybraný objekt otočen, nakloněn, zvětšen a posunut o vlastní náhodnou hodnotu
+Outside a box round the selection nothing is drawn or picked; only the view, the map is saved whole	Mimo rámeček kolem výběru se nic nekreslí ani nevybírá; jen pohled, mapa se ukládá celá
+The cordon box goes: everything is drawn again	Rámeček kordonu mizí: vše se znovu kreslí
+Its looks (texture variants) side by side; one click puts one on, or change a picture of it	Jeho vzhledy (varianty textur) vedle sebe; jedno kliknutí jeden nasadí, nebo změňte jeho obrázek
+The made building as a Wavefront OBJ with its textures (PNG)	Vytvořená budova jako Wavefront OBJ s texturami (PNG)
+This building becomes a copy of its own with one texture; its UV layout (2048 px PNG) and that texture are written to paint on	Tato budova se stane vlastní kopií s jednou texturou; její UV rozložení (PNG 2048 px) a tato textura se zapíšou k malování
+The tile's ground, roads and objects written as an OBJ or DirectX .x model	Země, silnice a objekty dlaždice zapsané jako model OBJ nebo DirectX .x
+This tile alone read again from the saved map: its changes since go, the other tiles keep theirs (Undo brings them back)	Jen tato dlaždice se znovu načte z uložené mapy: její změny od té doby zmizí, ostatní dlaždice si své ponechají (Zpět je vrátí)
+No changes since it was saved	Žádné změny od uložení
+Visibility	Viditelnost
+Hide it, hide everything else, lock it, cut the view down to it	Skrýt je, skrýt vše ostatní, zamknout je, omezit pohled na ně
+The view is cut down to the cordon; the status bar turns it off	Pohled je omezen na kordon; stavový řádek ho vypne
+No road within 60 m to put the copies along	Žádná silnice do 60 m, podél které kopie položit
+No copies to make	Žádné kopie k vytvoření
+Paste special	Vložit jinak
+Randomize	Náhodně rozházet
+Cordon: click one corner on the map, then the other (or drag); Esc calls it off	Kordon: klikněte jeden roh na mapě, pak druhý (nebo táhněte); Esc to zruší
+The cordon box is too small	Rámeček kordonu je příliš malý
+Set	Sada
+Stops placed:	Umístěné zastávky:
+already there:	už tam byly:
+no road near:	žádná silnice poblíž:
+off the map:	mimo mapu:
+trips:	spoje:
+found their way:	s nalezenou cestou:
+tours:	turnusy:
+departures:	odjezdy:
+Stops from GTFS	Zastávky z GTFS
+Import GTFS	Importovat GTFS
+Lines from GTFS	Linky z GTFS
+not given	neuvedeno
+latitude / longitude	šířka / délka
+not supported: placed at the view	nepodporováno: umístěno do středu pohledu
+never classified	nikdy neklasifikováno
+unclassified	neklasifikováno
+low vegetation	nízká vegetace
+medium vegetation	střední vegetace
+high vegetation	vysoká vegetace
+building	budova
+noise	šum
+rail	kolej
+road surface	povrch vozovky
+bridge deck	mostovka
+high noise	silný šum
+class	třída
+the cloud cannot be placed on the map	mračno nelze umístit na mapu
+the cloud is empty	mračno je prázdné
+the cloud lies outside the map's tiles	mračno leží mimo dlaždice mapy
+Import LiDAR	Importovat LiDAR
+Road type from LiDAR	Typ silnice z LiDAR
+street lamps	pouličních lamp
+benches	laviček
+bins	košů
+hydrants	hydrantů
+bollards	sloupků
+post boxes	poštovních schránek
+bicycle stands	stojanů na kola
+fields	pole
+grass	tráva
+forest floor	lesní půda
+sand	písek
+gravel	štěrk
+Ground from LiDAR	Země z LiDAR
+No asphalt texture was found in the installation's Texture folder: roads were left out	Ve složce Texture instalace nebyla nalezena textura asfaltu: silnice byly vynechány
+No track spline in the catalogue: rails and tram tracks were left out	V katalogu není spline koleje: koleje a tramvajové tratě byly vynechány
+Map generator: objects	Generátor mapy: objekty
+Map generator	Generátor mapy
+Ground layer for the map generator	Vrstva země pro generátor mapy
+Ground by land use	Země podle využití území
+roads	silnic
+divided	s dělicím pásem
+made	staví se
+water areas	vodních ploch
+crossings	přechodů
+fences and walls	plotů a zdí
+ground areas painted	obarvených ploch země
+Vegetation	Vegetace
+Street lamps, furniture and street trees	Pouliční lampy, mobiliář a stromy podél ulic
+Plan ready	Plán hotov
+Roads:	Silnic:
+lamps and furniture:	lamp a mobiliáře:
+fences and walls:	plotů a zdí:
+tracks:	kolejí:
+buildings made:	budov vytvořených:
+ground painted by land use	země obarvena podle využití území
+streets	ulic
+divided (two carriageways made one)	s dělicím pásem (dva jízdní pásy jako jedna silnice)
+lanes from tags	pruhy ze značek
+measured on LiDAR	změřeno na LiDAR
+Slip roads merging:	Připojovací pruhy, které se slučují:
+[switch] but no path sets the points ([switchdir])	[switch], ale žádná cesta nenastavuje polohu ([switchdir])
+[switchdir] on path	[switchdir] na cestě
+that is no track	která není kolejí
+only one path sets the points: the train cannot be sent the other way	polohu nastavuje jen jedna cesta: vlak nelze poslat druhou stranou
+every [switchdir] is	všechny [switchdir] jsou
+the points never change	poloha výhybky se nikdy nemění
+the paths that set the points do not part at one point	cesty, které nastavují polohu, se nerozcházejí z jednoho bodu
+tracks go on, no switch sets which	koleje se rozcházejí, žádná výhybka neurčuje kterou
+Tracks ending in the open	Koleje končící v nicotě
+Switch branches leading nowhere	Větve výhybek vedoucí nikam
+Switches whose data cannot work	Výhybky, jejichž data nemohou fungovat
+Tracks parting without a switch	Rozcházející se koleje bez výhybky
+A track ends here joined to no other (the ends must meet within 1.5 m, running on within 40°), away from the edge of the map and from any buffer stop: a tram or train runs off its end. Join it to the track it should run on into, or put a buffer stop there.	Kolej zde končí, aniž by navazovala na jinou (konce se musí sejít do 1,5 m a pokračovat pod úhlem do 40°), daleko od okraje mapy a od zarážedla: tramvaj nebo vlak sjede z jejího konce. Spojte ji s kolejí, na kterou má přecházet, nebo tam postavte zarážedlo.
+A branch of a switch object leads on to no track: a train sent that way runs off its end. Lay a track from the branch, or draw the track off another one so that openMapper lays the switch.	Větev objektu výhybky nepokračuje žádnou kolejí: vlak poslaný tudy sjede z jejího konce. Položte kolej od větve, nebo odveďte kolej od jiné, aby openMapper výhybku položil sám.
+A switch object's file is not right: its paths set the points ([switchdir] after a [path]) so that the game cannot send a train both ways. It needs at least two tracks parting at its toe, each with its own [switchdir] within the [switch]'s positions. Use another switch, or put the file right.	Soubor objektu výhybky není v pořádku: jeho cesty nastavují polohu ([switchdir] po [path]) tak, že hra nemůže poslat vlak oběma směry. Jsou potřeba alespoň dvě koleje rozcházející se u hrotů, každá s vlastním [switchdir] v mezích poloh [switch]. Použijte jinou výhybku, nebo soubor opravte.
+Two or more tracks go on from the end of one, and no switch object stands there to set which: trams and trains cannot be sent one way or the other. Draw the branch off the track with the Tracks tool (it lays a switch), or put a switch object there and join the tracks to it.	Z konce jedné koleje pokračují dvě nebo víc, a nestojí tam objekt výhybky, který určí kterou: tramvaj ani vlak nelze poslat jedním nebo druhým směrem. Odveďte větev nástrojem Koleje (položí výhybku), nebo tam postavte objekt výhybky a koleje k němu připojte.
+Tile back as saved	Dlaždice zpět jako uložená
+The tile has no saved file to go back to	Dlaždice nemá uložený soubor, ke kterému se vrátit
+Tile back as saved:	Dlaždice zpět jako uložená:
+Tools (the left bar)	Nástroje (levý panel)
+Toolbox of presets…	Sada předvoleb…
+Save the selection as a preset…	Uložit výběr jako předvolbu…
+Editors	Editory
+Paths through a junction object…	Cesty přes objekt křižovatky…
+The top bar	Horní panel
+From the real world	Ze skutečného světa
+Real place: satellite, terrain, OSM…	Skutečné místo: satelit, terén, OSM…
+Import LiDAR…	Importovat LiDAR…
+This map	Tato mapa
+Check and fix	Kontrola a oprava
+Road types from LiDAR…	Typy silnic z LiDAR…
+Drive it	Projeďte to
+Transit	Doprava
+Import GTFS (stops, lines, timetable)…	Importovat GTFS (zastávky, linky, jízdní řád)…
+On the road	Na silnici
+Draw custom shape	Kreslení vlastního tvaru
+Primitives and lamps	Primitiva a lampy
+Export tiles as OBJ or DirectX .x…	Exportovat dlaždice jako OBJ nebo DirectX .x…
+Click a tile, Shift+click to add more. Writes the ground and every object, road and row of objects on those tiles into one OBJ for Blender, or one DirectX .x (choose the type in the file dialog).	Klikněte na dlaždici, Shift+klik přidá další. Zapíše zem a každý objekt, silnici a řadu objektů na těchto dlaždicích do jednoho OBJ pro Blender nebo jednoho DirectX .x (typ se volí v dialogu souboru).
+Spray brush: paint trees or any objects	Štětec spreje: malujte stromy nebo libovolnými objekty
+Change the object's pictures or put on another look of it: one model, as many looks as you like, for one object or every one of its kind	Změňte obrázky objektu nebo nasaďte jiný jeho vzhled: jeden model, vzhledů kolik chcete, pro jeden objekt nebo pro všechny téhož druhu
+Export OBJ…	Exportovat OBJ…
+The building as a Wavefront OBJ with its textures (PNG)	Budova jako Wavefront OBJ s texturami (PNG)
+UV layout…	UV rozložení…
+The selected building becomes a copy of its own with one texture (its look baked in; the others of its kind stay as they are), and its UV layout is written as a 2048 px PNG with that texture beside it: paint it, then put it on in Textures and looks	Vybraná budova se stane vlastní kopií s jednou texturou (s nynějším vzhledem zapečeným; ostatní téhož druhu zůstanou); UV rozložení se zapíše jako PNG 2048 px s touto texturou vedle: namalujte ji a nasaďte v Texturách a vzhledech
+Texture offset	Posun textury
+Where along its textures the spline starts: the markings, sleepers or kerb stones slide along it (OMSI counts it on along a linked road)	Od kterého místa textur spline začíná: značení, pražce nebo obrubníkové kameny se po něm posouvají (OMSI ho počítá dál podél navázané silnice)
+Spray it with the brush	Stříkat štětcem
+Paint it over the map with the mouse held down, scattered and turned at random (the Objects tool's spray brush)	Malujte jím po mapě se stisknutým tlačítkem myši, náhodně rozházené a otočené (štětec spreje nástroje Objekty)
+Add to the spray mix	Přidat do směsi spreje
+Shift+click more assets in the grid to spray a mix	Shift+klik na další assety v mřížce pro stříkání směsi
+Play the program: the drawing and the signal heads on the map show each second of it	Přehrát program: kresba a návěstidla na mapě ukazují každou jeho sekundu
+Stop: the map shows the lights as the game runs them again	Zastavit: mapa znovu ukazuje světla tak, jak je vede hra
+Drag a ball of one of them: the matching balls of the others beside it come along, and splines lying side by side stay parallel	Táhněte kuličku jednoho z nich: odpovídající kuličky ostatních vedle jdou s ní a spline ležící vedle sebe zůstávají rovnoběžné
+Custom shape between them	Vlastní tvar mezi nimi
+A custom shape filling the space between the selected splines (two kerbs, road edges), or what they close when they join round an outline. Its vertices, texture and Flip UV are then on the right	Vlastní tvar vyplňující místo mezi vybranými spline (dva obrubníky, okraje silnice), nebo to, co uzavřou, když se spojí v obrys. Jeho vrcholy, textura a Flip UV jsou pak vpravo
+Place the map on the Earth first (Real place: satellite, terrain, OSM…)	Nejprve umístěte mapu na Zemi (Skutečné místo: satelit, terén, OSM…)
+Real place: satellite, terrain, OSM	Skutečné místo: satelit, terén, OSM
+Take out single-pixel spikes and pits	Odstraňovat osamělé špičky a jámy
+A point of the data far above or below all the points round it (a building, a bridge or a hole the satellite saw) takes their height	Bod dat vysoko nad všemi body kolem nebo hluboko pod nimi (budova, most nebo díra, kterou viděl satelit) dostane jejich výšku
+Lay lakes and rivers flat at their banks (OpenStreetMap)	Položit jezera a řeky rovně do výšky břehů (OpenStreetMap)
+The water areas of OpenStreetMap are fetched with the heights; the ground under each is laid flat at the height of its banks	Vodní plochy OpenStreetMap se stáhnou s výškami; země pod každou se položí rovně do výšky jejích břehů
+Generate the map from OpenStreetMap (+ LiDAR)	Vygenerovat mapu z OpenStreetMap (+ LiDAR)
+Precise placement	Přesné umístění
+Map point	Bod mapy
+The middle of what is selected in the view	Střed toho, co je vybráno v pohledu
+lies at	leží v
+latitude, longitude (paste from a web map)	šířka, délka (vložte z webové mapy)
+Put it there	Položit tam
+The map moves so that this point lies at these coordinates; its turn and scale stay	Mapa se posune tak, aby tento bod ležel na těchto souřadnicích; otočení a měřítko zůstanou
+Keep as point 1	Pamatovat jako bod 1
+Keep as point 2	Pamatovat jako bod 2
+Fit turn and scale to the two points	Přizpůsobit otočení a měřítko dvěma bodům
+scale	měřítko
+The two points lie on one another	Dva body leží na sobě
+Move the map by	Posunout mapu o
+South	Jih
+West	Západ
+Metres on the ground to a metre of the map (1: true size)	Metrů na zemi na metr mapy (1: skutečná velikost)
+True size	Skutečná velikost
+tiles show imagery made for an earlier placement.	dlaždic ukazuje snímky pořízené pro dřívější umístění.
+Make it again	Vytvořit znovu
+Bus	Autobus
+Trolleybus	Trolejbus
+Tram	Tramvaj
+Monday	Pondělí
+Tuesday	Úterý
+Wednesday	Středa
+Thursday	Čtvrtek
+Friday	Pátek
+Saturday	Sobota
+Sunday	Neděle
+Reading the feed…	Čtení zdroje…
+stops near the map	zastávek u mapy
+routes through it	linek přes ni
+Could not read the feed	Zdroj se nepodařilo přečíst
+A transit agency's GTFS timetable (a .zip): its stops put down at the roads of the map, its routes made lines with their trips, and its departures of a day the lines' tours. Build the roads first.	Jízdní řád dopravce v GTFS (soubor .zip): jeho zastávky se postaví k silnicím mapy, trasy se stanou linkami se spoji a odjezdy dne turnusy linek. Nejprve postavte silnice.
+The map does not lie on the Earth yet: place it in Real place (Map menu, I) first.	Mapa ještě neleží na Zemi: nejprve ji umístěte ve Skutečném místě (nabídka Mapa, I).
+Open a GTFS zip…	Otevřít zip GTFS…
+A folder…	Složka…
+A GTFS feed unpacked into a folder	Zdroj GTFS rozbalený do složky
+Day	Den
+The busiest weekday, every day	Nejvytíženější všední den, na každý den
+The weekday of the feed with the most trips; its tours run every day	Všední den zdroje s nejvíce spoji; jeho turnusy jezdí každý den
+Weekdays, Saturday and Sunday	Všední dny, sobota a neděle
+The busiest of each, each with its own tours (Sunday's on holidays too)	Nejvytíženější z každého, každý s vlastními turnusy (nedělní i ve svátky)
+On a date	K datu
+No such day in the feed's calendar	Takový den není v kalendáři zdroje
+Place stops at the nearest road	Stavět zastávky u nejbližší silnice
+Each stop at the kerb of the road beside it, on the side its buses go, as one placed by hand; a stop with no road within 25 m is left out. Off: each where the feed has it.	Každá zastávka u obrubníku silnice vedle, na straně, kam jedou její autobusy, jako položená ručně; zastávka bez silnice do 25 m se vynechá. Vypnuto: každá tam, kde ji má zdroj.
+Leave out stops nearer the map's edge than	Vynechat zastávky blíže k okraji mapy než
+Make lines, trips and tours	Vytvořit linky, spoje a turnusy
+A line for each route, a trip for each way it goes through the map's stops (the way found along the roads), and the day's departures put into tours	Linka na každou trasu, spoj na každou její cestu zastávkami mapy (cesta po silnicích se najde sama) a odjezdy dne rozložené do turnusů
+Timetable from stop_times (exact)	Jízdní řád ze stop_times (přesný)
+Each departure at the feed's own time, the times at the stops too	Každý odjezd ve vlastním čase zdroje, i časy na zastávkách
+By headway (first to last, evenly)	Podle intervalu (od prvního do posledního, rovnoměrně)
+As many departures as the feed has, spread evenly from its first to its last	Tolik odjezdů, kolik má zdroj, rovnoměrně od prvního do posledního
+Stop object	Objekt zastávky
+none in the catalogue	není v katalogu
+Stops on the map:	Zastávek na mapě:
+off it	mimo ni
+None of the chosen routes' stops on that day lie on the map	Žádná zastávka zvolených linek v ten den neleží na mapě
+A real place? Map > Real place: find it, load the satellite and the terrain, then Generate the map from OpenStreetMap (+ LiDAR) builds its roads, buildings, trees, water and stops.	Skutečné místo? Mapa > Skutečné místo: najděte je, načtěte satelit a terén, pak Vygenerovat mapu z OpenStreetMap (+ LiDAR) postaví silnice, budovy, stromy, vodu a zastávky.
+The selection copied again and again, each copy a step on from the one before: the green ghosts show where they go	Výběr se kopíruje znovu a znovu, každá kopie o krok dál než předchozí: zelené přízraky ukazují, kam přijdou
+From one copy to the next: east, north and up	Od jedné kopie k další: východ, sever a nahoru
+Each copy turned this much more than the one before, round its own middle	Každá kopie otočena o tolik víc než předchozí, kolem vlastního středu
+Grow each	Zvětšit každou
+Each object copy this much bigger than the one before (scaled copies of its type are made, as the scale handles make them)	Každá kopie objektu o tolik větší než předchozí (vznikají zmenšené či zvětšené kopie jeho typu, jako je dělají úchyty měřítka)
+The copies follow a road and turn as it does: the selected road (it is not copied), else the nearest one	Kopie jdou podél silnice a otáčejí se s ní: vybraná silnice (ta se nekopíruje), jinak nejbližší
+every 	každých 
+selected	vybráno
+copies, one undo step	kopií, jedním krokem zpět
+Make the copies	Vytvořit kopie
+Select what is to be copied	Vyberte, co se má kopírovat
+Made:	Vytvořeno:
+Each selected object turned, tilted, grown and moved by its own random amount, up to these (a wood, rocks, a car park that looks lived in)	Každý vybraný objekt otočen, nakloněn, zvětšen a posunut o vlastní náhodnou hodnotu, až k těmto mezím (les, kameny, parkoviště, které vypadá obydleně)
+Tilt	Náklon
+From the smaller to the larger, 1 being as it is (scaled copies of its type are made)	Od menšího k většímu, 1 je jak je (vznikají zmenšené či zvětšené kopie jeho typu)
+One undo step; again for another throw	Jeden krok zpět; znovu pro jiný hod
+Select some objects	Vyberte nějaké objekty
+Randomized:	Rozházeno:
+Select what is to stay in sight first	Nejprve vyberte, co má zůstat vidět
+shows it all again	ukáže zase vše
+Choose an object in the catalogue first	Nejprve vyberte objekt v katalogu
+Copies of the selection with an offset, a turn and a size step, or along a road	Kopie výběru s posunem, otočením a krokem velikosti, nebo podél silnice
+Random turns, tilts, sizes and places for the selected objects	Náhodná otočení, náklony, velikosti a místa vybraných objektů
+Replace with the chosen asset	Nahradit zvoleným assetem
+The selected objects become the object chosen in the catalogue, where they stand and turned as they were	Vybrané objekty se stanou objektem zvoleným v katalogu, tam kde stojí a otočené jako byly
+Not drawn and not picked until shown again; the map files are not changed	Nekreslí se ani nevybírá, dokud se znovu nezobrazí; soubory mapy se nemění
+Only the selection stays in sight (isolate it)	Viditelný zůstane jen výběr (izolovat ho)
+Everything hidden is drawn again	Vše skryté se znovu kreslí
+Hidden things	Skryté věci
+Cordon	Kordon
+A box on the map: outside it nothing is drawn or picked. Only the view; the map is saved whole	Rámeček na mapě: mimo něj se nic nekreslí ani nevybírá. Jen pohled; mapa se ukládá celá
+Cordon on	Kordon zapnut
+Draw a cordon box first	Nejprve nakreslete rámeček kordonu
+Draw a cordon box	Nakreslit rámeček kordonu
+Click two corners on the map, or drag from one to the other	Klikněte dva rohy na mapě, nebo táhněte od jednoho k druhému
+The box round what is selected, 10 m more each way	Rámeček kolem vybraného, o 10 m víc na každou stranu
+Clear the cordon	Zrušit kordon
+The whole map in sight again	Zase je vidět celá mapa
+Click to show them all again	Kliknutím je všechny znovu zobrazíte
+cordon	kordon
+The view is cut down to the cordon box. Click to see the whole map (right-click: more)	Pohled je omezen na rámeček kordonu. Klik: celá mapa (pravý klik: víc)
+The cordon is off. Click to cut the view down to its box again (right-click: more)	Kordon je vypnutý. Klik: znovu omezit pohled na jeho rámeček (pravý klik: víc)
+A point cloud (LAS, LAZ, XYZ) or an elevation GeoTIFF laid on the map as its ground	Mračno bodů (LAS, LAZ, XYZ) nebo výškový GeoTIFF položený na mapu jako její země
+Road types…	Typy silnic…
+The roads whose type does not fit what the LiDAR measured	Silnice, jejichž typ nesedí s tím, co naměřil LiDAR
+LiDAR point clouds or elevation rasters	Mračna bodů LiDAR nebo výškové rastry
+Reading the files…	Čtení souborů…
+By its coordinates on the map's place on the Earth	Podle souřadnic na místě mapy na Zemi
+By its coordinates, moved by hand	Podle souřadnic, posunuté ručně
+Its middle on the view's middle	Její střed na středu pohledu
+Its coordinate system is not known: its middle goes on the view's middle	Její souřadnicový systém není znám: střed jde na střed pohledu
+The map is not placed on the Earth (Real place): its middle goes on the view's middle	Mapa není umístěna na Zemi (Skutečné místo): střed jde na střed pohledu
+The map has no tiles	Mapa nemá dlaždice
+no ground points fell on the map's tiles	žádný bod země nepadl na dlaždice mapy
+Gathering the points…	Sbírání bodů…
+The LiDAR import stopped	Import LiDAR se zastavil
+The LiDAR could not be imported	LiDAR se nepodařilo importovat
+The LiDAR surface could not be kept with the map	Povrch LiDAR se nepodařilo uchovat s mapou
+The cloud covers none of the map's terrain	Mračno nepokrývá terén mapy
+LiDAR laid on	LiDAR položen na
+cells of ground	buněk země
+Road types from LiDAR	Typy silnic z LiDAR
+Choose files…	Vybrat soubory…
+Choose one or more files of one area. Classified clouds (ground = class 2) give the cleanest ground; LAZ is read as it is.	Vyberte jeden nebo více souborů jedné oblasti. Klasifikovaná mračna (země = třída 2) dají nejčistší zem; LAZ se čte tak, jak je.
+points/m²	bodů/m²
+Coordinates	Souřadnice
+No ground class: the lowest point of each cell is taken as the ground	Není třída země: nejnižší bod každé buňky se bere jako země
+Classes	Třídy
+Placement	Umístění
+By coordinates	Podle souřadnic
+Move by	Posunout o
+east 	východ 
+north 	sever 
+Blend at the edges	Prolnout na okrajích
+Heights	Výšky
+The map's (base taken off)	Mapy (bez základu)
+The height the map's fetched terrain was lowered by (or an earlier LiDAR import's) is taken off, so the ground lies near 0 m	Odečte se výška, o kterou byl stažený terén mapy snížen (nebo dřívější import LiDAR), takže země leží blízko 0 m
+Above the sea	Nad mořem
+Raise by	Zvednout o
+Detail	Detail
+Ground points only (class 2)	Jen body země (třída 2)
+Roads and objects keep their heights: best done before building. The fine surface is kept with the map for the road types' fit.	Silnice a objekty si ponechají výšku: nejlépe před stavěním. Jemný povrch zůstane s mapou pro shodu typů silnic.
+Measured:	Změřeno:
+Few kerbs found: the edges are read from the asphalt	Málo obrubníků: okraje se čtou z asfaltu
+Recommended:	Doporučeno:
+The road's type fits	Typ silnice sedí
+▾ other fits	▾ jiné shody
+ · now	 · teď
+The map has no LiDAR yet: Terrain tool > Import LiDAR…	Mapa ještě nemá LiDAR: nástroj Terén > Importovat LiDAR…
+Look at every road	Podívat se na každou silnici
+Apply all	Použít vše
+Roads given another type:	Silnic s jiným typem:
+Each road read across every 3 m: kerbs, the asphalt's width and the footways, compared with the road types of the catalogue	Každá silnice po 3 m: obrubníky, šířka asfaltu a chodníky, porovnané s typy silnic katalogu
+Every road the LiDAR covers has a type that fits	Každá silnice, kterou LiDAR pokrývá, má typ, který sedí
+Measured	Změřeno
+Recommended	Doporučeno
+Download OSM for the map's area	Stáhnout OSM pro oblast mapy
+Find the map's place above first	Nejprve najděte místo mapy výše
+Open a file (.osm, .json)…	Otevřít soubor (.osm, .json)…
+areas	oblastí
+the map's surface is used (heights of ground, buildings and trees)	použije se povrch mapy (výšky země, budov a stromů)
+LiDAR: none for this map (Map → LiDAR… imports it); OSM alone is used	LiDAR: pro tuto mapu žádný (Mapa → LiDAR… ho importuje); použije se jen OSM
+Reading the installation's models	Čtení modelů instalace
+building models	modelů budov
+tree models	modelů stromů
+street furniture models	modelů uličního mobiliáře
+ground textures	textur země
+asphalt found	asfalt nalezen
+no asphalt texture	není textura asfaltu
+A street lamp model was found	Nalezen model pouliční lampy
+No street lamp model: openMapper's own lamp is made	Není model pouliční lampy: vytvoří se vlastní lampa openMapper
+What to make	Co stavět
+Roads and junctions	Silnice a křižovatky
+Footpaths and cycleways	Chodníky a cyklostezky
+Zebra crossings at junctions	Přechody na křižovatkách
+Street lamps	Pouliční lampy
+Along every street at its kerb, both sides of wide and divided ones; OSM's own lamps where a street has them. Without a lamp model in the installation, openMapper's own lamp that lights up at night	Podél každé ulice u obrubníku, po obou stranách širokých a dělených; vlastní lampy OSM tam, kde je ulice má. Bez modelu lampy v instalaci vlastní lampa openMapper, která v noci svítí
+Benches, bins, hydrants, bollards, post boxes	Lavičky, koše, hydranty, sloupky, poštovní schránky
+Where OSM has them, turned to the street; each with a fitting model of the installation	Tam, kde je OSM má, otočené k ulici; každý s vhodným modelem instalace
+Fences and walls	Ploty a zdi
+Where OSM draws them, with the installation's fence and wall splines; cut where they would cross a road	Tam, kde je OSM kreslí, spline plotů a zdí z instalace; uříznuté tam, kde by křížily silnici
+Bus and tram stops	Autobusové a tramvajové zastávky
+Buildings from OSM footprints (with their parts)	Budovy z obrysů OSM (s jejich částmi)
+Make 3D buildings (heights, roof shapes)	Stavět 3D budovy (výšky, tvary střech)
+library models where they fit	modely z knihovny, kde sedí
+0: every building made from its footprint. Higher: a model of the installation is put where its size fits the footprint this well	0: každá budova z obrysu. Výš: model instalace se postaví tam, kde jeho velikost tak dobře sedí na obrys
+Woods, parks, tree rows, hedges	Lesy, parky, řady stromů, živé ploty
+trees a hectare in woods	stromů na hektar v lese
+Where LiDAR does not show the crowns themselves	Tam, kde LiDAR neukazuje samotné koruny
+Trees along residential streets	Stromy podél obytných ulic
+In the verge behind the sidewalk, where there is room before the houses	V travnatém pásu za chodníkem, kde je před domy místo
+Paint the ground by land use	Malovat zem podle využití území
+Grass in parks and lawns, forest floor in woods, fields, sand, gravel by railways: with the installation's ground textures, each on its own layer	Tráva v parcích a na trávnících, lesní půda v lesích, pole, písek, štěrk u kolejí: texturami země z instalace, každá na vlastní vrstvě
+The map has no LiDAR surface (Map → LiDAR…)	Mapa nemá povrch LiDAR (Mapa → LiDAR…)
+Left-hand traffic	Levostranný provoz
+Variation 	Varianta 
+The same variation gives the same map every time; another one picks other models and turns	Stejná varianta dává pokaždé stejnou mapu; jiná volí jiné modely a otočení
+Plan, then generate	Plán, potom generování
+Work out the plan	Sestavit plán
+How it was read	Jak to bylo přečteno
+Generate (one undo step)	Generovat (jeden krok zpět)
+Import roads by hand instead (types per road class, bus lines)…	Místo toho importovat silnice ručně (typy podle třídy silnice, autobusové linky)…
+Download failed:	Stažení selhalo:
+The plan could not be made (see the log)	Plán se nepodařilo sestavit (viz protokol)
+LiDAR	LiDAR
+Load the terrain heights first (Real place): the roads follow the ground as it is when they are built.	Nejprve načtěte výšky terénu (Skutečné místo): silnice sledují zem takovou, jaká je při stavbě.
+Objects only	Jen objekty
+Splines	Spline
+Roads and splines only	Jen silnice a spline
+hidden	skryto
+Show all	Zobrazit vše
+Selection sets	Sady výběru
+Save the selection as a set	Uložit výběr jako sadu
+Kept until the map is closed: a click selects it again (Shift: adds it). Unlike a group, its things are picked one by one as before	Zůstane, dokud se mapa nezavře: kliknutí ho znovu vybere (Shift: přidá). Na rozdíl od skupiny se jeho věci vybírají po jedné jako dřív
+Select something first	Nejprve něco vyberte
+Select it again (Shift: add it to the selection)	Vybrat znovu (Shift: přidat k výběru)
+Forget this set	Zapomenout tuto sadu
+Saved as	Uloženo jako
+Hidden: click to show it	Skryté: kliknutím zobrazíte
+Partly hidden: click to hide all of it	Částečně skryté: kliknutím skryjete vše
+Click to hide it in the view (the map files are not changed)	Kliknutím skryjete v pohledu (soubory mapy se nemění)
+Hide or show it	Skrýt nebo zobrazit
+Hide or show all of them	Skrýt nebo zobrazit všechny
+Replace the selection with the chosen asset	Nahradit výběr zvoleným assetem
+Custom shape: draw on the map	Vlastní tvar: kreslit na mapě
+Custom shape from the selected splines	Vlastní tvar z vybraných spline
+Generate the map from OpenStreetMap…	Vygenerovat mapu z OpenStreetMap…
+Import GTFS…	Importovat GTFS…
+Cordon on / off	Kordon zap / vyp
+Suggest types for all roads from LiDAR	Navrhnout typy všech silnic z LiDAR
+Original	Originál
+look:	vzhled:
+Looks — click one to put it on	Vzhledy — klikněte, abyste jeden nasadili
+Put on:	Nasadit na:
+all of this kind on the map	všechny tohoto druhu na mapě
+Every object on the map of the same file as the selected ones	Každý objekt na mapě ze stejného souboru jako vybrané
+Select the objects to put the look on first	Nejprve vyberte objekty, na které vzhled nasadit
+This object has no textures to change.	Tento objekt nemá textury ke změně.
+Before	Před
+After	Po
+Another picture…	Jiný obrázek…
+Put a picture of your own in its place (or drop one onto this window): it is made the original's size	Dejte na jeho místo vlastní obrázek (nebo ho přetáhněte na toto okno): přizpůsobí se velikosti originálu
+Own picture off	Vlastní obrázek vypnout
+Hue	Odstín
+Saturation	Sytost
+Brightness	Jas
+Contrast	Kontrast
+Laid over the picture, its light and dark kept: a white sign takes the colour, its black letters stay black	Překryje obrázek se zachováním světlého a tmavého: bílá tabulka vezme barvu, černá písmena zůstanou černá
+left–right	vlevo–vpravo
+up–down	nahoru–dolů
+As the original	Jako v originálu
+New look:	Nový vzhled:
+The pictures as changed here saved as a look of their own (the original is not touched) and put on the objects chosen above	Obrázky se změnami odsud uložené jako vlastní vzhled (originál se nemění) a nasazené na objekty zvolené výše
+Save as new look	Uložit jako nový vzhled
+A look of that name is there already	Vzhled toho jména už je
+Look saved:	Vzhled uložen:
+Every object wearing this look changes with it	Mění se každý objekt s tímto vzhledem
+Save into	Uložit do
+Delete look	Smazat vzhled
+The objects wearing it go back to the original	Objekty, které ho nesou, se vrátí k originálu
+Delete its files?	Smazat jeho soubory?
+The original stays as it is: changes are saved as a look of its own.	Originál zůstává, jak je: změny se ukládají jako vlastní vzhled.
+Custom shapes	Vlastní tvary
+A surface of your own (a square, a platform, a pavement, an island): click its outline on the map, or pick roads or kerbs first and make it between them. Its vertices, texture, Flip UV and Fit To Mesh are on the right once it is made	Vlastní plocha (náměstí, nástupiště, dlažba, ostrůvek): klikněte její obrys na mapě, nebo nejdřív vyberte silnice či obrubníky a vytvořte ji mezi nimi. Její vrcholy, textura, Flip UV a Fit To Mesh jsou vpravo, jakmile vznikne
+Click the hole's vertices inside the shape, one after another round it	Klikejte vrcholy díry uvnitř tvaru, jeden po druhém dokola
+Click the shape's vertices on the ground or a road, one after another round it	Klikejte vrcholy tvaru na zemi nebo silnici, jeden po druhém dokola
+The first vertex clicked again, or Enter, closes the outline. A right click, Esc or Backspace takes the last vertex back	Znovu kliknutý první vrchol, nebo Enter, uzavře obrys. Pravé kliknutí, Esc nebo Backspace vezme poslední vrchol zpět
+Vertices:	Vrcholy:
+Close the outline (Enter)	Uzavřít obrys (Enter)
+Last vertex back (Esc)	Poslední vrchol zpět (Esc)
+Stop drawing: no shape is made	Přestat kreslit: tvar nevznikne
+Then: drag its vertices, Ctrl+click on an edge adds one, Tab when done. Its texture, Flip UV and Fit To Mesh are in the properties on the right	Potom: táhněte vrcholy, Ctrl+klik na hraně přidá vrchol, Tab až budete hotovi. Textura, Flip UV a Fit To Mesh jsou ve vlastnostech vpravo
+Flip U	Flip U
+Flip the texture left to right (mirror along U); again to put it back	Zrcadlit texturu zleva doprava (zrcadlo podél U); znovu ji vrátí
+Flip V	Flip V
+Flip the texture top to bottom (mirror along V); again to put it back	Zrcadlit texturu shora dolů (zrcadlo podél V); znovu ji vrátí
+Place the map on the Earth first (Map > Real place)	Nejprve umístěte mapu na Zemi (Mapa > Skutečné místo)

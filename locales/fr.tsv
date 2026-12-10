@@ -5507,3 +5507,467 @@ Place buildings and trees with Objects	Placez bâtiments et arbres avec Objets
 Add a start point and bus stops with Game logic	Ajoutez un point de départ et des arrêts avec Logique de jeu
 Drive it in openOMSI with Test drive	Parcourez-la dans openOMSI avec Essai de conduite
 What you build follows the ground: roads, paths and tracks take its height (off: they run level from where they start)	Ce que vous construisez suit le sol : routes, chemins et voies prennent sa hauteur (désactivé : ils restent de niveau depuis le départ)
+Connect these two paths	Relier ces deux chemins
+Select one path, then the other with Shift+click	Sélectionnez un chemin, puis l'autre avec Maj+clic
+A new spline is laid between a free path of each, so those paths meet. The splines themselves are not linked. This is not J	Un nouveau spline est posé entre un chemin libre de chacun, pour que les chemins se rejoignent. Les splines eux-mêmes ne sont pas reliés. Ce n'est pas J
+These two have no path	Ces deux-là n'ont pas de chemin
+UV layout of the building	Disposition UV du bâtiment
+Export the building	Exporter le bâtiment
+Files written:	Fichiers écrits :
+the selected building is now a copy of its own to paint (Textures and looks puts the painted picture on)	le bâtiment sélectionné est maintenant une copie à lui seul, à peindre (Textures et aspects pose l'image peinte)
+The building could not be exported	Le bâtiment n'a pas pu être exporté
+Select an object to change its textures	Sélectionnez un objet pour changer ses textures
+Look put on:	Aspect posé :
+Look deleted; back to the original:	Aspect supprimé ; retour à l'original :
+The look could not be deleted	L'aspect n'a pas pu être supprimé
+Export tiles	Exporter les tuiles
+This object has no openMapper source	Cet objet n'a pas de source openMapper
+painted	peint
+Hide the selection	Masquer la sélection
+Hide everything else (isolate the selection)	Masquer tout le reste (n'isoler que la sélection)
+Show everything hidden	Réafficher tout ce qui est masqué
+Paste special: copies with an offset, turn and size step…	Collage spécial : copies avec un décalage, une rotation et un pas de taille…
+Hide everything else	Masquer tout le reste
+Paste special…	Collage spécial…
+Randomize…	Répartir au hasard…
+Cordon to the selection	Cordon sur la sélection
+Cordon off: the whole map	Cordon retiré : toute la carte
+Paths through this junction…	Chemins à travers ce carrefour…
+Textures and looks…	Textures et aspects…
+Export the building (OBJ)…	Exporter le bâtiment (OBJ)…
+UV layout to paint…	Disposition UV à peindre…
+Export as OBJ or .x…	Exporter en OBJ ou .x…
+Back as last saved	Revenir au dernier enregistrement
+Only the selection stays in sight, as Hammer's isolate; the map files are not changed	Seule la sélection reste visible, comme l'isolement de Hammer ; les fichiers de la carte ne changent pas
+Everything hidden is drawn again (and selected, when it is a handful)	Tout ce qui était masqué est de nouveau dessiné (et sélectionné, s'il y en a peu)
+Copies of the selection with an offset, a turn and a size step, or along a road; one undo step	Copies de la sélection avec un décalage, une rotation et un pas de taille, ou le long d'une route ; une étape d'annulation
+Each selected object turned, tilted, grown and moved by its own random amount	Chaque objet sélectionné tourné, incliné, agrandi et déplacé d'une valeur aléatoire qui lui est propre
+Outside a box round the selection nothing is drawn or picked; only the view, the map is saved whole	Hors d'un cadre autour de la sélection, rien n'est dessiné ni choisi ; seulement la vue, la carte est enregistrée en entier
+The cordon box goes: everything is drawn again	Le cadre du cordon disparaît : tout est de nouveau dessiné
+Its looks (texture variants) side by side; one click puts one on, or change a picture of it	Ses aspects (variantes de texture) côte à côte ; un clic en pose un, ou changez une de ses images
+The made building as a Wavefront OBJ with its textures (PNG)	Le bâtiment généré en Wavefront OBJ avec ses textures (PNG)
+This building becomes a copy of its own with one texture; its UV layout (2048 px PNG) and that texture are written to paint on	Ce bâtiment devient une copie à lui seul avec une seule texture ; sa disposition UV (PNG 2048 px) et cette texture sont écrites pour être peintes
+The tile's ground, roads and objects written as an OBJ or DirectX .x model	Le sol, les routes et les objets de la tuile écrits comme modèle OBJ ou DirectX .x
+This tile alone read again from the saved map: its changes since go, the other tiles keep theirs (Undo brings them back)	Cette tuile seule relue depuis la carte enregistrée : ses changements depuis disparaissent, les autres tuiles gardent les leurs (Annuler les ramène)
+No changes since it was saved	Aucun changement depuis l'enregistrement
+Visibility	Visibilité
+Hide it, hide everything else, lock it, cut the view down to it	Le masquer, masquer tout le reste, le verrouiller, réduire la vue à lui
+The view is cut down to the cordon; the status bar turns it off	La vue est réduite au cordon ; la barre d'état le retire
+No road within 60 m to put the copies along	Aucune route à moins de 60 m pour y aligner les copies
+No copies to make	Aucune copie à faire
+Paste special	Collage spécial
+Randomize	Répartir au hasard
+Cordon: click one corner on the map, then the other (or drag); Esc calls it off	Cordon : cliquez un coin sur la carte, puis l'autre (ou faites glisser) ; Esc annule
+The cordon box is too small	Le cadre du cordon est trop petit
+Set	Ensemble
+Stops placed:	Arrêts placés :
+already there:	déjà là :
+no road near:	pas de route à proximité :
+off the map:	hors de la carte :
+trips:	trajets :
+found their way:	chemin trouvé :
+tours:	services :
+departures:	départs :
+Stops from GTFS	Arrêts depuis GTFS
+Import GTFS	Importer GTFS
+Lines from GTFS	Lignes depuis GTFS
+not given	non indiquée
+latitude / longitude	latitude / longitude
+not supported: placed at the view	non pris en charge : placé au centre de la vue
+never classified	jamais classé
+unclassified	non classé
+low vegetation	végétation basse
+medium vegetation	végétation moyenne
+high vegetation	végétation haute
+building	bâtiment
+noise	bruit
+rail	rail
+road surface	chaussée
+bridge deck	tablier de pont
+high noise	bruit fort
+class	classe
+the cloud cannot be placed on the map	le nuage ne peut pas être placé sur la carte
+the cloud is empty	le nuage est vide
+the cloud lies outside the map's tiles	le nuage est en dehors des tuiles de la carte
+Import LiDAR	Importer le LiDAR
+Road type from LiDAR	Type de route d'après le LiDAR
+street lamps	lampadaires
+benches	bancs
+bins	poubelles
+hydrants	bouches d'incendie
+bollards	bornes
+post boxes	boîtes aux lettres
+bicycle stands	arceaux à vélos
+fields	champs
+grass	herbe
+forest floor	sol de forêt
+sand	sable
+gravel	gravier
+Ground from LiDAR	Sol depuis le LiDAR
+No asphalt texture was found in the installation's Texture folder: roads were left out	Aucune texture d'asphalte dans le dossier Texture de l'installation : les routes ont été laissées de côté
+No track spline in the catalogue: rails and tram tracks were left out	Aucun spline de voie dans le catalogue : rails et voies de tramway laissés de côté
+Map generator: objects	Générateur de carte : objets
+Map generator	Générateur de carte
+Ground layer for the map generator	Couche de sol pour le générateur de carte
+Ground by land use	Sol selon l'occupation du sol
+roads	routes
+divided	séparée
+made	en cours
+water areas	plans d'eau
+crossings	passages piétons
+fences and walls	clôtures et murs
+ground areas painted	zones de sol peintes
+Vegetation	Végétation
+Street lamps, furniture and street trees	Lampadaires, mobilier urbain et arbres de rue
+Plan ready	Plan prêt
+Roads:	Routes :
+lamps and furniture:	lampadaires et mobilier :
+fences and walls:	clôtures et murs :
+tracks:	voies :
+buildings made:	bâtiments générés :
+ground painted by land use	sol peint selon l'occupation du sol
+streets	rues
+divided (two carriageways made one)	séparée (deux chaussées réunies en une route)
+lanes from tags	voies issues des attributs
+measured on LiDAR	mesurées sur le LiDAR
+Slip roads merging:	Bretelles en convergence :
+[switch] but no path sets the points ([switchdir])	[switch] mais aucun chemin ne règle l'aiguillage ([switchdir])
+[switchdir] on path	[switchdir] sur le chemin
+that is no track	qui n'est pas une voie ferrée
+only one path sets the points: the train cannot be sent the other way	un seul chemin règle l'aiguillage : le train ne peut pas être envoyé de l'autre côté
+every [switchdir] is	tous les [switchdir] valent
+the points never change	l'aiguillage ne change jamais
+the paths that set the points do not part at one point	les chemins qui règlent l'aiguillage ne se séparent pas en un seul point
+tracks go on, no switch sets which	les voies continuent, aucun aiguillage ne choisit laquelle
+Tracks ending in the open	Voies qui finissent dans le vide
+Switch branches leading nowhere	Branches d'aiguillage qui ne mènent nulle part
+Switches whose data cannot work	Aiguillages dont les données ne peuvent pas fonctionner
+Tracks parting without a switch	Voies qui se séparent sans aiguillage
+A track ends here joined to no other (the ends must meet within 1.5 m, running on within 40°), away from the edge of the map and from any buffer stop: a tram or train runs off its end. Join it to the track it should run on into, or put a buffer stop there.	Une voie finit ici sans être jointe à aucune autre (les extrémités doivent se rejoindre à moins de 1,5 m, en se poursuivant à moins de 40°), loin du bord de la carte et de tout heurtoir : un tramway ou un train en sort. Joignez-la à la voie sur laquelle elle doit continuer, ou posez-y un heurtoir.
+A branch of a switch object leads on to no track: a train sent that way runs off its end. Lay a track from the branch, or draw the track off another one so that openMapper lays the switch.	Une branche d'un objet aiguillage ne mène à aucune voie : un train envoyé de ce côté en sort. Posez une voie depuis la branche, ou écartez une voie d'une autre pour qu'openMapper pose l'aiguillage.
+A switch object's file is not right: its paths set the points ([switchdir] after a [path]) so that the game cannot send a train both ways. It needs at least two tracks parting at its toe, each with its own [switchdir] within the [switch]'s positions. Use another switch, or put the file right.	Le fichier d'un objet aiguillage n'est pas correct : ses chemins règlent l'aiguillage ([switchdir] après un [path]) de sorte que le jeu ne peut pas envoyer un train des deux côtés. Il faut au moins deux voies ferrées qui se séparent à sa pointe, chacune avec son propre [switchdir] dans les positions du [switch]. Prenez un autre aiguillage, ou corrigez le fichier.
+Two or more tracks go on from the end of one, and no switch object stands there to set which: trams and trains cannot be sent one way or the other. Draw the branch off the track with the Tracks tool (it lays a switch), or put a switch object there and join the tracks to it.	Deux voies ou plus partent de l'extrémité d'une seule, et aucun objet aiguillage n'est là pour choisir laquelle : tramways et trains ne peuvent être envoyés ni d'un côté ni de l'autre. Écartez la branche avec l'outil Voies ferrées (il pose un aiguillage), ou posez-y un objet aiguillage et joignez-y les voies.
+Tile back as saved	Tuile comme enregistrée
+The tile has no saved file to go back to	La tuile n'a pas de fichier enregistré auquel revenir
+Tile back as saved:	Tuile comme enregistrée :
+Tools (the left bar)	Outils (la barre de gauche)
+Toolbox of presets…	Boîte de préréglages…
+Save the selection as a preset…	Enregistrer la sélection comme préréglage…
+Editors	Éditeurs
+Paths through a junction object…	Chemins à travers un objet carrefour…
+The top bar	La barre du haut
+From the real world	Depuis le monde réel
+Real place: satellite, terrain, OSM…	Lieu réel : satellite, terrain, OSM…
+Import LiDAR…	Importer le LiDAR…
+This map	Cette carte
+Check and fix	Vérifier et corriger
+Road types from LiDAR…	Types de route d'après le LiDAR…
+Drive it	La conduire
+Transit	Transports
+Import GTFS (stops, lines, timetable)…	Importer GTFS (arrêts, lignes, horaires)…
+On the road	Sur la route
+Draw custom shape	Dessiner une forme libre
+Primitives and lamps	Primitives et lampes
+Export tiles as OBJ or DirectX .x…	Exporter les tuiles en OBJ ou DirectX .x…
+Click a tile, Shift+click to add more. Writes the ground and every object, road and row of objects on those tiles into one OBJ for Blender, or one DirectX .x (choose the type in the file dialog).	Cliquez une tuile, Shift+clic pour en ajouter. Écrit le sol et chaque objet, route et rangée d'objets de ces tuiles dans un OBJ pour Blender, ou un DirectX .x (choisissez le type dans la boîte de dialogue du fichier).
+Spray brush: paint trees or any objects	Pinceau de dispersion : peindre des arbres ou n'importe quels objets
+Change the object's pictures or put on another look of it: one model, as many looks as you like, for one object or every one of its kind	Changer les images de l'objet ou lui poser un autre aspect : un modèle, autant d'aspects que vous voulez, pour un objet ou pour tous ceux de son genre
+Export OBJ…	Exporter OBJ…
+The building as a Wavefront OBJ with its textures (PNG)	Le bâtiment en Wavefront OBJ avec ses textures (PNG)
+UV layout…	Disposition UV…
+The selected building becomes a copy of its own with one texture (its look baked in; the others of its kind stay as they are), and its UV layout is written as a 2048 px PNG with that texture beside it: paint it, then put it on in Textures and looks	Le bâtiment sélectionné devient une copie à lui seul avec une seule texture (son aspect actuel y est figé ; les autres du même genre restent tels quels), et sa disposition UV est écrite en PNG de 2048 px avec cette texture à côté : peignez-la, puis posez-la dans Textures et aspects
+Texture offset	Décalage de texture
+Where along its textures the spline starts: the markings, sleepers or kerb stones slide along it (OMSI counts it on along a linked road)	L'endroit de ses textures où le spline commence : le marquage, les traverses ou les bordures glissent le long de lui (OMSI le poursuit le long d'une route liée)
+Spray it with the brush	Le disperser au pinceau
+Paint it over the map with the mouse held down, scattered and turned at random (the Objects tool's spray brush)	Peignez-le sur la carte avec le bouton de la souris enfoncé, dispersé et tourné au hasard (le pinceau de dispersion de l'outil Objets)
+Add to the spray mix	Ajouter au mélange du pinceau
+Shift+click more assets in the grid to spray a mix	Shift+clic sur d'autres ressources de la grille pour disperser un mélange
+Play the program: the drawing and the signal heads on the map show each second of it	Jouer le programme : le dessin et les têtes de signal sur la carte montrent chacune de ses secondes
+Stop: the map shows the lights as the game runs them again	Arrêt : la carte montre de nouveau les feux tels que le jeu les fait défiler
+Drag a ball of one of them: the matching balls of the others beside it come along, and splines lying side by side stay parallel	Faites glisser une boule de l'un d'eux : les boules correspondantes des autres à côté suivent, et les splines posés côte à côte restent parallèles
+Custom shape between them	Forme libre entre eux
+A custom shape filling the space between the selected splines (two kerbs, road edges), or what they close when they join round an outline. Its vertices, texture and Flip UV are then on the right	Une forme libre qui remplit l'espace entre les splines sélectionnés (deux bordures, des bords de route), ou ce qu'ils ferment quand ils se rejoignent en contour. Ses sommets, sa texture et Flip UV sont ensuite à droite
+Place the map on the Earth first (Real place: satellite, terrain, OSM…)	Placez d'abord la carte sur la Terre (Lieu réel : satellite, terrain, OSM…)
+Real place: satellite, terrain, OSM	Lieu réel : satellite, terrain, OSM
+Take out single-pixel spikes and pits	Retirer les pics et les creux d'un seul pixel
+A point of the data far above or below all the points round it (a building, a bridge or a hole the satellite saw) takes their height	Un point des données bien au-dessus ou au-dessous de tous les points autour (un bâtiment, un pont ou un trou vu par le satellite) prend leur hauteur
+Lay lakes and rivers flat at their banks (OpenStreetMap)	Aplanir lacs et rivières à la hauteur de leurs berges (OpenStreetMap)
+The water areas of OpenStreetMap are fetched with the heights; the ground under each is laid flat at the height of its banks	Les plans d'eau d'OpenStreetMap sont chargés avec les hauteurs ; le sol sous chacun est aplani à la hauteur de ses berges
+Generate the map from OpenStreetMap (+ LiDAR)	Générer la carte depuis OpenStreetMap (+ LiDAR)
+Precise placement	Placement précis
+Map point	Point de la carte
+The middle of what is selected in the view	Le milieu de ce qui est sélectionné dans la vue
+lies at	se trouve à
+latitude, longitude (paste from a web map)	latitude, longitude (collez depuis une carte web)
+Put it there	Le placer là
+The map moves so that this point lies at these coordinates; its turn and scale stay	La carte se déplace pour que ce point se trouve à ces coordonnées ; sa rotation et son échelle restent
+Keep as point 1	Garder comme point 1
+Keep as point 2	Garder comme point 2
+Fit turn and scale to the two points	Ajuster rotation et échelle aux deux points
+scale	échelle
+The two points lie on one another	Les deux points se superposent
+Move the map by	Déplacer la carte de
+South	Sud
+West	Ouest
+Metres on the ground to a metre of the map (1: true size)	Mètres au sol pour un mètre de carte (1 : taille réelle)
+True size	Taille réelle
+tiles show imagery made for an earlier placement.	tuiles affichent une imagerie faite pour un placement antérieur.
+Make it again	La refaire
+Bus	Bus
+Trolleybus	Trolleybus
+Tram	Tramway
+Monday	lundi
+Tuesday	mardi
+Wednesday	mercredi
+Thursday	jeudi
+Friday	vendredi
+Saturday	samedi
+Sunday	dimanche
+Reading the feed…	Lecture du flux…
+stops near the map	arrêts près de la carte
+routes through it	itinéraires qui la traversent
+Could not read the feed	Impossible de lire le flux
+A transit agency's GTFS timetable (a .zip): its stops put down at the roads of the map, its routes made lines with their trips, and its departures of a day the lines' tours. Build the roads first.	Un horaire GTFS d'un exploitant (un .zip) : ses arrêts posés aux routes de la carte, ses itinéraires devenus des lignes avec leurs trajets, et ses départs d'une journée en services des lignes. Construisez d'abord les routes.
+The map does not lie on the Earth yet: place it in Real place (Map menu, I) first.	La carte n'est pas encore posée sur la Terre : placez-la d'abord dans Lieu réel (menu Carte, I).
+Open a GTFS zip…	Ouvrir un zip GTFS…
+A folder…	Un dossier…
+A GTFS feed unpacked into a folder	Un flux GTFS décompressé dans un dossier
+Day	Jour
+The busiest weekday, every day	Le jour de semaine le plus chargé, pour chaque jour
+The weekday of the feed with the most trips; its tours run every day	Le jour de semaine du flux qui a le plus de trajets ; ses services circulent chaque jour
+Weekdays, Saturday and Sunday	Jours de semaine, samedi et dimanche
+The busiest of each, each with its own tours (Sunday's on holidays too)	Le plus chargé de chaque sorte, chacun avec ses propres services (ceux du dimanche aussi les jours fériés)
+On a date	À une date
+No such day in the feed's calendar	Ce jour n'existe pas dans le calendrier du flux
+Place stops at the nearest road	Placer les arrêts à la route la plus proche
+Each stop at the kerb of the road beside it, on the side its buses go, as one placed by hand; a stop with no road within 25 m is left out. Off: each where the feed has it.	Chaque arrêt au bord de la route d'à côté, du côté où vont ses bus, comme posé à la main ; un arrêt sans route à moins de 25 m est laissé de côté. Désactivé : chacun là où le flux le place.
+Leave out stops nearer the map's edge than	Laisser de côté les arrêts plus près du bord de la carte que
+Make lines, trips and tours	Créer les lignes, les trajets et les services
+A line for each route, a trip for each way it goes through the map's stops (the way found along the roads), and the day's departures put into tours	Une ligne par itinéraire, un trajet pour chaque sens qui passe par les arrêts de la carte (le chemin le long des routes est trouvé tout seul), et les départs du jour répartis en services
+Timetable from stop_times (exact)	Horaire depuis stop_times (exact)
+Each departure at the feed's own time, the times at the stops too	Chaque départ à l'heure propre du flux, et les heures aux arrêts aussi
+By headway (first to last, evenly)	Par intervalle (du premier au dernier, régulièrement)
+As many departures as the feed has, spread evenly from its first to its last	Autant de départs que dans le flux, répartis régulièrement du premier au dernier
+Stop object	Objet arrêt
+none in the catalogue	aucun dans le catalogue
+Stops on the map:	Arrêts sur la carte :
+off it	hors d'elle
+None of the chosen routes' stops on that day lie on the map	Aucun arrêt des itinéraires choisis ce jour-là ne se trouve sur la carte
+A real place? Map > Real place: find it, load the satellite and the terrain, then Generate the map from OpenStreetMap (+ LiDAR) builds its roads, buildings, trees, water and stops.	Un lieu réel ? Carte > Lieu réel : trouvez-le, chargez le satellite et le terrain, puis Générer la carte depuis OpenStreetMap (+ LiDAR) construit ses routes, bâtiments, arbres, eau et arrêts.
+The selection copied again and again, each copy a step on from the one before: the green ghosts show where they go	La sélection copiée encore et encore, chaque copie un pas plus loin que la précédente : les fantômes verts montrent où elles iront
+From one copy to the next: east, north and up	D'une copie à la suivante : est, nord et haut
+Each copy turned this much more than the one before, round its own middle	Chaque copie tournée d'autant de plus que la précédente, autour de son propre milieu
+Grow each	Faire grandir chacune
+Each object copy this much bigger than the one before (scaled copies of its type are made, as the scale handles make them)	Chaque copie d'objet d'autant plus grande que la précédente (des copies à l'échelle de son type sont faites, comme avec les poignées d'échelle)
+The copies follow a road and turn as it does: the selected road (it is not copied), else the nearest one	Les copies suivent une route et tournent avec elle : la route sélectionnée (elle n'est pas copiée), sinon la plus proche
+every 	tous les 
+selected	sélectionné
+copies, one undo step	copies, une étape d'annulation
+Make the copies	Faire les copies
+Select what is to be copied	Sélectionnez ce qui doit être copié
+Made:	Fait :
+Each selected object turned, tilted, grown and moved by its own random amount, up to these (a wood, rocks, a car park that looks lived in)	Chaque objet sélectionné tourné, incliné, agrandi et déplacé d'une valeur aléatoire qui lui est propre, jusqu'à ces limites (un bois, des rochers, un parking qui a l'air habité)
+Tilt	Inclinaison
+From the smaller to the larger, 1 being as it is (scaled copies of its type are made)	Du plus petit au plus grand, 1 étant tel quel (des copies à l'échelle de son type sont faites)
+One undo step; again for another throw	Une étape d'annulation ; encore une fois pour un autre tirage
+Select some objects	Sélectionnez quelques objets
+Randomized:	Réparti au hasard :
+Select what is to stay in sight first	Sélectionnez d'abord ce qui doit rester visible
+shows it all again	réaffiche tout
+Choose an object in the catalogue first	Choisissez d'abord un objet dans le catalogue
+Copies of the selection with an offset, a turn and a size step, or along a road	Copies de la sélection avec un décalage, une rotation et un pas de taille, ou le long d'une route
+Random turns, tilts, sizes and places for the selected objects	Rotations, inclinaisons, tailles et emplacements aléatoires pour les objets sélectionnés
+Replace with the chosen asset	Remplacer par la ressource choisie
+The selected objects become the object chosen in the catalogue, where they stand and turned as they were	Les objets sélectionnés deviennent l'objet choisi dans le catalogue, là où ils sont et tournés comme ils l'étaient
+Not drawn and not picked until shown again; the map files are not changed	Ni dessiné ni choisi tant qu'il n'est pas réaffiché ; les fichiers de la carte ne changent pas
+Only the selection stays in sight (isolate it)	Seule la sélection reste visible (l'isoler)
+Everything hidden is drawn again	Tout ce qui était masqué est de nouveau dessiné
+Hidden things	Éléments masqués
+Cordon	Cordon
+A box on the map: outside it nothing is drawn or picked. Only the view; the map is saved whole	Un cadre sur la carte : en dehors, rien n'est dessiné ni choisi. Seulement la vue ; la carte est enregistrée en entier
+Cordon on	Cordon activé
+Draw a cordon box first	Dessinez d'abord un cadre de cordon
+Draw a cordon box	Dessiner un cadre de cordon
+Click two corners on the map, or drag from one to the other	Cliquez deux coins sur la carte, ou faites glisser de l'un à l'autre
+The box round what is selected, 10 m more each way	Le cadre autour de la sélection, 10 m de plus de chaque côté
+Clear the cordon	Retirer le cordon
+The whole map in sight again	Toute la carte de nouveau visible
+Click to show them all again	Cliquez pour tout réafficher
+cordon	cordon
+The view is cut down to the cordon box. Click to see the whole map (right-click: more)	La vue est réduite au cadre du cordon. Cliquez pour voir toute la carte (clic droit : plus)
+The cordon is off. Click to cut the view down to its box again (right-click: more)	Le cordon est retiré. Cliquez pour réduire de nouveau la vue à son cadre (clic droit : plus)
+A point cloud (LAS, LAZ, XYZ) or an elevation GeoTIFF laid on the map as its ground	Un nuage de points (LAS, LAZ, XYZ) ou un GeoTIFF d'altitude posé sur la carte comme son sol
+Road types…	Types de route…
+The roads whose type does not fit what the LiDAR measured	Les routes dont le type ne correspond pas à ce que le LiDAR a mesuré
+LiDAR point clouds or elevation rasters	Nuages de points LiDAR ou grilles d'altitude
+Reading the files…	Lecture des fichiers…
+By its coordinates on the map's place on the Earth	D'après ses coordonnées sur l'emplacement de la carte sur la Terre
+By its coordinates, moved by hand	D'après ses coordonnées, déplacé à la main
+Its middle on the view's middle	Son milieu sur le milieu de la vue
+Its coordinate system is not known: its middle goes on the view's middle	Son système de coordonnées est inconnu : son milieu va au milieu de la vue
+The map is not placed on the Earth (Real place): its middle goes on the view's middle	La carte n'est pas placée sur la Terre (Lieu réel) : son milieu va au milieu de la vue
+The map has no tiles	La carte n'a pas de tuiles
+no ground points fell on the map's tiles	aucun point de sol n'est tombé sur les tuiles de la carte
+Gathering the points…	Rassemblement des points…
+The LiDAR import stopped	L'import LiDAR s'est arrêté
+The LiDAR could not be imported	Le LiDAR n'a pas pu être importé
+The LiDAR surface could not be kept with the map	La surface LiDAR n'a pas pu être conservée avec la carte
+The cloud covers none of the map's terrain	Le nuage ne couvre aucun terrain de la carte
+LiDAR laid on	LiDAR posé sur
+cells of ground	cellules de sol
+Road types from LiDAR	Types de route d'après le LiDAR
+Choose files…	Choisir des fichiers…
+Choose one or more files of one area. Classified clouds (ground = class 2) give the cleanest ground; LAZ is read as it is.	Choisissez un ou plusieurs fichiers d'une même zone. Les nuages classés (sol = classe 2) donnent le sol le plus net ; le LAZ est lu tel quel.
+points/m²	points/m²
+Coordinates	Coordonnées
+No ground class: the lowest point of each cell is taken as the ground	Pas de classe sol : le point le plus bas de chaque cellule est pris comme sol
+Classes	Classes
+Placement	Placement
+By coordinates	Par coordonnées
+Move by	Déplacer de
+east 	est 
+north 	nord 
+Blend at the edges	Fondre sur les bords
+Heights	Hauteurs
+The map's (base taken off)	Celles de la carte (base retirée)
+The height the map's fetched terrain was lowered by (or an earlier LiDAR import's) is taken off, so the ground lies near 0 m	La hauteur dont le terrain chargé de la carte a été abaissé (ou celle d'un import LiDAR antérieur) est retirée, pour que le sol soit près de 0 m
+Above the sea	Au-dessus de la mer
+Raise by	Rehausser de
+Detail	Détail
+Ground points only (class 2)	Points de sol seulement (classe 2)
+Roads and objects keep their heights: best done before building. The fine surface is kept with the map for the road types' fit.	Routes et objets gardent leurs hauteurs : à faire de préférence avant de construire. La surface fine est conservée avec la carte pour l'ajustement des types de route.
+Measured:	Mesuré :
+Few kerbs found: the edges are read from the asphalt	Peu de bordures trouvées : les bords sont lus sur l'asphalte
+Recommended:	Recommandé :
+The road's type fits	Le type de la route convient
+▾ other fits	▾ autres qui conviennent
+ · now	 · maintenant
+The map has no LiDAR yet: Terrain tool > Import LiDAR…	La carte n'a pas encore de LiDAR : outil Terrain > Importer le LiDAR…
+Look at every road	Examiner chaque route
+Apply all	Tout appliquer
+Roads given another type:	Routes passées à un autre type :
+Each road read across every 3 m: kerbs, the asphalt's width and the footways, compared with the road types of the catalogue	Chaque route lue tous les 3 m : bordures, largeur de l'asphalte et trottoirs, comparés aux types de route du catalogue
+Every road the LiDAR covers has a type that fits	Chaque route couverte par le LiDAR a un type qui convient
+Measured	Mesuré
+Recommended	Recommandé
+Download OSM for the map's area	Télécharger l'OSM de la zone de la carte
+Find the map's place above first	Trouvez d'abord l'emplacement de la carte plus haut
+Open a file (.osm, .json)…	Ouvrir un fichier (.osm, .json)…
+areas	zones
+the map's surface is used (heights of ground, buildings and trees)	la surface de la carte est utilisée (hauteurs du sol, des bâtiments et des arbres)
+LiDAR: none for this map (Map → LiDAR… imports it); OSM alone is used	LiDAR : aucun pour cette carte (Carte → LiDAR… l'importe) ; seul l'OSM est utilisé
+Reading the installation's models	Lecture des modèles de l'installation
+building models	modèles de bâtiments
+tree models	modèles d'arbres
+street furniture models	modèles de mobilier urbain
+ground textures	textures de sol
+asphalt found	asphalte trouvé
+no asphalt texture	pas de texture d'asphalte
+A street lamp model was found	Un modèle de lampadaire a été trouvé
+No street lamp model: openMapper's own lamp is made	Pas de modèle de lampadaire : le lampadaire propre à openMapper est créé
+What to make	Ce qu'il faut construire
+Roads and junctions	Routes et carrefours
+Footpaths and cycleways	Chemins piétons et pistes cyclables
+Zebra crossings at junctions	Passages piétons aux carrefours
+Street lamps	Lampadaires
+Along every street at its kerb, both sides of wide and divided ones; OSM's own lamps where a street has them. Without a lamp model in the installation, openMapper's own lamp that lights up at night	Le long de chaque rue à sa bordure, des deux côtés pour les rues larges et séparées ; les lampadaires propres d'OSM là où une rue en a. Sans modèle de lampadaire dans l'installation, le lampadaire propre à openMapper, qui s'allume la nuit
+Benches, bins, hydrants, bollards, post boxes	Bancs, poubelles, bouches d'incendie, bornes, boîtes aux lettres
+Where OSM has them, turned to the street; each with a fitting model of the installation	Là où OSM les a, tournés vers la rue ; chacun avec un modèle adapté de l'installation
+Fences and walls	Clôtures et murs
+Where OSM draws them, with the installation's fence and wall splines; cut where they would cross a road	Là où OSM les trace, avec les splines de clôture et de mur de l'installation ; coupés là où ils traverseraient une route
+Bus and tram stops	Arrêts de bus et de tramway
+Buildings from OSM footprints (with their parts)	Bâtiments depuis les emprises OSM (avec leurs parties)
+Make 3D buildings (heights, roof shapes)	Faire des bâtiments 3D (hauteurs, formes de toit)
+library models where they fit	modèles de la bibliothèque là où ils conviennent
+0: every building made from its footprint. Higher: a model of the installation is put where its size fits the footprint this well	0 : chaque bâtiment est fait depuis son emprise. Plus haut : un modèle de l'installation est posé là où sa taille convient à l'emprise à ce point
+Woods, parks, tree rows, hedges	Bois, parcs, rangées d'arbres, haies
+trees a hectare in woods	arbres par hectare dans les bois
+Where LiDAR does not show the crowns themselves	Là où le LiDAR ne montre pas les houppiers eux-mêmes
+Trees along residential streets	Arbres le long des rues résidentielles
+In the verge behind the sidewalk, where there is room before the houses	Sur l'accotement derrière le trottoir, là où il reste de la place avant les maisons
+Paint the ground by land use	Peindre le sol selon l'occupation du sol
+Grass in parks and lawns, forest floor in woods, fields, sand, gravel by railways: with the installation's ground textures, each on its own layer	Herbe dans les parcs et les pelouses, sol de forêt dans les bois, champs, sable, gravier le long des voies : avec les textures de sol de l'installation, chacune sur sa propre couche
+The map has no LiDAR surface (Map → LiDAR…)	La carte n'a pas de surface LiDAR (Carte → LiDAR…)
+Left-hand traffic	Circulation à gauche
+Variation 	Variation 
+The same variation gives the same map every time; another one picks other models and turns	La même variation donne la même carte à chaque fois ; une autre choisit d'autres modèles et d'autres rotations
+Plan, then generate	D'abord le plan, puis la génération
+Work out the plan	Établir le plan
+How it was read	Comment cela a été lu
+Generate (one undo step)	Générer (une étape d'annulation)
+Import roads by hand instead (types per road class, bus lines)…	Importer les routes à la main à la place (types par classe de route, lignes de bus)…
+Download failed:	Échec du téléchargement :
+The plan could not be made (see the log)	Le plan n'a pas pu être établi (voir le journal)
+LiDAR	LiDAR
+Load the terrain heights first (Real place): the roads follow the ground as it is when they are built.	Chargez d'abord les hauteurs du terrain (Lieu réel) : les routes suivent le sol tel qu'il est au moment où elles sont construites.
+Objects only	Objets seulement
+Splines	Splines
+Roads and splines only	Routes et splines seulement
+hidden	masqué
+Show all	Tout afficher
+Selection sets	Ensembles de sélection
+Save the selection as a set	Enregistrer la sélection comme ensemble
+Kept until the map is closed: a click selects it again (Shift: adds it). Unlike a group, its things are picked one by one as before	Conservé jusqu'à la fermeture de la carte : un clic le sélectionne de nouveau (Shift : l'ajoute). Contrairement à un groupe, ses éléments se choisissent un par un comme avant
+Select something first	Sélectionnez d'abord quelque chose
+Select it again (Shift: add it to the selection)	Le sélectionner de nouveau (Shift : l'ajouter à la sélection)
+Forget this set	Oublier cet ensemble
+Saved as	Enregistré sous
+Hidden: click to show it	Masqué : cliquez pour l'afficher
+Partly hidden: click to hide all of it	En partie masqué : cliquez pour tout masquer
+Click to hide it in the view (the map files are not changed)	Cliquez pour le masquer dans la vue (les fichiers de la carte ne changent pas)
+Hide or show it	Le masquer ou l'afficher
+Hide or show all of them	Tous les masquer ou les afficher
+Replace the selection with the chosen asset	Remplacer la sélection par la ressource choisie
+Custom shape: draw on the map	Forme libre : dessiner sur la carte
+Custom shape from the selected splines	Forme libre depuis les splines sélectionnés
+Generate the map from OpenStreetMap…	Générer la carte depuis OpenStreetMap…
+Import GTFS…	Importer GTFS…
+Cordon on / off	Cordon activé / désactivé
+Suggest types for all roads from LiDAR	Proposer des types pour toutes les routes d'après le LiDAR
+Original	Original
+look:	aspect :
+Looks — click one to put it on	Aspects — cliquez-en un pour le poser
+Put on:	Poser sur :
+all of this kind on the map	tous ceux de ce genre sur la carte
+Every object on the map of the same file as the selected ones	Chaque objet de la carte du même fichier que ceux sélectionnés
+Select the objects to put the look on first	Sélectionnez d'abord les objets sur lesquels poser l'aspect
+This object has no textures to change.	Cet objet n'a pas de textures à changer.
+Before	Avant
+After	Après
+Another picture…	Une autre image…
+Put a picture of your own in its place (or drop one onto this window): it is made the original's size	Mettre une image à vous à sa place (ou déposez-en une sur cette fenêtre) : elle est mise à la taille de l'originale
+Own picture off	Retirer l'image personnelle
+Hue	Teinte
+Saturation	Saturation
+Brightness	Luminosité
+Contrast	Contraste
+Laid over the picture, its light and dark kept: a white sign takes the colour, its black letters stay black	Posée sur l'image, ses clairs et ses foncés conservés : un panneau blanc prend la couleur, ses lettres noires restent noires
+left–right	gauche–droite
+up–down	haut–bas
+As the original	Comme l'original
+New look:	Nouvel aspect :
+The pictures as changed here saved as a look of their own (the original is not touched) and put on the objects chosen above	Les images telles que changées ici, enregistrées comme un aspect à part (l'original n'est pas touché) et posées sur les objets choisis plus haut
+Save as new look	Enregistrer comme nouvel aspect
+A look of that name is there already	Un aspect de ce nom existe déjà
+Look saved:	Aspect enregistré :
+Every object wearing this look changes with it	Chaque objet qui porte cet aspect change avec lui
+Save into	Enregistrer dans
+Delete look	Supprimer l'aspect
+The objects wearing it go back to the original	Les objets qui le portent reviennent à l'original
+Delete its files?	Supprimer ses fichiers ?
+The original stays as it is: changes are saved as a look of its own.	L'original reste tel quel : les changements sont enregistrés comme un aspect à part.
+Custom shapes	Formes libres
+A surface of your own (a square, a platform, a pavement, an island): click its outline on the map, or pick roads or kerbs first and make it between them. Its vertices, texture, Flip UV and Fit To Mesh are on the right once it is made	Une surface à vous (une place, un quai, un trottoir, un îlot) : cliquez son contour sur la carte, ou choisissez d'abord des routes ou des bordures et faites-la entre elles. Ses sommets, sa texture, Flip UV et Fit To Mesh sont à droite une fois qu'elle est faite
+Click the hole's vertices inside the shape, one after another round it	Cliquez les sommets du trou à l'intérieur de la forme, l'un après l'autre tout autour
+Click the shape's vertices on the ground or a road, one after another round it	Cliquez les sommets de la forme sur le sol ou une route, l'un après l'autre tout autour
+The first vertex clicked again, or Enter, closes the outline. A right click, Esc or Backspace takes the last vertex back	Le premier sommet cliqué de nouveau, ou Enter, ferme le contour. Un clic droit, Esc ou Backspace retire le dernier sommet
+Vertices:	Sommets :
+Close the outline (Enter)	Fermer le contour (Enter)
+Last vertex back (Esc)	Dernier sommet en arrière (Esc)
+Stop drawing: no shape is made	Arrêter le dessin : aucune forme n'est faite
+Then: drag its vertices, Ctrl+click on an edge adds one, Tab when done. Its texture, Flip UV and Fit To Mesh are in the properties on the right	Ensuite : faites glisser ses sommets, Ctrl+clic sur une arête en ajoute un, Tab quand c'est fini. Sa texture, Flip UV et Fit To Mesh sont dans les propriétés à droite
+Flip U	Retourner U
+Flip the texture left to right (mirror along U); again to put it back	Retourner la texture de gauche à droite (miroir le long de U) ; encore une fois pour la remettre
+Flip V	Retourner V
+Flip the texture top to bottom (mirror along V); again to put it back	Retourner la texture de haut en bas (miroir le long de V) ; encore une fois pour la remettre
+Place the map on the Earth first (Map > Real place)	Placez d'abord la carte sur la Terre (Carte > Lieu réel)

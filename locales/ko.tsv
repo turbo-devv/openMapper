@@ -5509,3 +5509,467 @@ Place buildings and trees with Objects	오브젝트 도구로 건물과 나무�
 Add a start point and bus stops with Game logic	게임 로직으로 시작 지점과 정류장을 추가합니다
 Drive it in openOMSI with Test drive	시험 주행으로 openOMSI에서 달려 봅니다
 What you build follows the ground: roads, paths and tracks take its height (off: they run level from where they start)	만드는 것이 지면을 따라갑니다. 도로, 경로, 선로가 지면 높이를 따릅니다(끄면 시작 높이로 평평하게 진행)
+Connect these two paths	이 두 경로를 연결
+Select one path, then the other with Shift+click	경로 하나를 고른 뒤 Shift+클릭으로 다른 하나
+A new spline is laid between a free path of each, so those paths meet. The splines themselves are not linked. This is not J	각각의 빈 경로 사이에 새 스플라인이 놓여 경로가 만납니다. 스플라인 자체는 연결되지 않습니다. 이것은 J가 아닙니다
+These two have no path	이 둘에는 경로가 없습니다
+UV layout of the building	건물의 UV 배치
+Export the building	건물 내보내기
+Files written:	기록한 파일:
+the selected building is now a copy of its own to paint (Textures and looks puts the painted picture on)	선택한 건물은 이제 칠하기 위한 자기 자신의 복사본입니다(칠한 그림은 「텍스처와 외관」에서 입힙니다)
+The building could not be exported	건물을 내보낼 수 없습니다
+Select an object to change its textures	텍스처를 바꿀 오브젝트를 선택하세요
+Look put on:	외관을 입힘:
+Look deleted; back to the original:	외관을 삭제함. 원본으로 되돌림:
+The look could not be deleted	외관을 삭제할 수 없습니다
+Export tiles	타일 내보내기
+This object has no openMapper source	이 오브젝트에는 openMapper 원본이 없습니다
+painted	칠함
+Hide the selection	선택 숨기기
+Hide everything else (isolate the selection)	나머지 모두 숨기기(선택만 남기기)
+Show everything hidden	숨긴 것 모두 표시
+Paste special: copies with an offset, turn and size step…	특수 붙여넣기: 간격, 회전, 크기 단계가 있는 복사본…
+Hide everything else	나머지 모두 숨기기
+Paste special…	특수 붙여넣기…
+Randomize…	무작위화…
+Cordon to the selection	선택에 맞춰 코든
+Cordon off: the whole map	코든 끄기: 맵 전체
+Paths through this junction…	이 교차로를 지나는 경로…
+Textures and looks…	텍스처와 외관…
+Export the building (OBJ)…	건물 내보내기(OBJ)…
+UV layout to paint…	칠하기 위한 UV 배치…
+Export as OBJ or .x…	OBJ 또는 .x로 내보내기…
+Back as last saved	마지막 저장 상태로 되돌리기
+Only the selection stays in sight, as Hammer's isolate; the map files are not changed	선택만 화면에 남습니다. Hammer의 Isolate와 같으며 맵 파일은 바뀌지 않습니다
+Everything hidden is drawn again (and selected, when it is a handful)	숨겼던 것이 다시 그려집니다(얼마 안 되면 선택되기도 합니다)
+Copies of the selection with an offset, a turn and a size step, or along a road; one undo step	선택을 간격, 회전, 크기 단계로, 또는 도로를 따라 복사합니다. 실행 취소는 한 단계입니다
+Each selected object turned, tilted, grown and moved by its own random amount	선택한 각 오브젝트가 저마다 무작위 양만큼 회전, 기울기, 확대, 이동됩니다
+Outside a box round the selection nothing is drawn or picked; only the view, the map is saved whole	선택 주위 상자 밖은 그려지지도 집어지지도 않습니다. 보기만 바뀌고 맵은 통째로 저장됩니다
+The cordon box goes: everything is drawn again	코든 상자가 사라지면 모든 것이 다시 그려집니다
+Its looks (texture variants) side by side; one click puts one on, or change a picture of it	외관(텍스처 변형)을 나란히 둡니다. 한 번 클릭하면 입히거나, 그림을 바꿀 수 있습니다
+The made building as a Wavefront OBJ with its textures (PNG)	만든 건물을 텍스처(PNG)가 있는 Wavefront OBJ로
+This building becomes a copy of its own with one texture; its UV layout (2048 px PNG) and that texture are written to paint on	이 건물은 텍스처가 하나인 자기 복사본이 됩니다. UV 배치(2048 px PNG)와 그 텍스처가 칠할 수 있게 기록됩니다
+The tile's ground, roads and objects written as an OBJ or DirectX .x model	타일의 지면, 도로, 오브젝트를 OBJ 또는 DirectX .x 모델로 기록합니다
+This tile alone read again from the saved map: its changes since go, the other tiles keep theirs (Undo brings them back)	이 타일만 저장된 맵에서 다시 읽습니다. 그 뒤의 변경은 사라지고 다른 타일은 유지됩니다(실행 취소로 되돌릴 수 있습니다)
+No changes since it was saved	저장한 뒤 변경이 없습니다
+Visibility	가시성
+Hide it, hide everything else, lock it, cut the view down to it	숨기기, 나머지 숨기기, 잠그기, 보기를 여기까지 자르기
+The view is cut down to the cordon; the status bar turns it off	보기가 코든까지 잘려 있습니다. 상태 표시줄에서 끕니다
+No road within 60 m to put the copies along	복사본을 따라 놓을 도로가 60 m 안에 없습니다
+No copies to make	만들 복사본이 없습니다
+Paste special	특수 붙여넣기
+Randomize	무작위화
+Cordon: click one corner on the map, then the other (or drag); Esc calls it off	코든: 맵에서 한쪽 모서리를 클릭한 다음 다른 쪽을 클릭하세요(또는 드래그). Esc로 취소합니다
+The cordon box is too small	코든 상자가 너무 작습니다
+Set	세트
+Stops placed:	놓은 정류장:
+already there:	이미 있음:
+no road near:	근처에 도로 없음:
+off the map:	맵 밖:
+trips:	운행:
+found their way:	길을 찾음:
+tours:	운행 순번:
+departures:	출발:
+Stops from GTFS	GTFS의 정류장
+Import GTFS	GTFS 가져오기
+Lines from GTFS	GTFS의 노선
+not given	지정되지 않음
+latitude / longitude	위도 / 경도
+not supported: placed at the view	지원하지 않음: 보기 중심에 놓입니다
+never classified	분류된 적 없음
+unclassified	미분류
+low vegetation	낮은 식생
+medium vegetation	중간 식생
+high vegetation	높은 식생
+building	건물
+noise	노이즈
+rail	레일
+road surface	노면
+bridge deck	교량 상판
+high noise	강한 노이즈
+class	클래스
+the cloud cannot be placed on the map	점군을 맵에 놓을 수 없습니다
+the cloud is empty	점군이 비어 있습니다
+the cloud lies outside the map's tiles	점군이 맵의 타일 밖에 있습니다
+Import LiDAR	LiDAR 가져오기
+Road type from LiDAR	LiDAR로 본 도로 유형
+street lamps	가로등
+benches	벤치
+bins	쓰레기통
+hydrants	소화전
+bollards	볼라드
+post boxes	우체통
+bicycle stands	자전거 거치대
+fields	밭
+grass	잔디
+forest floor	숲 바닥
+sand	모래
+gravel	자갈
+Ground from LiDAR	LiDAR로 본 지면
+No asphalt texture was found in the installation's Texture folder: roads were left out	설치본의 Texture 폴더에서 아스팔트 텍스처를 찾지 못했습니다. 도로는 만들지 않았습니다
+No track spline in the catalogue: rails and tram tracks were left out	카탈로그에 선로 스플라인이 없습니다. 철도와 트램 선로는 만들지 않았습니다
+Map generator: objects	맵 생성기: 오브젝트
+Map generator	맵 생성기
+Ground layer for the map generator	맵 생성기용 지면 레이어
+Ground by land use	토지 이용에 따른 지면
+roads	도로
+divided	분리됨
+made	만드는 중
+water areas	수역
+crossings	횡단
+fences and walls	울타리와 담
+ground areas painted	칠한 지면 구역
+Vegetation	식생
+Street lamps, furniture and street trees	가로등, 가로 시설물, 가로수
+Plan ready	계획 준비됨
+Roads:	도로:
+lamps and furniture:	가로등과 시설물:
+fences and walls:	울타리와 담:
+tracks:	선로:
+buildings made:	만든 건물:
+ground painted by land use	토지 이용에 따라 칠한 지면
+streets	거리
+divided (two carriageways made one)	분리됨(두 차도를 하나의 도로로)
+lanes from tags	태그에서 온 차선
+measured on LiDAR	LiDAR로 측정함
+Slip roads merging:	합류하는 연결로:
+[switch] but no path sets the points ([switchdir])	[switch]가 있지만 어떤 경로도 분기기 위치를 정하지 않습니다([switchdir])
+[switchdir] on path	경로의 [switchdir]
+that is no track	선로가 아님
+only one path sets the points: the train cannot be sent the other way	분기기 위치를 정하는 경로가 하나뿐입니다. 열차를 다른 방향으로 보낼 수 없습니다
+every [switchdir] is	모든 [switchdir]이 같음
+the points never change	분기기가 바뀌지 않음
+the paths that set the points do not part at one point	분기기 위치를 정하는 경로가 한 점에서 갈라지지 않음
+tracks go on, no switch sets which	선로는 이어지지만 어느 쪽으로 갈지 정하는 분기기가 없음
+Tracks ending in the open	허공에서 끝나는 선로
+Switch branches leading nowhere	아무 데도 이어지지 않는 분기기 가지
+Switches whose data cannot work	데이터가 작동할 수 없는 분기기
+Tracks parting without a switch	분기기 없이 갈라지는 선로
+A track ends here joined to no other (the ends must meet within 1.5 m, running on within 40°), away from the edge of the map and from any buffer stop: a tram or train runs off its end. Join it to the track it should run on into, or put a buffer stop there.	선로가 다른 것과 이어지지 않은 채 여기서 끝납니다(끝은 1.5 m 이내에서 만나고, 진행 방향은 40° 이내여야 합니다). 맵 가장자리에서도, 차막이에서도 멀리 떨어져 있습니다. 트램이나 열차가 끝에서 벗어납니다. 이어져야 할 선로에 연결하거나 그곳에 차막이를 놓으세요.
+A branch of a switch object leads on to no track: a train sent that way runs off its end. Lay a track from the branch, or draw the track off another one so that openMapper lays the switch.	분기기 오브젝트의 한 가지가 어떤 선로로도 이어지지 않습니다. 그쪽으로 보낸 열차는 끝에서 벗어납니다. 가지에서 선로를 놓거나, 다른 선로에서 갈라 그려 openMapper가 분기기를 놓게 하세요.
+A switch object's file is not right: its paths set the points ([switchdir] after a [path]) so that the game cannot send a train both ways. It needs at least two tracks parting at its toe, each with its own [switchdir] within the [switch]'s positions. Use another switch, or put the file right.	분기기 오브젝트의 파일이 올바르지 않습니다. 경로가 분기기 위치([path] 뒤의 [switchdir])를 정하는 방식이 게임이 열차를 양쪽으로 보낼 수 없게 되어 있습니다. 첨단에서 갈라지는 선로가 적어도 두 개 필요하고, 각각 [switch]의 위치 안에 자기 [switchdir]이 있어야 합니다. 다른 분기기를 쓰거나 파일을 고치세요.
+Two or more tracks go on from the end of one, and no switch object stands there to set which: trams and trains cannot be sent one way or the other. Draw the branch off the track with the Tracks tool (it lays a switch), or put a switch object there and join the tracks to it.	한 선로의 끝에서 둘 이상의 선로가 이어지는데, 어느 쪽으로 갈지 정하는 분기기 오브젝트가 없습니다. 트램과 열차를 어느 한쪽으로 보낼 수 없습니다. 선로 도구로 가지를 갈라 그리세요(분기기가 놓입니다). 또는 그곳에 분기기 오브젝트를 놓고 선로를 잇으세요.
+Tile back as saved	저장했을 때의 타일
+The tile has no saved file to go back to	되돌릴 저장된 파일이 없는 타일입니다
+Tile back as saved:	저장했을 때의 타일:
+Tools (the left bar)	도구(왼쪽 막대)
+Toolbox of presets…	프리셋 도구 상자…
+Save the selection as a preset…	선택을 프리셋으로 저장…
+Editors	편집기
+Paths through a junction object…	교차로 오브젝트를 지나는 경로…
+The top bar	위쪽 막대
+From the real world	실제 세계에서
+Real place: satellite, terrain, OSM…	실제 장소: 위성, 지형, OSM…
+Import LiDAR…	LiDAR 가져오기…
+This map	이 맵
+Check and fix	검사와 수정
+Road types from LiDAR…	LiDAR로 본 도로 유형…
+Drive it	주행
+Transit	대중교통
+Import GTFS (stops, lines, timetable)…	GTFS 가져오기(정류장, 노선, 시간표)…
+On the road	도로 위
+Draw custom shape	임의 형태 그리기
+Primitives and lamps	기본 도형과 등
+Export tiles as OBJ or DirectX .x…	타일을 OBJ 또는 DirectX .x로 내보내기…
+Click a tile, Shift+click to add more. Writes the ground and every object, road and row of objects on those tiles into one OBJ for Blender, or one DirectX .x (choose the type in the file dialog).	타일을 클릭하고, Shift+클릭으로 더 추가하세요. 그 타일의 지면과 모든 오브젝트, 도로, 오브젝트 줄이 Blender용 OBJ 하나 또는 DirectX .x 하나로 기록됩니다(형식은 파일 대화상자에서 고릅니다).
+Spray brush: paint trees or any objects	스프레이 브러시: 나무나 아무 오브젝트나 칠하기
+Change the object's pictures or put on another look of it: one model, as many looks as you like, for one object or every one of its kind	오브젝트의 그림을 바꾸거나 다른 외관을 입히세요. 모델은 하나이고 외관은 원하는 만큼, 오브젝트 하나 또는 같은 종류 전부
+Export OBJ…	OBJ 내보내기…
+The building as a Wavefront OBJ with its textures (PNG)	텍스처(PNG)가 있는 Wavefront OBJ로서의 건물
+UV layout…	UV 배치…
+The selected building becomes a copy of its own with one texture (its look baked in; the others of its kind stay as they are), and its UV layout is written as a 2048 px PNG with that texture beside it: paint it, then put it on in Textures and looks	선택한 건물은 텍스처가 하나인 자기 복사본이 됩니다(지금의 모습이 구워지며, 같은 종류 나머지는 그대로입니다). UV 배치는 그 텍스처와 함께 2048 px PNG로 기록됩니다. 칠한 뒤 「텍스처와 외관」에서 입히세요
+Texture offset	텍스처 오프셋
+Where along its textures the spline starts: the markings, sleepers or kerb stones slide along it (OMSI counts it on along a linked road)	스플라인의 텍스처가 어디서부터 시작하는지입니다. 노면 표시, 침목, 연석이 그것을 따라 밀립니다(OMSI는 연결된 도로를 따라 이어서 셉니다)
+Spray it with the brush	브러시로 뿌리기
+Paint it over the map with the mouse held down, scattered and turned at random (the Objects tool's spray brush)	마우스 버튼을 누른 채 맵 위에 칠합니다. 흩어지고 무작위로 돌아갑니다(오브젝트 도구의 스프레이 브러시)
+Add to the spray mix	스프레이 혼합에 추가
+Shift+click more assets in the grid to spray a mix	격자에서 다른 에셋을 Shift+클릭하면 혼합을 뿌립니다
+Play the program: the drawing and the signal heads on the map show each second of it	프로그램 재생: 그림과 맵의 신호등이 매초를 보여 줍니다
+Stop: the map shows the lights as the game runs them again	정지: 맵이 게임이 켜는 대로 다시 신호를 보여 줍니다
+Drag a ball of one of them: the matching balls of the others beside it come along, and splines lying side by side stay parallel	그중 하나의 공을 드래그하세요. 옆에 있는 나머지 것의 대응 공이 따라오고, 나란히 놓인 스플라인은 평행을 유지합니다
+Custom shape between them	그 사이의 임의 형태
+A custom shape filling the space between the selected splines (two kerbs, road edges), or what they close when they join round an outline. Its vertices, texture and Flip UV are then on the right	선택한 스플라인 사이(연석 둘, 도로 가장자리)의 공간을 채우는 임의 형태, 또는 윤곽으로 맞닿아 닫는 형태입니다. 꼭짓점, 텍스처, Flip UV는 오른쪽에 있습니다
+Place the map on the Earth first (Real place: satellite, terrain, OSM…)	먼저 맵을 지구 위에 놓으세요(실제 장소: 위성, 지형, OSM…)
+Real place: satellite, terrain, OSM	실제 장소: 위성, 지형, OSM
+Take out single-pixel spikes and pits	한 픽셀짜리 돌출과 구멍 제거
+A point of the data far above or below all the points round it (a building, a bridge or a hole the satellite saw) takes their height	주위 모든 점보다 훨씬 높거나 낮은 데이터 점(위성이 본 건물, 다리, 구멍)은 그 높이를 받습니다
+Lay lakes and rivers flat at their banks (OpenStreetMap)	호수와 강을 둑 높이로 평평하게(OpenStreetMap)
+The water areas of OpenStreetMap are fetched with the heights; the ground under each is laid flat at the height of its banks	OpenStreetMap의 수역을 높이와 함께 가져옵니다. 각 수역 아래 지면은 둑 높이로 평평해집니다
+Generate the map from OpenStreetMap (+ LiDAR)	OpenStreetMap(+ LiDAR)으로 맵 생성
+Precise placement	정밀 배치
+Map point	맵 지점
+The middle of what is selected in the view	보기에 선택된 것의 가운데
+lies at	있는 곳
+latitude, longitude (paste from a web map)	위도, 경도(웹 지도에서 붙여넣기)
+Put it there	거기에 놓기
+The map moves so that this point lies at these coordinates; its turn and scale stay	이 지점이 이 좌표에 오도록 맵이 움직입니다. 회전과 축척은 그대로입니다
+Keep as point 1	점 1로 기억
+Keep as point 2	점 2로 기억
+Fit turn and scale to the two points	두 점에 맞춰 회전과 축척 맞추기
+scale	축척
+The two points lie on one another	두 점이 서로 겹칩니다
+Move the map by	맵을 이만큼 이동
+South	남쪽
+West	서쪽
+Metres on the ground to a metre of the map (1: true size)	맵 1미터에 해당하는 지면의 미터(1: 실제 크기)
+True size	실제 크기
+tiles show imagery made for an earlier placement.	개의 타일이 이전 배치용으로 만든 영상을 보여 줍니다.
+Make it again	다시 만들기
+Bus	버스
+Trolleybus	트롤리버스
+Tram	트램
+Monday	월요일
+Tuesday	화요일
+Wednesday	수요일
+Thursday	목요일
+Friday	금요일
+Saturday	토요일
+Sunday	일요일
+Reading the feed…	피드를 읽는 중…
+stops near the map	맵 근처 정류장
+routes through it	그곳을 지나는 노선
+Could not read the feed	피드를 읽을 수 없습니다
+A transit agency's GTFS timetable (a .zip): its stops put down at the roads of the map, its routes made lines with their trips, and its departures of a day the lines' tours. Build the roads first.	교통 기관의 GTFS 시간표(.zip)입니다. 정류장은 맵의 도로에 놓이고, 노선은 운행이 있는 선이 되며, 하루의 출발은 선의 운행 순번이 됩니다. 먼저 도로를 만드세요.
+The map does not lie on the Earth yet: place it in Real place (Map menu, I) first.	맵이 아직 지구 위에 있지 않습니다. 먼저 실제 장소(맵 메뉴, I)에서 놓으세요.
+Open a GTFS zip…	GTFS zip 열기…
+A folder…	폴더…
+A GTFS feed unpacked into a folder	폴더로 풀어 둔 GTFS 피드
+Day	날
+The busiest weekday, every day	가장 붐비는 평일, 매일
+The weekday of the feed with the most trips; its tours run every day	피드에서 운행이 가장 많은 평일입니다. 그 운행 순번은 매일 운행됩니다
+Weekdays, Saturday and Sunday	평일, 토요일, 일요일
+The busiest of each, each with its own tours (Sunday's on holidays too)	각 종류의 가장 붐비는 날이며, 각각 자기 운행 순번이 있습니다(일요일 것은 공휴일에도)
+On a date	날짜에
+No such day in the feed's calendar	피드 달력에 그런 날이 없습니다
+Place stops at the nearest road	가장 가까운 도로에 정류장 놓기
+Each stop at the kerb of the road beside it, on the side its buses go, as one placed by hand; a stop with no road within 25 m is left out. Off: each where the feed has it.	각 정류장은 옆 도로의 연석, 버스가 가는 쪽에, 손으로 놓은 것처럼 놓입니다. 25 m 안에 도로가 없는 정류장은 빠집니다. 끄면 피드에 있는 바로 그 자리에 놓입니다.
+Leave out stops nearer the map's edge than	맵 가장자리에 이보다 가까운 정류장은 빼기
+Make lines, trips and tours	노선, 운행, 운행 순번 만들기
+A line for each route, a trip for each way it goes through the map's stops (the way found along the roads), and the day's departures put into tours	노선마다 선 하나, 맵 정류장을 지나는 방향마다 운행 하나(길은 도로를 따라 찾습니다). 그날의 출발은 운행 순번에 넣습니다
+Timetable from stop_times (exact)	stop_times의 시간표(정확)
+Each departure at the feed's own time, the times at the stops too	각 출발은 피드의 자기 시각이며, 정류장 시각도 그렇습니다
+By headway (first to last, evenly)	배차 간격으로(첫차부터 막차까지 고르게)
+As many departures as the feed has, spread evenly from its first to its last	피드와 같은 수의 출발을 첫차부터 막차까지 고르게 펼칩니다
+Stop object	정류장 오브젝트
+none in the catalogue	카탈로그에 없음
+Stops on the map:	맵 위의 정류장:
+off it	그 밖
+None of the chosen routes' stops on that day lie on the map	그날 고른 노선의 정류장 중 맵 위에 있는 것이 없습니다
+A real place? Map > Real place: find it, load the satellite and the terrain, then Generate the map from OpenStreetMap (+ LiDAR) builds its roads, buildings, trees, water and stops.	실제 장소인가요? 맵 > 실제 장소에서 찾고, 위성과 지형을 불러온 다음, OpenStreetMap(+ LiDAR)으로 맵 생성이 도로, 건물, 나무, 물, 정류장을 만듭니다.
+The selection copied again and again, each copy a step on from the one before: the green ghosts show where they go	선택이 거듭 복사되고, 각 복사본은 이전 것보다 한 단계 더 갑니다. 녹색 유령이 갈 곳을 보여 줍니다
+From one copy to the next: east, north and up	한 복사본에서 다음까지: 동쪽, 북쪽, 위
+Each copy turned this much more than the one before, round its own middle	각 복사본은 이전 것보다 이만큼 더, 자기 중심을 축으로 돌아갑니다
+Grow each	각각 키우기
+Each object copy this much bigger than the one before (scaled copies of its type are made, as the scale handles make them)	각 오브젝트 복사본은 이전 것보다 이만큼 더 큽니다(그 유형의 크기 조절 복사본이 만들어지며, 크기 핸들이 만드는 것과 같습니다)
+The copies follow a road and turn as it does: the selected road (it is not copied), else the nearest one	복사본은 도로를 따라가며 도로가 도는 대로 돕니다. 선택한 도로(그것은 복사되지 않습니다), 없으면 가장 가까운 도로
+every 	매 
+selected	선택됨
+copies, one undo step	복사본, 실행 취소 한 단계
+Make the copies	복사본 만들기
+Select what is to be copied	복사할 것을 선택하세요
+Made:	만듦:
+Each selected object turned, tilted, grown and moved by its own random amount, up to these (a wood, rocks, a car park that looks lived in)	선택한 각 오브젝트가 이 한계까지 저마다 무작위로 회전, 기울기, 확대, 이동됩니다(숲, 바위, 사람 사는 듯한 주차장)
+Tilt	기울기
+From the smaller to the larger, 1 being as it is (scaled copies of its type are made)	더 작은 쪽에서 더 큰 쪽까지, 1은 그대로입니다(그 유형의 크기 조절 복사본이 만들어집니다)
+One undo step; again for another throw	실행 취소 한 단계. 다시 하면 다른 결과가 나옵니다
+Select some objects	오브젝트를 선택하세요
+Randomized:	무작위화함:
+Select what is to stay in sight first	먼저 화면에 남을 것을 선택하세요
+shows it all again	모두 다시 보여 줍니다
+Choose an object in the catalogue first	먼저 카탈로그에서 오브젝트를 고르세요
+Copies of the selection with an offset, a turn and a size step, or along a road	선택을 간격, 회전, 크기 단계로, 또는 도로를 따라 복사
+Random turns, tilts, sizes and places for the selected objects	선택한 오브젝트의 무작위 회전, 기울기, 크기, 위치
+Replace with the chosen asset	고른 에셋으로 바꾸기
+The selected objects become the object chosen in the catalogue, where they stand and turned as they were	선택한 오브젝트는 카탈로그에서 고른 오브젝트가 됩니다. 있던 자리와 돌린 방향은 그대로입니다
+Not drawn and not picked until shown again; the map files are not changed	다시 보일 때까지 그려지지도 집어지지도 않습니다. 맵 파일은 바뀌지 않습니다
+Only the selection stays in sight (isolate it)	선택만 화면에 남습니다(분리)
+Everything hidden is drawn again	숨긴 것이 다시 그려집니다
+Hidden things	숨긴 것
+Cordon	코든
+A box on the map: outside it nothing is drawn or picked. Only the view; the map is saved whole	맵 위의 상자입니다. 밖은 그려지지도 집어지지도 않습니다. 보기만 바뀌고 맵은 통째로 저장됩니다
+Cordon on	코든 켜짐
+Draw a cordon box first	먼저 코든 상자를 그리세요
+Draw a cordon box	코든 상자 그리기
+Click two corners on the map, or drag from one to the other	맵에서 모서리 두 곳을 클릭하거나, 한쪽에서 다른 쪽으로 드래그하세요
+The box round what is selected, 10 m more each way	선택된 것 주위의 상자, 각 방향으로 10 m 더
+Clear the cordon	코든 지우기
+The whole map in sight again	맵 전체가 다시 보입니다
+Click to show them all again	클릭하면 모두 다시 보입니다
+cordon	코든
+The view is cut down to the cordon box. Click to see the whole map (right-click: more)	보기가 코든 상자까지 잘려 있습니다. 클릭하면 맵 전체가 보입니다(오른쪽 클릭: 더 보기)
+The cordon is off. Click to cut the view down to its box again (right-click: more)	코든이 꺼져 있습니다. 클릭하면 보기가 다시 그 상자까지 잘립니다(오른쪽 클릭: 더 보기)
+A point cloud (LAS, LAZ, XYZ) or an elevation GeoTIFF laid on the map as its ground	점군(LAS, LAZ, XYZ) 또는 고도 GeoTIFF를 맵의 지면으로 놓습니다
+Road types…	도로 유형…
+The roads whose type does not fit what the LiDAR measured	유형이 LiDAR 측정과 맞지 않는 도로
+LiDAR point clouds or elevation rasters	LiDAR 점군 또는 고도 래스터
+Reading the files…	파일을 읽는 중…
+By its coordinates on the map's place on the Earth	지구 위 맵 위치의 좌표로
+By its coordinates, moved by hand	좌표로, 손으로 옮김
+Its middle on the view's middle	가운데를 보기의 가운데에
+Its coordinate system is not known: its middle goes on the view's middle	좌표계를 알 수 없습니다. 가운데가 보기의 가운데로 갑니다
+The map is not placed on the Earth (Real place): its middle goes on the view's middle	맵이 지구 위에 놓여 있지 않습니다(실제 장소). 가운데가 보기의 가운데로 갑니다
+The map has no tiles	맵에 타일이 없습니다
+no ground points fell on the map's tiles	지면 점이 맵의 타일에 하나도 떨어지지 않았습니다
+Gathering the points…	점을 모으는 중…
+The LiDAR import stopped	LiDAR 가져오기가 멈췄습니다
+The LiDAR could not be imported	LiDAR를 가져올 수 없습니다
+The LiDAR surface could not be kept with the map	LiDAR 표면을 맵과 함께 보관할 수 없습니다
+The cloud covers none of the map's terrain	점군이 맵의 지형을 전혀 덮지 않습니다
+LiDAR laid on	LiDAR를 올려 놓음
+cells of ground	지면 칸
+Road types from LiDAR	LiDAR로 본 도로 유형
+Choose files…	파일 선택…
+Choose one or more files of one area. Classified clouds (ground = class 2) give the cleanest ground; LAZ is read as it is.	한 지역의 파일을 하나 이상 고르세요. 분류된 점군(지면 = 클래스 2)이 가장 깨끗한 지면을 줍니다. LAZ는 있는 그대로 읽습니다.
+points/m²	점/m²
+Coordinates	좌표
+No ground class: the lowest point of each cell is taken as the ground	지면 클래스가 없습니다. 각 칸의 가장 낮은 점을 지면으로 봅니다
+Classes	클래스
+Placement	배치
+By coordinates	좌표로
+Move by	이동량
+east 	동쪽 
+north 	북쪽 
+Blend at the edges	가장자리 섞기
+Heights	높이
+The map's (base taken off)	맵의 것(기준을 뺌)
+The height the map's fetched terrain was lowered by (or an earlier LiDAR import's) is taken off, so the ground lies near 0 m	불러온 맵 지형을 내린 높이(또는 이전 LiDAR 가져오기의 높이)를 빼므로, 지면이 0 m 근처에 놓입니다
+Above the sea	해수면 위
+Raise by	올리기
+Detail	세부
+Ground points only (class 2)	지면 점만(클래스 2)
+Roads and objects keep their heights: best done before building. The fine surface is kept with the map for the road types' fit.	도로와 오브젝트는 높이를 유지합니다. 건설 전에 하는 것이 좋습니다. 자세한 표면은 도로 유형을 맞추려고 맵과 함께 보관됩니다.
+Measured:	측정됨:
+Few kerbs found: the edges are read from the asphalt	연석이 적습니다. 가장자리는 아스팔트에서 읽습니다
+Recommended:	권장:
+The road's type fits	도로 유형이 맞습니다
+▾ other fits	▾ 다른 맞는 유형
+ · now	 · 현재
+The map has no LiDAR yet: Terrain tool > Import LiDAR…	맵에 아직 LiDAR가 없습니다: 지형 도구 > LiDAR 가져오기…
+Look at every road	모든 도로 살펴보기
+Apply all	모두 적용
+Roads given another type:	다른 유형이 된 도로:
+Each road read across every 3 m: kerbs, the asphalt's width and the footways, compared with the road types of the catalogue	각 도로를 3 m마다 읽습니다. 연석, 아스팔트 폭, 보도를 카탈로그의 도로 유형과 비교합니다
+Every road the LiDAR covers has a type that fits	LiDAR가 덮는 모든 도로에 맞는 유형이 있습니다
+Measured	측정됨
+Recommended	권장
+Download OSM for the map's area	맵 영역의 OSM 다운로드
+Find the map's place above first	먼저 위에서 맵의 장소를 찾으세요
+Open a file (.osm, .json)…	파일 열기(.osm, .json)…
+areas	영역
+the map's surface is used (heights of ground, buildings and trees)	맵의 표면을 씁니다(지면, 건물, 나무의 높이)
+LiDAR: none for this map (Map → LiDAR… imports it); OSM alone is used	LiDAR: 이 맵에는 없습니다(맵 → LiDAR…로 가져옵니다). OSM만 씁니다
+Reading the installation's models	설치본의 모델을 읽는 중
+building models	건물 모델
+tree models	나무 모델
+street furniture models	가로 시설물 모델
+ground textures	지면 텍스처
+asphalt found	아스팔트를 찾음
+no asphalt texture	아스팔트 텍스처 없음
+A street lamp model was found	가로등 모델을 찾았습니다
+No street lamp model: openMapper's own lamp is made	가로등 모델이 없습니다. openMapper의 자체 등이 만들어집니다
+What to make	만들 것
+Roads and junctions	도로와 교차로
+Footpaths and cycleways	보행로와 자전거 도로
+Zebra crossings at junctions	교차로의 횡단보도
+Street lamps	가로등
+Along every street at its kerb, both sides of wide and divided ones; OSM's own lamps where a street has them. Without a lamp model in the installation, openMapper's own lamp that lights up at night	모든 거리의 연석을 따라, 넓거나 분리된 길은 양쪽에 놓습니다. 거리에 OSM 가로등이 있으면 그것을 따릅니다. 설치본에 등 모델이 없으면 밤에 켜지는 openMapper 자체 등을 놓습니다
+Benches, bins, hydrants, bollards, post boxes	벤치, 쓰레기통, 소화전, 볼라드, 우체통
+Where OSM has them, turned to the street; each with a fitting model of the installation	OSM에 있는 곳에, 거리를 향해 돌리고, 각각 설치본의 알맞은 모델로
+Fences and walls	울타리와 담
+Where OSM draws them, with the installation's fence and wall splines; cut where they would cross a road	OSM이 그린 곳에, 설치본의 울타리·담 스플라인으로. 도로를 가로지를 곳은 자릅니다
+Bus and tram stops	버스와 트램 정류장
+Buildings from OSM footprints (with their parts)	OSM 윤곽으로 만든 건물(부분 포함)
+Make 3D buildings (heights, roof shapes)	3D 건물 만들기(높이, 지붕 형태)
+library models where they fit	맞는 곳에 라이브러리 모델
+0: every building made from its footprint. Higher: a model of the installation is put where its size fits the footprint this well	0: 모든 건물을 윤곽으로 만듭니다. 더 높으면, 설치본 모델의 크기가 윤곽에 이만큼 맞을 때 그 모델을 놓습니다
+Woods, parks, tree rows, hedges	숲, 공원, 가로수 줄, 생울타리
+trees a hectare in woods	숲에서 헥타르당 나무
+Where LiDAR does not show the crowns themselves	LiDAR가 수관 자체를 보여 주지 않는 곳
+Trees along residential streets	주거 거리를 따라 나무
+In the verge behind the sidewalk, where there is room before the houses	보도 뒤 노견, 집까지 여유가 있는 곳
+Paint the ground by land use	토지 이용에 따라 지면 칠하기
+Grass in parks and lawns, forest floor in woods, fields, sand, gravel by railways: with the installation's ground textures, each on its own layer	공원과 잔디밭의 잔디, 숲의 숲 바닥, 밭, 철로 옆 모래와 자갈을 설치본의 지면 텍스처로, 각각 자기 레이어에
+The map has no LiDAR surface (Map → LiDAR…)	맵에 LiDAR 표면이 없습니다(맵 → LiDAR…)
+Left-hand traffic	좌측 통행
+Variation 	변형 
+The same variation gives the same map every time; another one picks other models and turns	같은 변형은 매번 같은 맵을 줍니다. 다른 변형은 다른 모델과 회전을 고릅니다
+Plan, then generate	계획한 다음 생성
+Work out the plan	계획 세우기
+How it was read	읽힌 방식
+Generate (one undo step)	생성(실행 취소 한 단계)
+Import roads by hand instead (types per road class, bus lines)…	대신 도로를 손으로 가져오기(도로 등급별 유형, 버스 노선)…
+Download failed:	다운로드 실패:
+The plan could not be made (see the log)	계획을 세울 수 없습니다(기록을 보세요)
+LiDAR	LiDAR
+Load the terrain heights first (Real place): the roads follow the ground as it is when they are built.	먼저 지형 높이를 불러오세요(실제 장소). 도로는 만들 때의 지면을 따릅니다.
+Objects only	오브젝트만
+Splines	스플라인
+Roads and splines only	도로와 스플라인만
+hidden	숨김
+Show all	모두 표시
+Selection sets	선택 세트
+Save the selection as a set	선택을 세트로 저장
+Kept until the map is closed: a click selects it again (Shift: adds it). Unlike a group, its things are picked one by one as before	맵을 닫을 때까지 유지됩니다. 클릭하면 다시 선택됩니다(Shift: 추가). 그룹과 달리 안의 것은 예전처럼 하나씩 집어집니다
+Select something first	먼저 무언가를 선택하세요
+Select it again (Shift: add it to the selection)	다시 선택(Shift: 선택에 추가)
+Forget this set	이 세트 잊기
+Saved as	저장한 이름
+Hidden: click to show it	숨김: 클릭하면 표시
+Partly hidden: click to hide all of it	일부 숨김: 클릭하면 전부 숨김
+Click to hide it in the view (the map files are not changed)	클릭하면 보기에서 숨깁니다(맵 파일은 바뀌지 않습니다)
+Hide or show it	숨기거나 표시
+Hide or show all of them	전부 숨기거나 표시
+Replace the selection with the chosen asset	선택을 고른 에셋으로 바꾸기
+Custom shape: draw on the map	임의 형태: 맵에 그리기
+Custom shape from the selected splines	선택한 스플라인으로 임의 형태
+Generate the map from OpenStreetMap…	OpenStreetMap으로 맵 생성…
+Import GTFS…	GTFS 가져오기…
+Cordon on / off	코든 켜기 / 끄기
+Suggest types for all roads from LiDAR	LiDAR로 모든 도로의 유형 제안
+Original	원본
+look:	외관:
+Looks — click one to put it on	외관 — 클릭하면 입힙니다
+Put on:	입힐 대상:
+all of this kind on the map	맵에 있는 이 종류 전부
+Every object on the map of the same file as the selected ones	선택한 것과 같은 파일의, 맵에 있는 모든 오브젝트
+Select the objects to put the look on first	먼저 외관을 입힐 오브젝트를 선택하세요
+This object has no textures to change.	이 오브젝트에는 바꿀 텍스처가 없습니다.
+Before	이전
+After	이후
+Another picture…	다른 그림…
+Put a picture of your own in its place (or drop one onto this window): it is made the original's size	자기 그림을 그 자리에 넣습니다(또는 이 창에 끌어 놓기). 원본 크기로 만들어집니다
+Own picture off	자기 그림 끄기
+Hue	색조
+Saturation	채도
+Brightness	밝기
+Contrast	대비
+Laid over the picture, its light and dark kept: a white sign takes the colour, its black letters stay black	그림 위에 얹히며 밝고 어두움은 유지됩니다. 흰 표지는 색을 받고, 검은 글자는 검게 남습니다
+left–right	왼쪽–오른쪽
+up–down	위–아래
+As the original	원본과 같이
+New look:	새 외관:
+The pictures as changed here saved as a look of their own (the original is not touched) and put on the objects chosen above	여기서 바꾼 그림이 자기 외관으로 저장되고(원본은 건드리지 않음) 위에서 고른 오브젝트에 입혀집니다
+Save as new look	새 외관으로 저장
+A look of that name is there already	그 이름의 외관이 이미 있습니다
+Look saved:	외관 저장됨:
+Every object wearing this look changes with it	이 외관을 입은 모든 오브젝트가 함께 바뀝니다
+Save into	저장 위치
+Delete look	외관 삭제
+The objects wearing it go back to the original	그것을 입은 오브젝트는 원본으로 돌아갑니다
+Delete its files?	그 파일을 삭제할까요?
+The original stays as it is: changes are saved as a look of its own.	원본은 그대로입니다. 변경은 자기 외관으로 저장됩니다.
+Custom shapes	임의 형태
+A surface of your own (a square, a platform, a pavement, an island): click its outline on the map, or pick roads or kerbs first and make it between them. Its vertices, texture, Flip UV and Fit To Mesh are on the right once it is made	자기만의 면(광장, 승강장, 보도, 섬)입니다. 맵에서 윤곽을 클릭하거나, 먼저 도로나 연석을 집어 그 사이에 만드세요. 만들어지면 꼭짓점, 텍스처, Flip UV, Fit To Mesh가 오른쪽에 있습니다
+Click the hole's vertices inside the shape, one after another round it	형태 안의 구멍 꼭짓점을, 둘레를 따라 하나씩 클릭하세요
+Click the shape's vertices on the ground or a road, one after another round it	지면이나 도로 위의 형태 꼭짓점을, 둘레를 따라 하나씩 클릭하세요
+The first vertex clicked again, or Enter, closes the outline. A right click, Esc or Backspace takes the last vertex back	첫 꼭짓점을 다시 클릭하거나 Enter를 누르면 윤곽이 닫힙니다. 오른쪽 클릭, Esc, Backspace는 마지막 꼭짓점을 되돌립니다
+Vertices:	꼭짓점:
+Close the outline (Enter)	윤곽 닫기(Enter)
+Last vertex back (Esc)	마지막 꼭짓점 되돌리기(Esc)
+Stop drawing: no shape is made	그리기 중단: 형태가 만들어지지 않습니다
+Then: drag its vertices, Ctrl+click on an edge adds one, Tab when done. Its texture, Flip UV and Fit To Mesh are in the properties on the right	그다음: 꼭짓점을 드래그하고, 변을 Ctrl+클릭하면 꼭짓점이 추가되며, 끝나면 Tab입니다. 텍스처, Flip UV, Fit To Mesh는 오른쪽 속성에 있습니다
+Flip U	Flip U
+Flip the texture left to right (mirror along U); again to put it back	텍스처를 좌우로 뒤집습니다(U를 따라 대칭). 다시 하면 돌아옵니다
+Flip V	Flip V
+Flip the texture top to bottom (mirror along V); again to put it back	텍스처를 위아래로 뒤집습니다(V를 따라 대칭). 다시 하면 돌아옵니다
+Place the map on the Earth first (Map > Real place)	먼저 맵을 지구 위에 놓으세요(맵 > 실제 장소)

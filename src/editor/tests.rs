@@ -290,6 +290,44 @@ fn two_path_ends_join_and_a_gap_gets_a_piece() {
     assert!((b.pos[1] - 40.0).abs() < 0.5, "it now starts where the first ends, at y {:.1}", b.pos[1]);
 }
 
+/// A new spline is laid so one path runs from a free path of the first to a free path of the
+/// second. The two splines stay unlinked (J is what links them).
+#[test]
+fn two_paths_are_joined_by_a_new_spline_and_the_splines_stay_unlinked() {
+    let dir = std::env::temp_dir().join(format!("openmapper-path-join-{}", std::process::id()));
+    let _ = std::fs::remove_dir_all(&dir);
+    std::fs::create_dir_all(dir.join("Splines")).unwrap();
+    std::fs::write(
+        dir.join("Splines").join("road.sli"),
+        "[texture]\r\na.bmp\r\n[profile]\r\n0\r\n[profilepnt]\r\n-4\r\n0\r\n0\r\n0.2\r\n[profilepnt]\r\n4\r\n0\r\n1\r\n0.2\r\n[path]\r\n0\r\n2\r\n0\r\n3\r\n0\r\n",
+    )
+    .unwrap();
+    omsi_cfg::add_content_root(dir.clone());
+    let mut doc = flat_map(1);
+    add_spline(&mut doc, (0, 0), 1, 100.0, 100.0, 0.0, 30.0, 0, 0);
+    add_spline(&mut doc, (0, 0), 2, 100.0, 180.0, 0.0, 20.0, 0, 0);
+    let mut ed = Editor::default();
+    ed.open(doc);
+    ed.selected = Some(Sel::Spline((0, 0), 1));
+    ed.also = vec![Sel::Spline((0, 0), 2)];
+    ed.connect_selected_splines();
+    let doc = ed.doc.as_ref().unwrap();
+    let a = doc.find_spline(1).unwrap().1;
+    let b = doc.find_spline(2).unwrap().1;
+    assert_eq!((a.prev_id, a.next_id, b.prev_id, b.next_id), (0, 0, 0, 0), "the splines are not linked");
+    assert!((a.pos[1] - 100.0).abs() < 0.01 && (a.length - 30.0).abs() < 0.01, "the first spline is unchanged");
+    let made: Vec<_> = doc.tiles[&(0, 0)].tile.splines.iter().filter(|s| !s.deleted && s.id != 1 && s.id != 2).collect();
+    assert_eq!(made.len(), 1, "one new spline, {:?}", made.iter().map(|s| s.id).collect::<Vec<_>>());
+    assert_eq!((made[0].prev_id, made[0].next_id), (0, 0));
+    let c = omsi_geometry::SplineCurve::from_map(made[0], crate::doc::tile_origin((0, 0)));
+    let p0 = c.offset_point(0.0, 2.0, 0.0);
+    let p1 = c.offset_point(made[0].length, 2.0, 0.0);
+    assert!((p0.x - 102.0).abs() < 0.05 && (p0.y - 130.0).abs() < 0.05, "leaves the first path at {p0:?}");
+    assert!((p1.x - 102.0).abs() < 0.05 && (p1.y - 180.0).abs() < 0.05, "arrives on the second path at {p1:?}");
+    omsi_cfg::remove_content_root(&dir);
+    let _ = std::fs::remove_dir_all(&dir);
+}
+
 /// A click gives what the camera is looking at.
 ///
 /// Splines used to be ranked by their place on the ground alone: a bridge's deck and the

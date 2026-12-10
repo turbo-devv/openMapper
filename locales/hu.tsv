@@ -5509,3 +5509,467 @@ Place buildings and trees with Objects	Helyezz el épületeket és fákat az Obj
 Add a start point and bus stops with Game logic	Adj hozzá kezdőpontot és megállókat a Játéklogika eszközzel
 Drive it in openOMSI with Test drive	Vezess rajta az openOMSI-ban: Tesztvezetés
 What you build follows the ground: roads, paths and tracks take its height (off: they run level from where they start)	Amit építesz, követi a talajt: az utak, ösvények és sínek átveszik a magasságát (ki: a kezdőponttól vízszintesen futnak)
+Connect these two paths	E két út összekötése
+Select one path, then the other with Shift+click	Válasszon egy utat, majd a másikat Shift+kattintással
+A new spline is laid between a free path of each, so those paths meet. The splines themselves are not linked. This is not J	Mindkettő egy szabad útja közé új spline kerül, hogy az utak találkozzanak. Maguk a spline-ok nem kapcsolódnak. Ez nem a J
+These two have no path	Ennek a kettőnek nincs útja
+UV layout of the building	Az épület UV-kiosztása
+Export the building	Az épület exportálása
+Files written:	Írt fájlok:
+the selected building is now a copy of its own to paint (Textures and looks puts the painted picture on)	a kijelölt épület most saját másolat festéshez (a Textúrák és megjelenések felteszi a festett képet)
+The building could not be exported	Az épületet nem sikerült exportálni
+Select an object to change its textures	Jelölj ki egy objektumot a textúrái módosításához
+Look put on:	Megjelenés felhelyezve:
+Look deleted; back to the original:	Megjelenés törölve; vissza az eredetihez:
+The look could not be deleted	A megjelenést nem sikerült törölni
+Export tiles	Csempék exportálása
+This object has no openMapper source	Ennek az objektumnak nincs openMapper-forrása
+painted	festett
+Hide the selection	A kijelölés elrejtése
+Hide everything else (isolate the selection)	Minden más elrejtése (csak a kijelölés marad)
+Show everything hidden	Minden elrejtett megjelenítése
+Paste special: copies with an offset, turn and size step…	Irányított beillesztés: másolatok eltolással, forgatással és méretlépéssel…
+Hide everything else	Minden más elrejtése
+Paste special…	Irányított beillesztés…
+Randomize…	Véletlenszerűsítés…
+Cordon to the selection	Kordon a kijelölésre
+Cordon off: the whole map	Kordon ki: az egész térkép
+Paths through this junction…	Útvonalak ezen a csomóponton…
+Textures and looks…	Textúrák és megjelenések…
+Export the building (OBJ)…	Az épület exportálása (OBJ)…
+UV layout to paint…	UV-kiosztás festéshez…
+Export as OBJ or .x…	Exportálás OBJ vagy .x formátumban…
+Back as last saved	Vissza az utoljára mentetthez
+Only the selection stays in sight, as Hammer's isolate; the map files are not changed	Csak a kijelölés marad látható, mint az isolate a Hammerben; a térképfájlok nem változnak
+Everything hidden is drawn again (and selected, when it is a handful)	Minden elrejtett újra rajzolódik (és kijelölődik, ha kevés)
+Copies of the selection with an offset, a turn and a size step, or along a road; one undo step	A kijelölés másolatai eltolással, forgatással és méretlépéssel, vagy egy út mentén; egy visszavonási lépés
+Each selected object turned, tilted, grown and moved by its own random amount	Minden kijelölt objektum a saját véletlen mértékével elforgatva, döntve, növelve és elmozdítva
+Outside a box round the selection nothing is drawn or picked; only the view, the map is saved whole	A kijelölés körüli kereten kívül semmi sem rajzolódik vagy választható; csak a nézet, a térkép egészben mentődik
+The cordon box goes: everything is drawn again	A kordonkeret eltűnik: minden újra rajzolódik
+Its looks (texture variants) side by side; one click puts one on, or change a picture of it	A megjelenései (textúraváltozatok) egymás mellett; egy kattintás feltesz egyet, vagy módosítsd egy képét
+The made building as a Wavefront OBJ with its textures (PNG)	Az elkészített épület Wavefront OBJ-ként a textúráival (PNG)
+This building becomes a copy of its own with one texture; its UV layout (2048 px PNG) and that texture are written to paint on	Ez az épület saját másolattá válik egy textúrával; az UV-kiosztása (2048 px PNG) és az a textúra festéshez íródik ki
+The tile's ground, roads and objects written as an OBJ or DirectX .x model	A csempe talaja, útjai és objektumai OBJ vagy DirectX .x modellként írva
+This tile alone read again from the saved map: its changes since go, the other tiles keep theirs (Undo brings them back)	Csak ez a csempe olvasódik újra a mentett térképből: az azóta tett változásai elvesznek, a többi csempe megtartja a sajátját (a Visszavonás visszaállítja)
+No changes since it was saved	Nincs változás a mentés óta
+Visibility	Láthatóság
+Hide it, hide everything else, lock it, cut the view down to it	Elrejtés, minden más elrejtése, zárolás, a nézet leszűkítése rá
+The view is cut down to the cordon; the status bar turns it off	A nézet a kordonra van szűkítve; az állapotsor kikapcsolja
+No road within 60 m to put the copies along	Nincs út 60 m-en belül, amely mentén a másolatok elhelyezhetők
+No copies to make	Nincs létrehozandó másolat
+Paste special	Irányított beillesztés
+Randomize	Véletlenszerűsítés
+Cordon: click one corner on the map, then the other (or drag); Esc calls it off	Kordon: kattints az egyik sarokra a térképen, majd a másikra (vagy húzd); az Esc megszakítja
+The cordon box is too small	A kordonkeret túl kicsi
+Set	Készlet
+Stops placed:	Elhelyezett megállók:
+already there:	már ott voltak:
+no road near:	nincs út a közelben:
+off the map:	a térképen kívül:
+trips:	menetek:
+found their way:	útvonallal:
+tours:	fordák:
+departures:	indulások:
+Stops from GTFS	Megállók a GTFS-ből
+Import GTFS	GTFS importálása
+Lines from GTFS	Vonalak a GTFS-ből
+not given	nincs megadva
+latitude / longitude	szélesség / hosszúság
+not supported: placed at the view	nem támogatott: a nézet közepére kerül
+never classified	soha nem osztályozott
+unclassified	osztályozatlan
+low vegetation	alacsony növényzet
+medium vegetation	közepes növényzet
+high vegetation	magas növényzet
+building	épület
+noise	zaj
+rail	sín
+road surface	útfelület
+bridge deck	híd pályalemeze
+high noise	erős zaj
+class	osztály
+the cloud cannot be placed on the map	a felhő nem helyezhető a térképre
+the cloud is empty	a felhő üres
+the cloud lies outside the map's tiles	a felhő a térkép csempéin kívül esik
+Import LiDAR	LiDAR importálása
+Road type from LiDAR	Úttípus a LiDAR-ból
+street lamps	utcai lámpák
+benches	padok
+bins	kukák
+hydrants	tűzcsapok
+bollards	terelőoszlopok
+post boxes	postaládák
+bicycle stands	kerékpártámaszok
+fields	szántók
+grass	fű
+forest floor	erdei aljnövényzet
+sand	homok
+gravel	kavics
+Ground from LiDAR	Talaj a LiDAR-ból
+No asphalt texture was found in the installation's Texture folder: roads were left out	A telepítés Texture mappájában nem található aszfalttextúra: az utak kimaradtak
+No track spline in the catalogue: rails and tram tracks were left out	Nincs vágányspline a katalógusban: a sínek és a villamosvágányok kimaradtak
+Map generator: objects	Térképgenerátor: objektumok
+Map generator	Térképgenerátor
+Ground layer for the map generator	Talajréteg a térképgenerátorhoz
+Ground by land use	Talaj területhasználat szerint
+roads	utak
+divided	osztott
+made	készül
+water areas	vízfelületek
+crossings	gyalogátkelők
+fences and walls	kerítések és falak
+ground areas painted	festett talajterületek
+Vegetation	Növényzet
+Street lamps, furniture and street trees	Utcai lámpák, utcabútor és utcai fák
+Plan ready	A terv kész
+Roads:	Utak:
+lamps and furniture:	lámpák és bútorok:
+fences and walls:	kerítések és falak:
+tracks:	vágányok:
+buildings made:	épületek létrehozva:
+ground painted by land use	talaj festve területhasználat szerint
+streets	utcák
+divided (two carriageways made one)	osztott (két pálya egy útként)
+lanes from tags	sávok a címkékből
+measured on LiDAR	LiDAR-on mérve
+Slip roads merging:	Becsatlakozó felhajtók:
+[switch] but no path sets the points ([switchdir])	[switch], de egyetlen útvonal sem állítja a váltót ([switchdir])
+[switchdir] on path	[switchdir] az útvonalon
+that is no track	ami nem vágány
+only one path sets the points: the train cannot be sent the other way	csak egy útvonal állítja a váltót: a vonat nem küldhető a másik irányba
+every [switchdir] is	minden [switchdir] egyenlő
+the points never change	a váltó állása soha nem változik
+the paths that set the points do not part at one point	a váltót állító útvonalak nem egy pontból válnak szét
+tracks go on, no switch sets which	a vágányok továbbmennek, nincs váltó, amely választana
+Tracks ending in the open	A semmibe futó vágányok
+Switch branches leading nowhere	Sehol sem vezető váltóágak
+Switches whose data cannot work	Váltók, amelyeknek az adatai nem működhetnek
+Tracks parting without a switch	Váltó nélküli vágányelágazások
+A track ends here joined to no other (the ends must meet within 1.5 m, running on within 40°), away from the edge of the map and from any buffer stop: a tram or train runs off its end. Join it to the track it should run on into, or put a buffer stop there.	Egy vágány itt úgy ér véget, hogy semmihez sem csatlakozik (a végeknek 1,5 m-en belül és legfeljebb 40°-os szögben kell találkozniuk), távol a térkép szélétől és ütközőbaktól: a villamos vagy a vonat lefut a végéről. Kösd össze azzal a vágánnyal, amelyre át kell mennie, vagy tegyél oda ütközőbakot.
+A branch of a switch object leads on to no track: a train sent that way runs off its end. Lay a track from the branch, or draw the track off another one so that openMapper lays the switch.	Egy váltóobjektum ága nem folytatódik vágányban: az arra küldött vonat lefut a végéről. Fektess vágányt az ágtól, vagy ágazz le egy másik vágányról, hogy az openMapper maga tegye le a váltót.
+A switch object's file is not right: its paths set the points ([switchdir] after a [path]) so that the game cannot send a train both ways. It needs at least two tracks parting at its toe, each with its own [switchdir] within the [switch]'s positions. Use another switch, or put the file right.	Egy váltóobjektum fájlja hibás: az útvonalai úgy állítják a váltót ([switchdir] egy [path] után), hogy a játék nem tudja mindkét irányba küldeni a vonatot. Legalább két vágány kell, amelyek a csúcsnál válnak szét, mindegyik saját [switchdir] értékkel a [switch] állásain belül. Használj másik váltót, vagy javítsd a fájlt.
+Two or more tracks go on from the end of one, and no switch object stands there to set which: trams and trains cannot be sent one way or the other. Draw the branch off the track with the Tracks tool (it lays a switch), or put a switch object there and join the tracks to it.	Egy vágány végéről kettő vagy több megy tovább, és nincs ott váltóobjektum, amely választana: a villamos és a vonat nem küldhető egyik vagy másik irányba. Ágazz le a Vágányok eszközzel (az lerak egy váltót), vagy tegyél oda egy váltóobjektumot, és kösd hozzá a vágányokat.
+Tile back as saved	Csempe vissza a mentett állapotra
+The tile has no saved file to go back to	A csempének nincs mentett fájlja, amelyhez vissza lehetne térni
+Tile back as saved:	Csempe vissza a mentett állapotra:
+Tools (the left bar)	Eszközök (a bal sáv)
+Toolbox of presets…	Előbeállítások készlete…
+Save the selection as a preset…	A kijelölés mentése készletként…
+Editors	Szerkesztők
+Paths through a junction object…	Útvonalak egy csomópont-objektumon…
+The top bar	A felső sáv
+From the real world	A való világból
+Real place: satellite, terrain, OSM…	Valódi hely: műhold, terep, OSM…
+Import LiDAR…	LiDAR importálása…
+This map	Ez a térkép
+Check and fix	Ellenőrzés és javítás
+Road types from LiDAR…	Úttípusok a LiDAR-ból…
+Drive it	Vezesd végig
+Transit	Tömegközlekedés
+Import GTFS (stops, lines, timetable)…	GTFS importálása (megállók, vonalak, menetrend)…
+On the road	Az úton
+Draw custom shape	Egyéni alakzat rajzolása
+Primitives and lamps	Primitívek és lámpák
+Export tiles as OBJ or DirectX .x…	Csempék exportálása OBJ vagy DirectX .x formátumban…
+Click a tile, Shift+click to add more. Writes the ground and every object, road and row of objects on those tiles into one OBJ for Blender, or one DirectX .x (choose the type in the file dialog).	Kattints egy csempére, a Shift+kattintás újabbat ad hozzá. A talajt és minden objektumot, utat és objektumsort ezeken a csempéken egy OBJ-be írja a Blenderhez, vagy egy DirectX .x fájlba (a típust a fájlablakban választod).
+Spray brush: paint trees or any objects	Szóróecset: fák vagy bármilyen objektumok festése
+Change the object's pictures or put on another look of it: one model, as many looks as you like, for one object or every one of its kind	Módosítsd az objektum képeit, vagy tegyél fel egy másik megjelenését: egy modell, amennyi megjelenés kell, egy objektumra vagy minden ugyanolyanra
+Export OBJ…	OBJ exportálása…
+The building as a Wavefront OBJ with its textures (PNG)	Az épület Wavefront OBJ-ként a textúráival (PNG)
+UV layout…	UV-kiosztás…
+The selected building becomes a copy of its own with one texture (its look baked in; the others of its kind stay as they are), and its UV layout is written as a 2048 px PNG with that texture beside it: paint it, then put it on in Textures and looks	A kijelölt épület saját másolattá válik egy textúrával (a mostani megjelenése belesütve; a többi ugyanolyan marad), az UV-kiosztása pedig 2048 px PNG-ként íródik ki azzal a textúrával mellette: fesd le, majd tedd fel a Textúrák és megjelenéseknél
+Texture offset	Textúraeltolás
+Where along its textures the spline starts: the markings, sleepers or kerb stones slide along it (OMSI counts it on along a linked road)	A textúrák melyik pontján indul a spline: a burkolati jelek, az aljak vagy a szegélykövek elcsúsznak rajta (az OMSI egy kapcsolt út mentén számolja tovább)
+Spray it with the brush	Szórás az ecsettel
+Paint it over the map with the mouse held down, scattered and turned at random (the Objects tool's spray brush)	Fesd a térképre lenyomott egérgombbal, véletlenszerűen szórva és forgatva (az Objektumok eszköz szóróecsete)
+Add to the spray mix	Hozzáadás a szóráshoz
+Shift+click more assets in the grid to spray a mix	Shift+kattintás további eszközökre a rácsban, hogy keveréket szórj
+Play the program: the drawing and the signal heads on the map show each second of it	A program lejátszása: a rajz és a jelzőfejek a térképen minden másodpercét mutatják
+Stop: the map shows the lights as the game runs them again	Leállítás: a térkép megint úgy mutatja a lámpákat, ahogy a játék vezeti őket
+Drag a ball of one of them: the matching balls of the others beside it come along, and splines lying side by side stay parallel	Húzd az egyik golyóját: a mellette lévők megfelelő golyói követik, és az egymás mellett fekvő spline-ok párhuzamosak maradnak
+Custom shape between them	Egyéni alakzat közöttük
+A custom shape filling the space between the selected splines (two kerbs, road edges), or what they close when they join round an outline. Its vertices, texture and Flip UV are then on the right	Egyéni alakzat, amely kitölti a kijelölt spline-ok közötti teret (két szegély, útszélek), vagy azt, amit bezárnak, ha körvonallá érnek össze. A csúcsai, a textúrája és a Flip UV utána jobbra vannak
+Place the map on the Earth first (Real place: satellite, terrain, OSM…)	Előbb helyezd a térképet a Földre (Valódi hely: műhold, terep, OSM…)
+Real place: satellite, terrain, OSM	Valódi hely: műhold, terep, OSM
+Take out single-pixel spikes and pits	Egypixeles tüskék és gödrök kiszedése
+A point of the data far above or below all the points round it (a building, a bridge or a hole the satellite saw) takes their height	Egy adatpont, amely messze az összes körülötte lévő fölött vagy alatt van (épület, híd vagy lyuk, amit a műhold látott), megkapja azok magasságát
+Lay lakes and rivers flat at their banks (OpenStreetMap)	Tavak és folyók síkra fektetése a part magasságán (OpenStreetMap)
+The water areas of OpenStreetMap are fetched with the heights; the ground under each is laid flat at the height of its banks	Az OpenStreetMap vízfelületei a magasságokkal együtt töltődnek le; mindegyik alatt a talaj a part magasságára fekszik síkra
+Generate the map from OpenStreetMap (+ LiDAR)	A térkép generálása az OpenStreetMapből (+ LiDAR)
+Precise placement	Pontos elhelyezés
+Map point	Térképpont
+The middle of what is selected in the view	A nézetben kijelölt dolog közepe
+lies at	itt van
+latitude, longitude (paste from a web map)	szélesség, hosszúság (illeszd be egy webes térképről)
+Put it there	Tedd oda
+The map moves so that this point lies at these coordinates; its turn and scale stay	A térkép úgy mozdul, hogy ez a pont ezekre a koordinátákra essen; a forgatás és a méretezés marad
+Keep as point 1	Megjegyzés 1. pontként
+Keep as point 2	Megjegyzés 2. pontként
+Fit turn and scale to the two points	Forgatás és méretezés illesztése a két ponthoz
+scale	méretarány
+The two points lie on one another	A két pont egymásra esik
+Move the map by	A térkép eltolása ennyivel
+South	Dél
+West	Nyugat
+Metres on the ground to a metre of the map (1: true size)	Földi méter a térkép egy méterére (1: valódi méret)
+True size	Valódi méret
+tiles show imagery made for an earlier placement.	csempe egy korábbi elhelyezéshez készült felvételeket mutat.
+Make it again	Újra elkészítés
+Bus	Busz
+Trolleybus	Trolibusz
+Tram	Villamos
+Monday	Hétfő
+Tuesday	Kedd
+Wednesday	Szerda
+Thursday	Csütörtök
+Friday	Péntek
+Saturday	Szombat
+Sunday	Vasárnap
+Reading the feed…	Az adatcsomag olvasása…
+stops near the map	megálló a térkép közelében
+routes through it	útvonal rajta át
+Could not read the feed	Az adatcsomagot nem sikerült beolvasni
+A transit agency's GTFS timetable (a .zip): its stops put down at the roads of the map, its routes made lines with their trips, and its departures of a day the lines' tours. Build the roads first.	Egy közlekedési cég GTFS menetrendje (egy .zip): a megállói a térkép útjaihoz kerülnek, az útvonalai vonalak lesznek a meneteikkel, a nap indulásai pedig a vonalak fordái. Előbb építsd meg az utakat.
+The map does not lie on the Earth yet: place it in Real place (Map menu, I) first.	A térkép még nincs a Földön: előbb helyezd el a Valódi helynél (Térkép menü, I).
+Open a GTFS zip…	GTFS-zip megnyitása…
+A folder…	Egy mappa…
+A GTFS feed unpacked into a folder	Egy mappába kicsomagolt GTFS-adatcsomag
+Day	Nap
+The busiest weekday, every day	A legforgalmasabb hétköznap, minden napra
+The weekday of the feed with the most trips; its tours run every day	Az adatcsomag azon hétköznapja, amelyen a legtöbb menet van; a fordái minden nap járnak
+Weekdays, Saturday and Sunday	Hétköznapok, szombat és vasárnap
+The busiest of each, each with its own tours (Sunday's on holidays too)	Mindegyikből a legforgalmasabb, mindegyik a saját fordáival (a vasárnapi ünnepnapokon is)
+On a date	Egy napon
+No such day in the feed's calendar	Nincs ilyen nap az adatcsomag naptárában
+Place stops at the nearest road	Megállók a legközelebbi úthoz
+Each stop at the kerb of the road beside it, on the side its buses go, as one placed by hand; a stop with no road within 25 m is left out. Off: each where the feed has it.	Minden megálló a mellette lévő út szegélyénél, azon az oldalon, amerre a buszai mennek, mintha kézzel tetted volna; a 25 m-en belül út nélküli megálló kimarad. Ki: mindegyik ott, ahol az adatcsomagban van.
+Leave out stops nearer the map's edge than	A térkép széléhez közelebbi megállók kihagyása, mint
+Make lines, trips and tours	Vonalak, menetek és fordák létrehozása
+A line for each route, a trip for each way it goes through the map's stops (the way found along the roads), and the day's departures put into tours	Egy vonal minden útvonalhoz, egy menet minden úthoz a térkép megállóin át (az utat az utak mentén maga találja meg), a nap indulásai pedig fordákba kerülnek
+Timetable from stop_times (exact)	Menetrend a stop_times-ból (pontos)
+Each departure at the feed's own time, the times at the stops too	Minden indulás az adatcsomag saját idején, a megállók idői is
+By headway (first to last, evenly)	Követési idő szerint (az elsőtől az utolsóig, egyenletesen)
+As many departures as the feed has, spread evenly from its first to its last	Annyi indulás, amennyi az adatcsomagban van, egyenletesen az elsőtől az utolsóig
+Stop object	Megállóobjektum
+none in the catalogue	nincs a katalógusban
+Stops on the map:	Megállók a térképen:
+off it	rajta kívül
+None of the chosen routes' stops on that day lie on the map	A választott útvonalak egyik megállója sem esik aznap a térképre
+A real place? Map > Real place: find it, load the satellite and the terrain, then Generate the map from OpenStreetMap (+ LiDAR) builds its roads, buildings, trees, water and stops.	Valódi hely? Térkép > Valódi hely: keresd meg, töltsd be a műholdat és a terepet, aztán A térkép generálása az OpenStreetMapből (+ LiDAR) megépíti az utakat, az épületeket, a fákat, a vizet és a megállókat.
+The selection copied again and again, each copy a step on from the one before: the green ghosts show where they go	A kijelölés újra és újra másolódik, minden másolat egy lépéssel tovább az előzőnél: a zöld szellemek mutatják, hová kerülnek
+From one copy to the next: east, north and up	Egyik másolattól a következőig: kelet, észak és felfelé
+Each copy turned this much more than the one before, round its own middle	Minden másolat ennyivel jobban elforgatva az előzőnél, a saját közepe körül
+Grow each	Mindegyik növelése
+Each object copy this much bigger than the one before (scaled copies of its type are made, as the scale handles make them)	Minden objektummásolat ennyivel nagyobb az előzőnél (a típusának méretezett másolatai készülnek, ahogy a méretező fogantyúk csinálják)
+The copies follow a road and turn as it does: the selected road (it is not copied), else the nearest one	A másolatok egy utat követnek, és vele együtt fordulnak: a kijelölt út (az nem másolódik), különben a legközelebbi
+every 	minden 
+selected	kijelölve
+copies, one undo step	másolat, egy visszavonási lépéssel
+Make the copies	A másolatok elkészítése
+Select what is to be copied	Jelöld ki, amit másolni kell
+Made:	Kész:
+Each selected object turned, tilted, grown and moved by its own random amount, up to these (a wood, rocks, a car park that looks lived in)	Minden kijelölt objektum a saját véletlen mértékével elforgatva, döntve, növelve és elmozdítva, ezekig a határokig (erdő, sziklák, lakottnak tűnő parkoló)
+Tilt	Dőlés
+From the smaller to the larger, 1 being as it is (scaled copies of its type are made)	A kisebbtől a nagyobbig, az 1 a változatlan (a típusának méretezett másolatai készülnek)
+One undo step; again for another throw	Egy visszavonási lépés; még egyszer egy másik dobáshoz
+Select some objects	Jelölj ki néhány objektumot
+Randomized:	Véletlenszerűsítve:
+Select what is to stay in sight first	Előbb jelöld ki, aminek láthatónak kell maradnia
+shows it all again	megint mindent mutat
+Choose an object in the catalogue first	Előbb válassz objektumot a katalógusban
+Copies of the selection with an offset, a turn and a size step, or along a road	A kijelölés másolatai eltolással, forgatással és méretlépéssel, vagy egy út mentén
+Random turns, tilts, sizes and places for the selected objects	Véletlen forgatások, dőlések, méretek és helyek a kijelölt objektumoknak
+Replace with the chosen asset	Csere a választott eszközre
+The selected objects become the object chosen in the catalogue, where they stand and turned as they were	A kijelölt objektumok a katalógusban választott objektummá válnak, ott ahol állnak, és úgy forgatva, ahogy voltak
+Not drawn and not picked until shown again; the map files are not changed	Nem rajzolódik és nem választható, amíg újra meg nem jelenik; a térképfájlok nem változnak
+Only the selection stays in sight (isolate it)	Csak a kijelölés marad látható (elkülönítés)
+Everything hidden is drawn again	Minden elrejtett újra rajzolódik
+Hidden things	Elrejtett dolgok
+Cordon	Kordon
+A box on the map: outside it nothing is drawn or picked. Only the view; the map is saved whole	Egy keret a térképen: kívül semmi sem rajzolódik vagy választható. Csak a nézet; a térkép egészben mentődik
+Cordon on	Kordon be
+Draw a cordon box first	Előbb rajzolj egy kordonkeretet
+Draw a cordon box	Kordonkeret rajzolása
+Click two corners on the map, or drag from one to the other	Kattints két sarokra a térképen, vagy húzz az egyiktől a másikig
+The box round what is selected, 10 m more each way	A keret a kijelölt körül, minden irányban 10 m-rel több
+Clear the cordon	A kordon törlése
+The whole map in sight again	Megint az egész térkép látszik
+Click to show them all again	Kattints, hogy mindet újra megmutasd
+cordon	kordon
+The view is cut down to the cordon box. Click to see the whole map (right-click: more)	A nézet a kordonkeretre van szűkítve. Kattints a teljes térképhez (jobb kattintás: több)
+The cordon is off. Click to cut the view down to its box again (right-click: more)	A kordon ki van kapcsolva. Kattints, hogy a nézet megint a keretére szűküljön (jobb kattintás: több)
+A point cloud (LAS, LAZ, XYZ) or an elevation GeoTIFF laid on the map as its ground	Egy pontfelhő (LAS, LAZ, XYZ) vagy egy magassági GeoTIFF a térképre téve, mint a talaja
+Road types…	Úttípusok…
+The roads whose type does not fit what the LiDAR measured	Azok az utak, amelyeknek a típusa nem illik ahhoz, amit a LiDAR mért
+LiDAR point clouds or elevation rasters	LiDAR-pontfelhők vagy magassági raszterek
+Reading the files…	A fájlok olvasása…
+By its coordinates on the map's place on the Earth	A koordinátái szerint a térkép helyén a Földön
+By its coordinates, moved by hand	A koordinátái szerint, kézzel eltolva
+Its middle on the view's middle	A közepe a nézet közepén
+Its coordinate system is not known: its middle goes on the view's middle	A koordináta-rendszere nem ismert: a közepe a nézet közepére kerül
+The map is not placed on the Earth (Real place): its middle goes on the view's middle	A térkép nincs a Földön (Valódi hely): a közepe a nézet közepére kerül
+The map has no tiles	A térképnek nincsenek csempéi
+no ground points fell on the map's tiles	egyetlen talajpont sem esett a térkép csempéire
+Gathering the points…	A pontok gyűjtése…
+The LiDAR import stopped	A LiDAR-import leállt
+The LiDAR could not be imported	A LiDAR-t nem sikerült importálni
+The LiDAR surface could not be kept with the map	A LiDAR-felületet nem sikerült a térképpel együtt megőrizni
+The cloud covers none of the map's terrain	A felhő a térkép egyik terepét sem fedi
+LiDAR laid on	LiDAR ráterítve
+cells of ground	talajcella
+Road types from LiDAR	Úttípusok a LiDAR-ból
+Choose files…	Fájlok választása…
+Choose one or more files of one area. Classified clouds (ground = class 2) give the cleanest ground; LAZ is read as it is.	Válassz egy vagy több fájlt egy területről. Az osztályozott felhők (talaj = 2. osztály) adják a legtisztább talajt; a LAZ úgy olvasódik, ahogy van.
+points/m²	pont/m²
+Coordinates	Koordináták
+No ground class: the lowest point of each cell is taken as the ground	Nincs talajosztály: minden cella legalacsonyabb pontja a talaj
+Classes	Osztályok
+Placement	Elhelyezés
+By coordinates	Koordináták szerint
+Move by	Eltolás ennyivel
+east 	kelet 
+north 	észak 
+Blend at the edges	Szélek elsimítása
+Heights	Magasságok
+The map's (base taken off)	A térképé (alap nélkül)
+The height the map's fetched terrain was lowered by (or an earlier LiDAR import's) is taken off, so the ground lies near 0 m	Levesszük azt a magasságot, amellyel a térkép letöltött terepe lejjebb került (vagy egy korábbi LiDAR-importé), így a talaj 0 m közelében fekszik
+Above the sea	A tenger felett
+Raise by	Emelés ennyivel
+Detail	Részlet
+Ground points only (class 2)	Csak talajpontok (2. osztály)
+Roads and objects keep their heights: best done before building. The fine surface is kept with the map for the road types' fit.	Az utak és az objektumok megtartják a magasságukat: a legjobb építés előtt. A részletes felület a térképpel marad az úttípusok illesztéséhez.
+Measured:	Mérve:
+Few kerbs found: the edges are read from the asphalt	Kevés szegély: a szélek az aszfaltból olvashatók
+Recommended:	Ajánlott:
+The road's type fits	Az úttípus illik
+▾ other fits	▾ más illeszkedések
+ · now	 · most
+The map has no LiDAR yet: Terrain tool > Import LiDAR…	A térképen még nincs LiDAR: Terep eszköz > LiDAR importálása…
+Look at every road	Minden út megnézése
+Apply all	Összes alkalmazása
+Roads given another type:	Más típust kapott utak:
+Each road read across every 3 m: kerbs, the asphalt's width and the footways, compared with the road types of the catalogue	Minden út 3 m-enként: szegélyek, az aszfalt szélessége és a járdák, összevetve a katalógus úttípusaival
+Every road the LiDAR covers has a type that fits	Minden LiDAR által fedett útnak illő típusa van
+Measured	Mérve
+Recommended	Ajánlott
+Download OSM for the map's area	OSM letöltése a térkép területére
+Find the map's place above first	Előbb keresd meg a térkép helyét feljebb
+Open a file (.osm, .json)…	Fájl megnyitása (.osm, .json)…
+areas	területek
+the map's surface is used (heights of ground, buildings and trees)	a térkép felülete használatos (a talaj, az épületek és a fák magassága)
+LiDAR: none for this map (Map → LiDAR… imports it); OSM alone is used	LiDAR: ehhez a térképhez nincs (a Térkép → LiDAR… importálja); csak az OSM használatos
+Reading the installation's models	A telepítés modelljeinek olvasása
+building models	épületmodellek
+tree models	famodellek
+street furniture models	utcabútor-modellek
+ground textures	talajtextúrák
+asphalt found	aszfalt megvan
+no asphalt texture	nincs aszfalttextúra
+A street lamp model was found	Van egy utcai lámpa modell
+No street lamp model: openMapper's own lamp is made	Nincs utcai lámpa modell: az openMapper saját lámpája készül
+What to make	Amit elkészít
+Roads and junctions	Utak és csomópontok
+Footpaths and cycleways	Járdák és kerékpárutak
+Zebra crossings at junctions	Gyalogátkelők a csomópontoknál
+Street lamps	Utcai lámpák
+Along every street at its kerb, both sides of wide and divided ones; OSM's own lamps where a street has them. Without a lamp model in the installation, openMapper's own lamp that lights up at night	Minden utca mentén a szegélynél, a szélesek és az osztottak mindkét oldalán; az OSM saját lámpái ott, ahol az utcának vannak. Ha a telepítésben nincs lámpamodell, az openMapper saját lámpája készül, amely éjjel világít
+Benches, bins, hydrants, bollards, post boxes	Padok, kukák, tűzcsapok, terelőoszlopok, postaládák
+Where OSM has them, turned to the street; each with a fitting model of the installation	Ahol az OSM-ben vannak, az utca felé fordítva; mindegyik a telepítés illő modelljével
+Fences and walls	Kerítések és falak
+Where OSM draws them, with the installation's fence and wall splines; cut where they would cross a road	Ahol az OSM rajzolja őket, a telepítés kerítés- és falspline-jaival; levágva ott, ahol utat kereszteznének
+Bus and tram stops	Busz- és villamosmegállók
+Buildings from OSM footprints (with their parts)	Épületek az OSM alaprajzaiból (a részeikkel)
+Make 3D buildings (heights, roof shapes)	3D-épületek készítése (magasságok, tetőformák)
+library models where they fit	könyvtármodellek, ahol illenek
+0: every building made from its footprint. Higher: a model of the installation is put where its size fits the footprint this well	0: minden épület az alaprajzából. Magasabb: a telepítés modellje oda kerül, ahol a mérete ennyire illik az alaprajzra
+Woods, parks, tree rows, hedges	Erdők, parkok, fasorok, sövények
+trees a hectare in woods	fa hektáronként az erdőben
+Where LiDAR does not show the crowns themselves	Ahol a LiDAR nem mutatja magukat a lombokat
+Trees along residential streets	Fák a lakóutcák mentén
+In the verge behind the sidewalk, where there is room before the houses	A járda mögötti zöldsávban, ahol a házak előtt van hely
+Paint the ground by land use	A talaj festése területhasználat szerint
+Grass in parks and lawns, forest floor in woods, fields, sand, gravel by railways: with the installation's ground textures, each on its own layer	Fű a parkokban és a gyepen, erdei aljnövényzet az erdőkben, szántók, homok, kavics a vágányoknál: a telepítés talajtextúráival, mindegyik a saját rétegén
+The map has no LiDAR surface (Map → LiDAR…)	A térképnek nincs LiDAR-felülete (Térkép → LiDAR…)
+Left-hand traffic	Bal oldali közlekedés
+Variation 	Változat 
+The same variation gives the same map every time; another one picks other models and turns	Ugyanaz a változat mindig ugyanazt a térképet adja; egy másik más modelleket és forgatásokat választ
+Plan, then generate	Előbb terv, aztán generálás
+Work out the plan	A terv kidolgozása
+How it was read	Ahogy be lett olvasva
+Generate (one undo step)	Generálás (egy visszavonási lépés)
+Import roads by hand instead (types per road class, bus lines)…	Az utak kézi importja helyette (típusok útosztályonként, buszvonalak)…
+Download failed:	A letöltés nem sikerült:
+The plan could not be made (see the log)	A tervet nem sikerült elkészíteni (lásd a naplót)
+LiDAR	LiDAR
+Load the terrain heights first (Real place): the roads follow the ground as it is when they are built.	Előbb töltsd be a terepmagasságokat (Valódi hely): az utak arra a talajra fekszenek, amilyen építéskor.
+Objects only	Csak objektumok
+Splines	Spline-ok
+Roads and splines only	Csak utak és spline-ok
+hidden	elrejtve
+Show all	Összes megjelenítése
+Selection sets	Kijelöléskészletek
+Save the selection as a set	A kijelölés mentése készletként
+Kept until the map is closed: a click selects it again (Shift: adds it). Unlike a group, its things are picked one by one as before	Megmarad, amíg a térkép be nem zárul: egy kattintás újra kijelöli (Shift: hozzáadja). Egy csoporttal ellentétben a dolgai egyenként választhatók, mint eddig
+Select something first	Előbb jelölj ki valamit
+Select it again (Shift: add it to the selection)	Újra kijelölés (Shift: hozzáadás a kijelöléshez)
+Forget this set	Ennek a készletnek az elfelejtése
+Saved as	Mentve mint
+Hidden: click to show it	Elrejtve: kattints a megjelenítéshez
+Partly hidden: click to hide all of it	Részben elrejtve: kattints, hogy mindet elrejtsd
+Click to hide it in the view (the map files are not changed)	Kattints, hogy elrejtsd a nézetben (a térképfájlok nem változnak)
+Hide or show it	Elrejtés vagy megjelenítés
+Hide or show all of them	Mind elrejtése vagy megjelenítése
+Replace the selection with the chosen asset	A kijelölés cseréje a választott eszközre
+Custom shape: draw on the map	Egyéni alakzat: rajzolás a térképre
+Custom shape from the selected splines	Egyéni alakzat a kijelölt spline-okból
+Generate the map from OpenStreetMap…	A térkép generálása az OpenStreetMapből…
+Import GTFS…	GTFS importálása…
+Cordon on / off	Kordon be / ki
+Suggest types for all roads from LiDAR	Típusjavaslat minden útra a LiDAR-ból
+Original	Eredeti
+look:	megjelenés:
+Looks — click one to put it on	Megjelenések — kattints egyre, hogy feltegyed
+Put on:	Feltenni erre:
+all of this kind on the map	minden ilyet a térképen
+Every object on the map of the same file as the selected ones	Minden objektum a térképen, amely ugyanabból a fájlból van, mint a kijelöltek
+Select the objects to put the look on first	Előbb jelöld ki az objektumokat, amelyekre a megjelenés kerül
+This object has no textures to change.	Ennek az objektumnak nincsenek módosítható textúrái.
+Before	Előtte
+After	Utána
+Another picture…	Másik kép…
+Put a picture of your own in its place (or drop one onto this window): it is made the original's size	Tegyél a helyére egy saját képet (vagy ejts egyet erre az ablakra): az eredeti méretére igazodik
+Own picture off	Saját kép ki
+Hue	Árnyalat
+Saturation	Telítettség
+Brightness	Fényerő
+Contrast	Kontraszt
+Laid over the picture, its light and dark kept: a white sign takes the colour, its black letters stay black	A képre terítve, a világos és a sötét megmarad: a fehér tábla felveszi a színt, a fekete betűk feketék maradnak
+left–right	balra–jobbra
+up–down	fel–le
+As the original	Mint az eredeti
+New look:	Új megjelenés:
+The pictures as changed here saved as a look of their own (the original is not touched) and put on the objects chosen above	A képek az itteni változásokkal saját megjelenésként mentve (az eredeti érintetlen) és a fent választott objektumokra téve
+Save as new look	Mentés új megjelenésként
+A look of that name is there already	Már van ilyen nevű megjelenés
+Look saved:	Megjelenés mentve:
+Every object wearing this look changes with it	Minden objektum, amelyen ez a megjelenés van, vele együtt változik
+Save into	Mentés ide
+Delete look	Megjelenés törlése
+The objects wearing it go back to the original	Az objektumok, amelyeken rajta van, visszatérnek az eredetihez
+Delete its files?	Törlöd a fájljait?
+The original stays as it is: changes are saved as a look of its own.	Az eredeti marad, ahogy van: a változások saját megjelenésként mentődnek.
+Custom shapes	Egyéni alakzatok
+A surface of your own (a square, a platform, a pavement, an island): click its outline on the map, or pick roads or kerbs first and make it between them. Its vertices, texture, Flip UV and Fit To Mesh are on the right once it is made	Saját felület (egy tér, egy peron, egy burkolat, egy sziget): kattintsd a körvonalát a térképen, vagy előbb válassz utakat vagy szegélyeket, és készítsd el közöttük. A csúcsai, a textúrája, a Flip UV és a Fit To Mesh jobbra vannak, amint elkészült
+Click the hole's vertices inside the shape, one after another round it	Kattintsd a lyuk csúcsait az alakzaton belül, egymás után körbe
+Click the shape's vertices on the ground or a road, one after another round it	Kattintsd az alakzat csúcsait a talajon vagy egy úton, egymás után körbe
+The first vertex clicked again, or Enter, closes the outline. A right click, Esc or Backspace takes the last vertex back	Az első csúcs újra, vagy az Enter, lezárja a körvonalat. A jobb kattintás, az Esc vagy a Backspace visszaveszi az utolsó csúcsot
+Vertices:	Csúcsok:
+Close the outline (Enter)	A körvonal lezárása (Enter)
+Last vertex back (Esc)	Az utolsó csúcs vissza (Esc)
+Stop drawing: no shape is made	Rajzolás abbahagyása: nem készül alakzat
+Then: drag its vertices, Ctrl+click on an edge adds one, Tab when done. Its texture, Flip UV and Fit To Mesh are in the properties on the right	Aztán: húzd a csúcsait, a Ctrl+kattintás egy élen újat ad hozzá, a Tab, ha végeztél. A textúrája, a Flip UV és a Fit To Mesh a jobb oldali tulajdonságokban van
+Flip U	Flip U
+Flip the texture left to right (mirror along U); again to put it back	A textúra tükrözése balról jobbra (tükör U mentén); még egyszer visszaállítja
+Flip V	Flip V
+Flip the texture top to bottom (mirror along V); again to put it back	A textúra tükrözése fentről le (tükör V mentén); még egyszer visszaállítja
+Place the map on the Earth first (Map > Real place)	Előbb helyezd a térképet a Földre (Térkép > Valódi hely)

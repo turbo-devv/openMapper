@@ -5509,3 +5509,467 @@ Place buildings and trees with Objects	«Нысандар» құралымен �
 Add a start point and bus stops with Game logic	«Ойын логикасы» арқылы бастау нүктесі мен аялдамаларды қосыңыз
 Drive it in openOMSI with Test drive	«Сынақ жүру» арқылы оны openOMSI-де жүріп өтіңіз
 What you build follows the ground: roads, paths and tracks take its height (off: they run level from where they start)	Салынатын нәрсе жерді ереді: жолдар, жолақтар мен рельстер оның биіктігін алады (өшірулі: басталған жерден тегіс жүреді)
+Connect these two paths	Осы екі жолды қосу
+Select one path, then the other with Shift+click	Бір жолды таңдаңыз, содан кейін екіншісін Shift+басумен
+A new spline is laid between a free path of each, so those paths meet. The splines themselves are not linked. This is not J	Әрқайсысының бос жолының арасына жаңа сплайн салынады, жолдар түйіседі. Сплайндардың өзі қосылмайды. Бұл J емес
+These two have no path	Бұл екеуінің жолы жоқ
+UV layout of the building	Ғимараттың UV жаймасы
+Export the building	Ғимаратты экспорттау
+Files written:	Жазылған файлдар:
+the selected building is now a copy of its own to paint (Textures and looks puts the painted picture on)	таңдалған ғимарат енді бояуға арналған өз көшірмесі («Текстуралар мен келбеттер» салынған суретті кигізеді)
+The building could not be exported	Ғимаратты экспорттау мүмкін болмады
+Select an object to change its textures	Текстураларын өзгерту үшін нысанды таңдаңыз
+Look put on:	Келбет кигізілді:
+Look deleted; back to the original:	Келбет жойылды; түпнұсқаға қайтарылды:
+The look could not be deleted	Келбетті жою мүмкін болмады
+Export tiles	Тайлдарды экспорттау
+This object has no openMapper source	Бұл нысанда openMapper бастапқы файлы жоқ
+painted	боялған
+Hide the selection	Таңдауды жасыру
+Hide everything else (isolate the selection)	Қалғанын жасыру (тек таңдауды қалдыру)
+Show everything hidden	Жасырылғанның бәрін көрсету
+Paste special: copies with an offset, turn and size step…	Арнайы қою: ығысу, бұрылу және өлшем қадамы бар көшірмелер…
+Hide everything else	Қалғанын жасыру
+Paste special…	Арнайы қою…
+Randomize…	Кездейсоқ шашырату…
+Cordon to the selection	Таңдау бойынша қоршау
+Cordon off: the whole map	Қоршауды өшіру: бүкіл карта
+Paths through this junction…	Осы қиылыс арқылы өтетін жолдар…
+Textures and looks…	Текстуралар мен келбеттер…
+Export the building (OBJ)…	Ғимаратты экспорттау (OBJ)…
+UV layout to paint…	Бояуға арналған UV жаймасы…
+Export as OBJ or .x…	OBJ немесе .x ретінде экспорттау…
+Back as last saved	Соңғы сақталған күйге қайтару
+Only the selection stays in sight, as Hammer's isolate; the map files are not changed	Көріністе тек таңдау қалады, Hammer оқшаулауы сияқты; карта файлдары өзгермейді
+Everything hidden is drawn again (and selected, when it is a handful)	Жасырылғанның бәрі қайта сызылады (аз болса, таңдалады да)
+Copies of the selection with an offset, a turn and a size step, or along a road; one undo step	Таңдаудың ығысу, бұрылу және өлшем қадамы бар көшірмелері не жол бойымен; бір болдырмау қадамы
+Each selected object turned, tilted, grown and moved by its own random amount	Әр таңдалған нысан өз кездейсоқ мөлшеріне бұрылады, еңкейеді, үлкейеді және жылжиды
+Outside a box round the selection nothing is drawn or picked; only the view, the map is saved whole	Таңдау айналасындағы жақтаудан тыс ештеңе сызылмайды және таңдалмайды; тек көрініс, карта тұтас сақталады
+The cordon box goes: everything is drawn again	Қоршау жақтауы кетеді: бәрі қайта көрінеді
+Its looks (texture variants) side by side; one click puts one on, or change a picture of it	Оның келбеттері (текстура нұсқалары) қатар; бір шерту кигізеді, не суретін ауыстырыңыз
+The made building as a Wavefront OBJ with its textures (PNG)	Жасалған ғимарат текстураларымен (PNG) бірге Wavefront OBJ ретінде
+This building becomes a copy of its own with one texture; its UV layout (2048 px PNG) and that texture are written to paint on	Бұл ғимарат бір текстуралы өз көшірмесіне айналады; оның UV жаймасы (2048 px PNG) мен сол текстура бояу үшін жазылады
+The tile's ground, roads and objects written as an OBJ or DirectX .x model	Тайлдың жері, жолдары мен нысандары OBJ немесе DirectX .x моделі ретінде жазылады
+This tile alone read again from the saved map: its changes since go, the other tiles keep theirs (Undo brings them back)	Тек осы тайл сақталған картадан қайта оқылады: содан бергі өзгерістері жойылады, басқа тайлдар өзін сақтайды (Болдырмау қайтарады)
+No changes since it was saved	Сақталғаннан бері өзгеріс жоқ
+Visibility	Көріну
+Hide it, hide everything else, lock it, cut the view down to it	Оны жасыру, қалғанын жасыру, бекіту, көріністі соған дейін қию
+The view is cut down to the cordon; the status bar turns it off	Көрініс қоршауға дейін қиылған; күй жолағы оны өшіреді
+No road within 60 m to put the copies along	60 м ішінде көшірмелерді тізетін жол жоқ
+No copies to make	Жасайтын көшірме жоқ
+Paste special	Арнайы қою
+Randomize	Кездейсоқ шашырату
+Cordon: click one corner on the map, then the other (or drag); Esc calls it off	Қоршау: картада бір бұрышты, содан екіншісін шертіңіз (немесе сүйреңіз); Esc болдырмайды
+The cordon box is too small	Қоршау жақтауы тым кішкентай
+Set	Жиын
+Stops placed:	Қойылған аялдамалар:
+already there:	бұрыннан бар:
+no road near:	жақын жол жоқ:
+off the map:	картадан тыс:
+trips:	рейстер:
+found their way:	жолы табылды:
+tours:	тізбектер:
+departures:	жөнелтілімдер:
+Stops from GTFS	GTFS аялдамалары
+Import GTFS	GTFS импорты
+Lines from GTFS	GTFS желілері
+not given	көрсетілмеген
+latitude / longitude	ендік / бойлық
+not supported: placed at the view	қолдау жоқ: көрініс ортасына қойылады
+never classified	ешқашан жіктелмеген
+unclassified	жіксіз
+low vegetation	аласа өсімдік
+medium vegetation	орташа өсімдік
+high vegetation	биік өсімдік
+building	ғимараттар
+noise	шуыл
+rail	рельс
+road surface	жол жабыны
+bridge deck	көпір төсемі
+high noise	күшті шуыл
+class	сынып
+the cloud cannot be placed on the map	бұлтты картаға қою мүмкін емес
+the cloud is empty	бұлт бос
+the cloud lies outside the map's tiles	бұлт карта тайлдарынан тыс жатыр
+Import LiDAR	LiDAR импорты
+Road type from LiDAR	LiDAR бойынша жол түрі
+street lamps	шамдар
+benches	орындықтар
+bins	қоқыс жәшіктері
+hydrants	гидранттар
+bollards	бағанашалар
+post boxes	пошта жәшіктері
+bicycle stands	велотурақтар
+fields	егістіктер
+grass	шөп
+forest floor	орман төсеніші
+sand	құм
+gravel	қиыршық тас
+Ground from LiDAR	LiDAR бойынша жер бедері
+No asphalt texture was found in the installation's Texture folder: roads were left out	Орнатылымның Texture қалтасында асфальт текстурасы табылмады: жолдар қалдырылды
+No track spline in the catalogue: rails and tram tracks were left out	Каталогта жол сплайны жоқ: рельстер мен трамвай жолдары қалдырылды
+Map generator: objects	Карта генераторы: нысандар
+Map generator	Карта генераторы
+Ground layer for the map generator	Карта генераторына арналған жер қабаты
+Ground by land use	Жерді пайдалану бойынша жер
+roads	жолдар
+divided	бөлгішті
+made	салынуда
+water areas	су айдындары
+crossings	өткелдер
+fences and walls	қоршаулар мен қабырғалар
+ground areas painted	боялған жер телімдері
+Vegetation	Өсімдік
+Street lamps, furniture and street trees	Шамдар, көше жиһазы және көше бойындағы ағаштар
+Plan ready	Жоспар дайын
+Roads:	Жолдар:
+lamps and furniture:	шамдар мен жиһаз:
+fences and walls:	қоршаулар мен қабырғалар:
+tracks:	рельс жолдары:
+buildings made:	жасалған ғимараттар:
+ground painted by land use	жер пайдалану бойынша боялған
+streets	көшелер
+divided (two carriageways made one)	бөлгішті (екі жүріс бөлігі — бір жол)
+lanes from tags	тегтерден жолақтар
+measured on LiDAR	LiDAR бойынша өлшенді
+Slip roads merging:	Қосылатын түсу-кіру жолдары:
+[switch] but no path sets the points ([switchdir])	[switch], бірақ ешбір жол бұрмалағыштың күйін бермейді ([switchdir])
+[switchdir] on path	жолдағы [switchdir]
+that is no track	рельс жолы емес
+only one path sets the points: the train cannot be sent the other way	күйді тек бір жол береді: пойызды екінші жаққа жіберуге болмайды
+every [switchdir] is	барлық [switchdir] тең
+the points never change	бұрмалағыш ешқашан ауыспайды
+the paths that set the points do not part at one point	күйді беретін жолдар бір нүктеден ажырамайды
+tracks go on, no switch sets which	жолдар айырылады, қайсысын беретін бұрмалағыш жоқ
+Tracks ending in the open	Ашық жерде үзілетін рельс жолдары
+Switch branches leading nowhere	Ешқайда апармайтын бұрмалағыш тармақтары
+Switches whose data cannot work	Дерегі жұмыс істемейтін бұрмалағыштар
+Tracks parting without a switch	Бұрмалағышсыз айырылатын рельс жолдары
+A track ends here joined to no other (the ends must meet within 1.5 m, running on within 40°), away from the edge of the map and from any buffer stop: a tram or train runs off its end. Join it to the track it should run on into, or put a buffer stop there.	Мұнда рельс жолы ештеңемен түйіспей бітеді (ұштары 1,5 м-ден алыс емес және 40°-қа дейінгі бұрышпен түйісуі керек), карта шетінен алыс және тіреуіш жоқ: трамвай не пойыз оның ұшынан шығып кетеді. Оны өтуі тиіс жолмен қосыңыз немесе сол жерге тіреуіш қойыңыз.
+A branch of a switch object leads on to no track: a train sent that way runs off its end. Lay a track from the branch, or draw the track off another one so that openMapper lays the switch.	Бұрмалағыш нысанының тармағы ешбір жолға өтпейді: сол жаққа жіберілген пойыз оның ұшынан шығып кетеді. Тармақтан рельс жолын салыңыз немесе басқа жолдан бұрап алыңыз, сонда openMapper бұрмалағышты өзі қояды.
+A switch object's file is not right: its paths set the points ([switchdir] after a [path]) so that the game cannot send a train both ways. It needs at least two tracks parting at its toe, each with its own [switchdir] within the [switch]'s positions. Use another switch, or put the file right.	Бұрмалағыш нысанының файлы дұрыс емес: жолдары күйді ([path] соңындағы [switchdir]) ойын пойызды екі жаққа да жібере алмайтындай береді. Ұшынан айырылатын кемінде екі рельс жолы керек, әрқайсысының [switch] күйлері шегінде өз [switchdir] бар. Басқа бұрмалағыш алыңыз немесе файлды түзетіңіз.
+Two or more tracks go on from the end of one, and no switch object stands there to set which: trams and trains cannot be sent one way or the other. Draw the branch off the track with the Tracks tool (it lays a switch), or put a switch object there and join the tracks to it.	Бір жолдың ұшынан екі немесе одан көп жол кетеді, ал бағытты беретін бұрмалағыш жоқ: трамвай не пойызды ешқайсысына жіберуге болмайды. Тармақты «Рельстер» құралымен ажыратыңыз (ол бұрмалағыш қояды) немесе сол жерге бұрмалағыш нысанын қойып, жолдарды оған қосыңыз.
+Tile back as saved	Тайл сақталған күйінде
+The tile has no saved file to go back to	Тайлдың оралатын сақталған файлы жоқ
+Tile back as saved:	Тайл сақталған күйінде:
+Tools (the left bar)	Құралдар (сол панель)
+Toolbox of presets…	Пресеттер жинағы…
+Save the selection as a preset…	Таңдауды пресет ретінде сақтау…
+Editors	Өңдегіштер
+Paths through a junction object…	Қиылыс нысаны арқылы өтетін жолдар…
+The top bar	Жоғарғы панель
+From the real world	Нақты әлемнен
+Real place: satellite, terrain, OSM…	Нақты орын: спутник, жер бедері, OSM…
+Import LiDAR…	LiDAR импорты…
+This map	Осы карта
+Check and fix	Тексеру және түзету
+Road types from LiDAR…	LiDAR бойынша жол түрлері…
+Drive it	Жүріп өту
+Transit	Қоғамдық көлік
+Import GTFS (stops, lines, timetable)…	GTFS импорты (аялдамалар, желілер, кесте)…
+On the road	Жолда
+Draw custom shape	Еркін пішін салу
+Primitives and lamps	Қарапайым пішіндер мен шамдар
+Export tiles as OBJ or DirectX .x…	Тайлдарды OBJ немесе DirectX .x ретінде экспорттау…
+Click a tile, Shift+click to add more. Writes the ground and every object, road and row of objects on those tiles into one OBJ for Blender, or one DirectX .x (choose the type in the file dialog).	Тайлды шертіңіз, Shift+шерту тағы қосады. Осы тайлдардың жері мен барлық нысандары, жолдары және нысан қатарлары бір OBJ (Blender үшін) немесе бір DirectX .x файлына жазылады (түрі сақтау терезесінде таңдалады).
+Spray brush: paint trees or any objects	Шашыратқыш қылқалам: ағашпен немесе кез келген нысанмен салу
+Change the object's pictures or put on another look of it: one model, as many looks as you like, for one object or every one of its kind	Нысанның суреттерін ауыстырыңыз немесе басқа келбетін кигізіңіз: бір модель — қанша келбет болса да, бір нысанға немесе барлық сондай нысанға
+Export OBJ…	OBJ экспорты…
+The building as a Wavefront OBJ with its textures (PNG)	Ғимарат текстураларымен (PNG) Wavefront OBJ ретінде
+UV layout…	UV жаймасы…
+The selected building becomes a copy of its own with one texture (its look baked in; the others of its kind stay as they are), and its UV layout is written as a 2048 px PNG with that texture beside it: paint it, then put it on in Textures and looks	Таңдалған ғимарат бір текстуралы өз көшірмесіне айналады (қазіргі келбетімен; қалған сондай нысандар өзгермейді), ал UV жаймасы осы текстурамен бірге 2048 px PNG болып жазылады: бояп, «Текстуралар мен келбеттер» ішінде кигізіңіз
+Texture offset	Текстура ығысуы
+Where along its textures the spline starts: the markings, sleepers or kerb stones slide along it (OMSI counts it on along a linked road)	Сплайн текстуралардың қай жерінен басталады: белгілер, шпалдар немесе жиек тастар бойымен ығысады (OMSI оны байланған жолмен әрі қарай жүргізеді)
+Spray it with the brush	Қылқаламмен шашырату
+Paint it over the map with the mouse held down, scattered and turned at random (the Objects tool's spray brush)	Тінтуір батырмасын басып картаға салыңыз: кездейсоқ шашырайды және бұрылады («Нысандар» құралының шашыратқыш қылқаламы)
+Add to the spray mix	Шашыратқыш қоспасына қосу
+Shift+click more assets in the grid to spray a mix	Тордағы басқа ассеттерге Shift+шерту — қоспаны шашырату
+Play the program: the drawing and the signal heads on the map show each second of it	Бағдарламаны ойнату: картадағы сызба мен сигнал бастиектері оның әр секундын көрсетеді
+Stop: the map shows the lights as the game runs them again	Тоқтату: карта бағдаршамдарды ойын жүргізгендей қайта көрсетеді
+Drag a ball of one of them: the matching balls of the others beside it come along, and splines lying side by side stay parallel	Біреуінің шаригін сүйреңіз: қасында жатқан басқаларының сәйкес шариктері ілеседі, қатар жатқан сплайндар параллель қалады
+Custom shape between them	Арасындағы еркін пішін
+A custom shape filling the space between the selected splines (two kerbs, road edges), or what they close when they join round an outline. Its vertices, texture and Flip UV are then on the right	Таңдалған сплайндар арасын толтыратын еркін пішін (екі жиек, жол шеттері) немесе олар тұйық контур болса, ішін тұйықтайтыны. Төбелері, текстурасы және Flip UV содан кейін оң жақта
+Place the map on the Earth first (Real place: satellite, terrain, OSM…)	Алдымен картаны Жерге орналастырыңыз (Нақты орын: спутник, жер бедері, OSM…)
+Real place: satellite, terrain, OSM	Нақты орын: спутник, жер бедері, OSM
+Take out single-pixel spikes and pits	Жеке пиксел шыңдары мен шұңқырларын алу
+A point of the data far above or below all the points round it (a building, a bridge or a hole the satellite saw) takes their height	Айналасындағы барлық нүктелерден әлдеқайда биік не төмен дерек нүктесі (спутник көрген ғимарат, көпір немесе шұңқыр) солардың биіктігін алады
+Lay lakes and rivers flat at their banks (OpenStreetMap)	Көлдер мен өзендерді жаға биіктігіне тегістеу (OpenStreetMap)
+The water areas of OpenStreetMap are fetched with the heights; the ground under each is laid flat at the height of its banks	OpenStreetMap су аймақтары биіктіктермен бірге жүктеледі; әрқайсының астындағы жер жаға биіктігіне тегістеледі
+Generate the map from OpenStreetMap (+ LiDAR)	Картаны OpenStreetMap (+ LiDAR) бойынша жасау
+Precise placement	Дәл орналастыру
+Map point	Карта нүктесі
+The middle of what is selected in the view	Көріністе таңдалғанның ортасы
+lies at	мына жерде жатыр
+latitude, longitude (paste from a web map)	ендік, бойлық (веб-картадан қойыңыз)
+Put it there	Сол жерге қою
+The map moves so that this point lies at these coordinates; its turn and scale stay	Карта осы нүкте берілген координатқа түсетіндей жылжиды; бұрылысы мен масштабы қалады
+Keep as point 1	1-нүкте ретінде есте сақтау
+Keep as point 2	2-нүкте ретінде есте сақтау
+Fit turn and scale to the two points	Бұрылыс пен масштабты екі нүктеге келтіру
+scale	масштаб
+The two points lie on one another	Екі нүкте бір-біріне түседі
+Move the map by	Картаны мынаған жылжыту
+South	Оңтүстік
+West	Батыс
+Metres on the ground to a metre of the map (1: true size)	Картаның бір метріне жердегі метр (1: нақты өлшем)
+True size	Нақты өлшем
+tiles show imagery made for an earlier placement.	тайл бұрынғы орналастыруға арналған түсірілімді көрсетеді.
+Make it again	Қайта жасау
+Bus	Автобус
+Trolleybus	Троллейбус
+Tram	Трамвай
+Monday	дүйсенбі
+Tuesday	сейсенбі
+Wednesday	сәрсенбі
+Thursday	бейсенбі
+Friday	жұма
+Saturday	сенбі
+Sunday	жексенбі
+Reading the feed…	Фид оқылуда…
+stops near the map	карта маңындағы аялдамалар
+routes through it	ол арқылы өтетін бағыттар
+Could not read the feed	Фидті оқу мүмкін болмады
+A transit agency's GTFS timetable (a .zip): its stops put down at the roads of the map, its routes made lines with their trips, and its departures of a day the lines' tours. Build the roads first.	Тасымалдаушының GTFS (.zip) кестесі: аялдамалары карта жолдарының жанына қойылады, бағыттары рейстері бар желілерге айналады, ал күндегі жөнелтілімдер желілердің тізбектері болады. Алдымен жолдарды салыңыз.
+The map does not lie on the Earth yet: place it in Real place (Map menu, I) first.	Карта әлі Жерге байланбаған: алдымен оны «Нақты орын» ішінде орналастырыңыз (Карта мәзірі, I).
+Open a GTFS zip…	GTFS (.zip) ашу…
+A folder…	Қалта…
+A GTFS feed unpacked into a folder	Қалтаға ашылған GTFS фиді
+Day	Күн
+The busiest weekday, every day	Ең жүктелген жұмыс күні, әр күнге
+The weekday of the feed with the most trips; its tours run every day	Рейсі ең көп фидтің жұмыс күні; оның тізбектері күн сайын жүреді
+Weekdays, Saturday and Sunday	Жұмыс күндері, сенбі және жексенбі
+The busiest of each, each with its own tours (Sunday's on holidays too)	Әр түрінің ең жүктелген күні, әрқайсының өз тізбектері (жексенбіліктері мерекеде де)
+On a date	Күнге
+No such day in the feed's calendar	Фид күнтізбесінде мұндай күн жоқ
+Place stops at the nearest road	Аялдамаларды ең жақын жолға қою
+Each stop at the kerb of the road beside it, on the side its buses go, as one placed by hand; a stop with no road within 25 m is left out. Off: each where the feed has it.	Әр аялдама жанындағы жолдың жиегіне, автобустары баратын жағына, қолмен қойылғандай қойылады; 25 м ішінде жолы жоқ аялдама қалдырылады. Өшірулі: фидтегі дәл орнында.
+Leave out stops nearer the map's edge than	Карта шетіне мынадан жақын аялдамаларды қалдыру
+Make lines, trips and tours	Желілер, рейстер және тізбектер жасау
+A line for each route, a trip for each way it goes through the map's stops (the way found along the roads), and the day's departures put into tours	Әр бағытқа желі, карта аялдамалары арқылы әр жүрісіне рейс (жүріс жолдар бойымен өзі табылады), ал күндегі жөнелтілімдер тізбектерге бөлінеді
+Timetable from stop_times (exact)	stop_times кестесі (дәл)
+Each departure at the feed's own time, the times at the stops too	Әр жөнелтілім фидтегі өз уақытында, аялдамалардағы уақыт та
+By headway (first to last, evenly)	Аралық бойынша (біріншіден соңғыға, біркелкі)
+As many departures as the feed has, spread evenly from its first to its last	Фидтегідей жөнелтілім саны, біріншіден соңғыға дейін біркелкі
+Stop object	Аялдама нысаны
+none in the catalogue	каталогта жоқ
+Stops on the map:	Картадағы аялдамалар:
+off it	одан тыс
+None of the chosen routes' stops on that day lie on the map	Сол күні таңдалған бағыттардың бірде-бір аялдамасы картада жатпайды
+A real place? Map > Real place: find it, load the satellite and the terrain, then Generate the map from OpenStreetMap (+ LiDAR) builds its roads, buildings, trees, water and stops.	Нақты орын ба? «Карта > Нақты орын»: оны тауып, спутник пен жер бедерін жүктеңіз, содан «Картаны OpenStreetMap (+ LiDAR) бойынша жасау» жолдар, ғимараттар, ағаштар, су және аялдамалар салады.
+The selection copied again and again, each copy a step on from the one before: the green ghosts show where they go	Таңдау қайта-қайта көшіріледі, әр көшірме алдыңғысынан бір қадам әрі: жасыл елестер қайда тұратынын көрсетеді
+From one copy to the next: east, north and up	Бір көшірмеден келесіге: шығыс, солтүстік және жоғары
+Each copy turned this much more than the one before, round its own middle	Әр көшірме алдыңғысынан осынша артық, өз ортасының айналасында бұрылады
+Grow each	Әрқайсының өсімі
+Each object copy this much bigger than the one before (scaled copies of its type are made, as the scale handles make them)	Әр нысан көшірмесі алдыңғысынан осынша үлкен (түрінің масштабталған көшірмелері жасалады, масштаб тұтқалары сияқты)
+The copies follow a road and turn as it does: the selected road (it is not copied), else the nearest one	Көшірмелер жол бойымен жүріп, онымен бірге бұрылады: таңдалған жол (ол көшірілмейді), әйтпесе ең жақыны
+every 	әр 
+selected	таңдалды
+copies, one undo step	көшірме, бір болдырмау қадамы
+Make the copies	Көшірмелерді жасау
+Select what is to be copied	Көшірілетін нәрсені таңдаңыз
+Made:	Жасалды:
+Each selected object turned, tilted, grown and moved by its own random amount, up to these (a wood, rocks, a car park that looks lived in)	Әр таңдалған нысан осы шекке дейін өз кездейсоқ мөлшеріне бұрылады, еңкейеді, өседі және жылжиды (орман, тастар, қоныстанған тұрақ)
+Tilt	Еңкею
+From the smaller to the larger, 1 being as it is (scaled copies of its type are made)	Кішіден үлкенге, 1 — өз қалпы (түрінің масштабталған көшірмелері жасалады)
+One undo step; again for another throw	Бір болдырмау қадамы; тағы бір рет — басқа лақтыру
+Select some objects	Нысандарды таңдаңыз
+Randomized:	Шашыратылды:
+Select what is to stay in sight first	Алдымен көрініп тұруы тиіс нәрсені таңдаңыз
+shows it all again	бәрін қайта көрсетеді
+Choose an object in the catalogue first	Алдымен каталогтан нысанды таңдаңыз
+Copies of the selection with an offset, a turn and a size step, or along a road	Таңдаудың ығысу, бұрылу және өлшем қадамы бар көшірмелері не жол бойымен
+Random turns, tilts, sizes and places for the selected objects	Таңдалған нысандардың кездейсоқ бұрылысы, еңкеюі, өлшемі және орны
+Replace with the chosen asset	Таңдалған ассетпен ауыстыру
+The selected objects become the object chosen in the catalogue, where they stand and turned as they were	Таңдалған нысандар каталогта таңдалған нысанға айналады, сол жерде және бұрынғыдай бұрылған
+Not drawn and not picked until shown again; the map files are not changed	Қайта көрсетілгенше сызылмайды және таңдалмайды; карта файлдары өзгермейді
+Only the selection stays in sight (isolate it)	Көріністе тек таңдау қалады (оқшаулау)
+Everything hidden is drawn again	Жасырылғанның бәрі қайта сызылады
+Hidden things	Жасырылғандар
+Cordon	Қоршау
+A box on the map: outside it nothing is drawn or picked. Only the view; the map is saved whole	Картадағы жақтау: сыртында ештеңе сызылмайды және таңдалмайды. Тек көрініс; карта тұтас сақталады
+Cordon on	Қоршау қосулы
+Draw a cordon box first	Алдымен қоршау жақтауын салыңыз
+Draw a cordon box	Қоршау жақтауын салу
+Click two corners on the map, or drag from one to the other	Картада екі бұрышты шертіңіз немесе бірінен екіншісіне сүйреңіз
+The box round what is selected, 10 m more each way	Таңдалғанның айналасындағы жақтау, әр жаққа 10 м артық
+Clear the cordon	Қоршауды алып тастау
+The whole map in sight again	Бүкіл карта қайта көрінеді
+Click to show them all again	Шерту: бәрін қайта көрсету
+cordon	қоршау
+The view is cut down to the cordon box. Click to see the whole map (right-click: more)	Көрініс қоршау жақтауына дейін қиылған. Шерту: бүкіл карта (оң шерту: тағы)
+The cordon is off. Click to cut the view down to its box again (right-click: more)	Қоршау өшірулі. Шерту: көріністі қайтадан жақтауына дейін қию (оң шерту: тағы)
+A point cloud (LAS, LAZ, XYZ) or an elevation GeoTIFF laid on the map as its ground	Нүкте бұлты (LAS, LAZ, XYZ) немесе биіктік GeoTIFF картаның жер бедері ретінде
+Road types…	Жол түрлері…
+The roads whose type does not fit what the LiDAR measured	Түрі LiDAR өлшегенге сай келмейтін жолдар
+LiDAR point clouds or elevation rasters	LiDAR нүкте бұлттары немесе биіктік растрлары
+Reading the files…	Файлдар оқылуда…
+By its coordinates on the map's place on the Earth	Картаның Жердегі орнының координаттары бойынша
+By its coordinates, moved by hand	Координат бойынша, қолмен жылжытылған
+Its middle on the view's middle	Бұлттың ортасы көрініс ортасында
+Its coordinate system is not known: its middle goes on the view's middle	Координат жүйесі белгісіз: бұлттың ортасы көрініс ортасына түседі
+The map is not placed on the Earth (Real place): its middle goes on the view's middle	Карта Жерге байланбаған («Нақты орын»): бұлттың ортасы көрініс ортасына түседі
+The map has no tiles	Картада тайл жоқ
+no ground points fell on the map's tiles	бірде-бір жер нүктесі карта тайлдарына түспеді
+Gathering the points…	Нүктелер жиналуда…
+The LiDAR import stopped	LiDAR импорты үзілді
+The LiDAR could not be imported	LiDAR импорттау мүмкін болмады
+The LiDAR surface could not be kept with the map	LiDAR бетін картамен сақтау мүмкін болмады
+The cloud covers none of the map's terrain	Бұлт картаның жер бедерін қамтымайды
+LiDAR laid on	LiDAR салынды
+cells of ground	жер ұяшықтары
+Road types from LiDAR	LiDAR бойынша жол түрлері
+Choose files…	Файлдарды таңдау…
+Choose one or more files of one area. Classified clouds (ground = class 2) give the cleanest ground; LAZ is read as it is.	Бір жердің бір немесе бірнеше файлын таңдаңыз. Жіктелген бұлттар (жер = 2-сынып) ең таза жер бедерін береді; LAZ сол күйінде оқылады.
+points/m²	нүкте/м²
+Coordinates	Координаттар
+No ground class: the lowest point of each cell is taken as the ground	«Жер» сыныбы жоқ: әр ұяшықтың ең төменгі нүктесі жер саналады
+Classes	Сыныптар
+Placement	Орналастыру
+By coordinates	Координат бойынша
+Move by	Жылжыту
+east 	шығыс 
+north 	солтүстік 
+Blend at the edges	Шеттерін жұмсарту
+Heights	Биіктіктер
+The map's (base taken off)	Картаның (негіз алынған)
+The height the map's fetched terrain was lowered by (or an earlier LiDAR import's) is taken off, so the ground lies near 0 m	Картаның жүктелген жер бедері (немесе бұрынғы LiDAR импорты) төмендетілген биіктік алынады: жер 0 м шамасында
+Above the sea	Теңіз деңгейінен жоғары
+Raise by	Көтеру шамасы
+Detail	Егжей
+Ground points only (class 2)	Тек жер нүктелері (2-сынып)
+Roads and objects keep their heights: best done before building. The fine surface is kept with the map for the road types' fit.	Жолдар мен нысандар өз биіктігінде қалады: құрылыстан бұрын істеген жөн. Жіңішке бет жол түрлерін сайлау үшін картамен сақталады.
+Measured:	Өлшенді:
+Few kerbs found: the edges are read from the asphalt	Жиек аз: шеттер асфальттан алынды
+Recommended:	Ұсынылады:
+The road's type fits	Жол түрі сай келеді
+▾ other fits	▾ басқа нұсқалар
+ · now	 · қазір
+The map has no LiDAR yet: Terrain tool > Import LiDAR…	Картада әлі LiDAR жоқ: «Жер бедері» құралы > LiDAR импорты…
+Look at every road	Әр жолды тексеру
+Apply all	Бәрін қолдану
+Roads given another type:	Басқа түр берілген жолдар:
+Each road read across every 3 m: kerbs, the asphalt's width and the footways, compared with the road types of the catalogue	Әр жол әр 3 м сайын: жиектер, асфальт ені және жаяу жүргінші жолдары каталогтың жол түрлерімен салыстырылады
+Every road the LiDAR covers has a type that fits	LiDAR жапқан әр жолдың сай келетін түрі бар
+Measured	Өлшенді
+Recommended	Ұсынылады
+Download OSM for the map's area	Карта аймағына OSM жүктеу
+Find the map's place above first	Алдымен жоғарыдан карта орнын табыңыз
+Open a file (.osm, .json)…	Файл ашу (.osm, .json)…
+areas	аймақтар
+the map's surface is used (heights of ground, buildings and trees)	карта беті қолданылады (жер, ғимарат және ағаш биіктіктері)
+LiDAR: none for this map (Map → LiDAR… imports it); OSM alone is used	LiDAR: картада жоқ (Карта → LiDAR… импорттайды); тек OSM қолданылады
+Reading the installation's models	Орнатылым модельдері оқылуда
+building models	ғимарат модельдері
+tree models	ағаш модельдері
+street furniture models	көше жиһазы модельдері
+ground textures	жер текстуралары
+asphalt found	асфальт табылды
+no asphalt texture	асфальт текстурасы жоқ
+A street lamp model was found	Көше шамының моделі табылды
+No street lamp model: openMapper's own lamp is made	Шам моделі жоқ: openMapper өзінің шамы жасалады
+What to make	Нені салу
+Roads and junctions	Жолдар мен қиылыстар
+Footpaths and cycleways	Жаяу және веложолдар
+Zebra crossings at junctions	Қиылыстардағы жаяу өткелдер
+Street lamps	Көше шамдары
+Along every street at its kerb, both sides of wide and divided ones; OSM's own lamps where a street has them. Without a lamp model in the installation, openMapper's own lamp that lights up at night	Әр көшенің жиегі бойымен, кең және бөлінгендерде екі жағынан да; OSM-де өз шамдары бар жерде солар бойынша. Орнатылымда шам моделі болмаса, түнде жанатын openMapper шамы қойылады
+Benches, bins, hydrants, bollards, post boxes	Орындықтар, қоқыс жәшіктері, гидранттар, бағанашалар, пошта жәшіктері
+Where OSM has them, turned to the street; each with a fitting model of the installation	OSM-де бар жерде, көшеге бұрылған; әрқайсына орнатылымның сай моделі
+Fences and walls	Қоршаулар мен қабырғалар
+Where OSM draws them, with the installation's fence and wall splines; cut where they would cross a road	OSM сызған жерде, орнатылымның қоршау және қабырға сплайндарымен; жолды кесіп өтетін жерде қиылады
+Bus and tram stops	Автобус және трамвай аялдамалары
+Buildings from OSM footprints (with their parts)	OSM контурларынан ғимараттар (бөліктерімен)
+Make 3D buildings (heights, roof shapes)	3D-ғимарат салу (биіктік, шатыр пішіні)
+library models where they fit	сай келетін жерде кітапхана модельдері
+0: every building made from its footprint. Higher: a model of the installation is put where its size fits the footprint this well	0 — барлық ғимарат контурынан салынады. Жоғары — орнатылым моделі контурға өлшемі осынша сай жерде сол қойылады
+Woods, parks, tree rows, hedges	Орман, саябақ, ағаш қатарлары, қоршау бұта
+trees a hectare in woods	орманда гектарына ағаш
+Where LiDAR does not show the crowns themselves	LiDAR тәждердің өзін көрсетпейтін жерде
+Trees along residential streets	Тұрғын көшелер бойындағы ағаштар
+In the verge behind the sidewalk, where there is room before the houses	Жаяужолдың сыртындағы көгалда, үйлерге дейін орын бар жерде
+Paint the ground by land use	Жерді пайдалану бойынша бояу
+Grass in parks and lawns, forest floor in woods, fields, sand, gravel by railways: with the installation's ground textures, each on its own layer	Саябақ пен көгалдағы шөп, ормандағы төсеніш, егістік, құм, рельс жанындағы қиыршық тас — орнатылымның жер текстураларымен, әрқайсысы өз қабатында
+The map has no LiDAR surface (Map → LiDAR…)	Картада LiDAR беті жоқ (Карта → LiDAR…)
+Left-hand traffic	Сол жақ қозғалыс
+Variation 	Нұсқа 
+The same variation gives the same map every time; another one picks other models and turns	Бір нұсқа әр кез сол картаны береді; басқасы басқа модель мен бұрылыс таңдайды
+Plan, then generate	Жоспар, содан жасау
+Work out the plan	Жоспар құру
+How it was read	Қалай оқылғаны
+Generate (one undo step)	Жасау (бір болдырмау қадамы)
+Import roads by hand instead (types per road class, bus lines)…	Оның орнына жолдарды қолмен импорттау (жол сыныбы бойынша түрлер, автобус желілері)…
+Download failed:	Жүктеу сәтсіз:
+The plan could not be made (see the log)	Жоспар құрылмады (журналды қараңыз)
+LiDAR	LiDAR
+Load the terrain heights first (Real place): the roads follow the ground as it is when they are built.	Алдымен жер бедерінің биіктігін жүктеңіз («Нақты орын»): жолдар салынған кездегі жерге жатады.
+Objects only	Тек нысандар
+Splines	Сплайн қисықтары
+Roads and splines only	Тек жолдар мен сплайндар
+hidden	жасырын
+Show all	Бәрін көрсету
+Selection sets	Таңдау жиындары
+Save the selection as a set	Таңдауды жиын ретінде сақтау
+Kept until the map is closed: a click selects it again (Shift: adds it). Unlike a group, its things are picked one by one as before	Карта жабылғанша сақталады: шерту қайта таңдайды (Shift: қосады). Топтан өзгеше, нәрселері бұрынғыдай бірінен соң бірі таңдалады
+Select something first	Алдымен бірдеңе таңдаңыз
+Select it again (Shift: add it to the selection)	Қайта таңдау (Shift: таңдауға қосу)
+Forget this set	Бұл жиынды ұмыту
+Saved as	Мынадай сақталды
+Hidden: click to show it	Жасырын: көрсету үшін шертіңіз
+Partly hidden: click to hide all of it	Ішінара жасырын: бәрін жасыру үшін шертіңіз
+Click to hide it in the view (the map files are not changed)	Көріністе жасыру үшін шертіңіз (карта файлдары өзгермейді)
+Hide or show it	Жасыру немесе көрсету
+Hide or show all of them	Бәрін жасыру немесе көрсету
+Replace the selection with the chosen asset	Таңдауды таңдалған ассетпен ауыстыру
+Custom shape: draw on the map	Еркін пішін: картада салу
+Custom shape from the selected splines	Таңдалған сплайндар бойынша еркін пішін
+Generate the map from OpenStreetMap…	Картаны OpenStreetMap бойынша жасау…
+Import GTFS…	GTFS импорты…
+Cordon on / off	Қоршау қосу / өшіру
+Suggest types for all roads from LiDAR	Барлық жолдарға LiDAR бойынша түр ұсыну
+Original	Түпнұсқа
+look:	келбет:
+Looks — click one to put it on	Келбеттер — кигізу үшін шертіңіз
+Put on:	Кигізу:
+all of this kind on the map	картадағы барлық сондай
+Every object on the map of the same file as the selected ones	Таңдалғандармен бір файлдағы картадағы барлық нысан
+Select the objects to put the look on first	Алдымен келбет кигізілетін нысандарды таңдаңыз
+This object has no textures to change.	Бұл нысанда өзгертетін текстура жоқ.
+Before	Дейін
+After	Кейін
+Another picture…	Басқа сурет…
+Put a picture of your own in its place (or drop one onto this window): it is made the original's size	Оның орнына өз суретіңізді қойыңыз (немесе файлды осы терезеге сүйреңіз): түпнұсқа өлшеміне келтіріледі
+Own picture off	Өз суретті алу
+Hue	Реңк
+Saturation	Қанықтық
+Brightness	Жарықтық
+Contrast	Қарама-қарсылық
+Laid over the picture, its light and dark kept: a white sign takes the colour, its black letters stay black	Суретке ашық пен күңгіртті сақтап салынады: ақ тақтайша боялады, қара әріптер қара қалады
+left–right	солдан оңға
+up–down	жоғарыдан төмен
+As the original	Түпнұсқадағыдай
+New look:	Жаңа келбет:
+The pictures as changed here saved as a look of their own (the original is not touched) and put on the objects chosen above	Осы өзгерістері бар суреттер бөлек келбет болып сақталады (түпнұсқа тиіспейді) және жоғарыда таңдалған нысандарға кигізіледі
+Save as new look	Жаңа келбет ретінде сақтау
+A look of that name is there already	Осындай атты келбет бұрыннан бар
+Look saved:	Келбет сақталды:
+Every object wearing this look changes with it	Осы келбеттегі барлық нысан онымен бірге өзгереді
+Save into	Мынаған сақтау
+Delete look	Келбетті жою
+The objects wearing it go back to the original	Оны киген нысандар түпнұсқаға қайтады
+Delete its files?	Оның файлдарын жою керек пе?
+The original stays as it is: changes are saved as a look of its own.	Түпнұсқа сол күйінде қалады: өзгерістер бөлек келбет болып сақталады.
+Custom shapes	Еркін пішіндер
+A surface of your own (a square, a platform, a pavement, an island): click its outline on the map, or pick roads or kerbs first and make it between them. Its vertices, texture, Flip UV and Fit To Mesh are on the right once it is made	Өз бетіңіз (алаң, платформа, жаяужол, аралша): контурды картада шертумен сызыңыз немесе алдымен жолдар не жиектерді таңдап, арасында жасаңыз. Төбелері, текстурасы, Flip UV және Fit To Mesh жасалған соң оң жақта
+Click the hole's vertices inside the shape, one after another round it	Пішін ішіндегі тесіктің төбелерін бірінен соң бірін шеңбер бойы шертіңіз
+Click the shape's vertices on the ground or a road, one after another round it	Пішін төбелерін жерде не жолда бірінен соң бірін шеңбер бойы шертіңіз
+The first vertex clicked again, or Enter, closes the outline. A right click, Esc or Backspace takes the last vertex back	Бірінші төбені қайта шерту немесе Enter контурды тұйықтайды. Оң шерту, Esc немесе Backspace соңғы төбені алып тастайды
+Vertices:	Төбелер:
+Close the outline (Enter)	Контурды тұйықтау (Enter)
+Last vertex back (Esc)	Соңғы төбені алу (Esc)
+Stop drawing: no shape is made	Салуды тоқтату: пішін жасалмайды
+Then: drag its vertices, Ctrl+click on an edge adds one, Tab when done. Its texture, Flip UV and Fit To Mesh are in the properties on the right	Содан: төбелерін сүйреңіз, жиекке Ctrl+шерту төбе қосады, Tab — дайын. Текстура, Flip UV және Fit To Mesh оң жақтағы сипаттарда
+Flip U	U бойынша аудару
+Flip the texture left to right (mirror along U); again to put it back	Текстураны солдан оңға аудару (U бойымен айна); тағы бір рет — қайтару
+Flip V	V бойынша аудару
+Flip the texture top to bottom (mirror along V); again to put it back	Текстураны жоғарыдан төмен аудару (V бойымен айна); тағы бір рет — қайтару
+Place the map on the Earth first (Map > Real place)	Алдымен картаны Жерге орналастырыңыз (Карта > Нақты орын)

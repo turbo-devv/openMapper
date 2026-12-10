@@ -1039,6 +1039,104 @@ impl Editor {
         self.toast(tr("Path connected", "Путь соединён"));
     }
 
+    /// A new spline between a free path of each selected spline, so those paths meet. The two
+    /// splines are not linked: J still does that, and leaves both as they are.
+    pub fn connect_selected_splines(&mut self) {
+        let splines: Vec<(TileKey, i64)> = self.selection().into_iter().filter_map(|s| if let Sel::Spline(k, id) = s { Some((k, id)) } else { None }).collect();
+        if splines.len() != 2 {
+            self.toast(tr("Select one path, then the other with Shift+click", "Выберите один путь, затем другой с Shift+щелчком"));
+            return;
+        }
+        let from = self.align_reference().filter(|a| splines.contains(a)).unwrap_or(splines[0]);
+        let to = splines.into_iter().find(|s| *s != from).unwrap();
+        let Some(doc) = self.doc.as_ref() else { return };
+        let Some(template) = doc.spline(from.0, from.1).cloned() else { return };
+        let mirror = if template.mirror { -1.0 } else { 1.0 };
+        let Some(defs) = load_spline_paths(&template.file) else {
+            self.toast(tr("These two have no path", "У этих двух нет пути"));
+            return;
+        };
+        let Some(a_s) = doc.spline(from.0, from.1) else { return };
+        let Some(b_s) = doc.spline(to.0, to.1) else { return };
+        let a_tips = path_tips(a_s, from.0, &defs);
+        let b_defs = load_spline_paths(&b_s.file).unwrap_or_default();
+        let b_tips = path_tips(b_s, to.0, &b_defs);
+        let Some(join) = pick_path_join(&a_tips, &b_tips) else {
+            self.toast(tr("No piece of spline can join these two ends", "Никакой кусок сплайна не соединит эти два конца"));
+            return;
+        };
+        let Some((x, h, dir)) = connector_path(&defs, mirror, join.kind) else {
+            self.toast(tr("These two have no path", "У этих двух нет пути"));
+            return;
+        };
+        let mut segs = join.segs;
+        let (z0, m0, z1, m1) = if dir == 1 {
+            segs = segs.into_iter().rev().map(|s| roads::reverse(&s)).collect();
+            (join.arrive.z - h, -join.arrive_slope, join.leave.z - h, -join.leave_slope)
+        } else {
+            (join.leave.z - h, join.leave_slope, join.arrive.z - h, join.arrive_slope)
+        };
+        let Some(segs) = offset_centerline(&segs, x) else {
+            self.toast(tr("No piece of spline can join these two ends", "Никакой кусок сплайна не соединит эти два конца"));
+            return;
+        };
+        let pieces = roads::split(&segs, 50.0);
+        if pieces.iter().any(|p| !doc.tiles.contains_key(&tile_of(p.start))) {
+            self.toast(tr("The road leaves the map: add tiles there first", "Дорога выходит за карту: сначала добавьте тайлы"));
+            return;
+        }
+        self.history.begin(tr("Connect the path", "Соединить путь"));
+        let doc = self.doc.as_ref().unwrap();
+        self.history.touch_global(doc);
+        let mut tiles: Vec<TileKey> = pieces.iter().map(|p| tile_of(p.start)).collect();
+        tiles.sort();
+        tiles.dedup();
+        for k in &tiles {
+            self.history.touch_tile(doc, *k);
+        }
+        let doc = self.doc.as_mut().unwrap();
+        let profile = crate::complete::heights(
+            &pieces,
+            &path_end(DVec3::new(0.0, 0.0, z0), 0.0, m0),
+            &path_end(DVec3::new(0.0, 0.0, z1), 0.0, -m1),
+        );
+        let ids: Vec<i64> = pieces.iter().map(|_| doc.new_id()).collect();
+        for (i, p) in pieces.iter().enumerate() {
+            let k = tile_of(p.start);
+            let org = tile_origin(k);
+            let (za, ga) = profile[i];
+            let (zb, gb) = profile[i + 1];
+            let sp = MapSpline {
+                id: ids[i],
+                prev_id: if i == 0 { 0 } else { ids[i - 1] },
+                next_id: if i + 1 == ids.len() { 0 } else { ids[i + 1] },
+                pos: [p.start.x - org.x, p.start.y - org.y, za],
+                heading: p.heading,
+                length: p.length,
+                radius: p.radius,
+                grad_start: ga,
+                grad_end: gb,
+                delta_h: Some(zb - za),
+                is_h: true,
+                cant_start: 0.0,
+                cant_end: 0.0,
+                skew_start: 0.0,
+                skew_end: 0.0,
+                tex_offset: 0.0,
+                map_chain_offset: Some(0.0),
+                mirror: template.mirror,
+                rules: Vec::new(),
+                deleted: false,
+                ..template.clone()
+            };
+            let t = doc.tiles.get_mut(&k).unwrap();
+            t.tile.splines.push(sp);
+            t.touch_content();
+        }
+        self.history.commit();
+        self.toast(tr("Path connected", "Путь соединён"));
+    }
+
     /// The button let go after dragging a grip: the new shape goes in.
     pub(super) fn finish_reshape(&mut self, k: TileKey, id: i64) {
         match self.reshape.take() {
@@ -1129,6 +1227,133 @@ impl Editor {
         self.set_selection(v);
     }
 
+}
+
+/// Where traffic on one `[path]` leaves or enters a free end.
+struct PathTip {
+    pos: DVec3,
+    /// The way traffic runs through this end (degrees).
+    travel: f64,
+    /// Rise per metre along that way.
+    slope: f64,
+    outgoing: bool,
+    kind: i32,
+}
+
+struct PathJoin {
+    segs: Vec<Seg>,
+    leave: DVec3,
+    arrive: DVec3,
+    leave_slope: f64,
+    arrive_slope: f64,
+    kind: i32,
+}
+
+fn load_spline_paths(file: &str) -> Option<Vec<omsi_scenery::PathDef>> {
+    let path = crate::check::find_file(file, &omsi_cfg::content_roots())?;
+    let s = omsi_scenery::sli::Spline::load(&path).ok()?;
+    Some(s.paths)
+}
+
+/// `(lateral to the right of the spline, height, direction)` of the lane the new piece carries.
+/// A lane that runs along the spline is preferred.
+fn connector_path(paths: &[omsi_scenery::PathDef], mirror: f64, kind: i32) -> Option<(f64, f64, i32)> {
+    let pick = |dir: i32| paths.iter().find(|p| p.kind == kind && p.direction == dir);
+    let p = pick(0).or_else(|| pick(2)).or_else(|| pick(1))?;
+    Some((p.start[0] as f64 * mirror, p.start[2] as f64, p.direction))
+}
+
+fn path_end(pos: DVec3, heading: f64, slope: f64) -> crate::complete::End {
+    crate::complete::End { key: (0, 0), id: 0, at_end: true, pos, heading, slope, cant: 0.0 }
+}
+
+/// The car and rail paths at the free ends of `s`.
+fn path_tips(s: &MapSpline, k: TileKey, paths: &[omsi_scenery::PathDef]) -> Vec<PathTip> {
+    let c = omsi_geometry::SplineCurve::from_map(s, tile_origin(k));
+    let mirror = if s.mirror { -1.0 } else { 1.0 };
+    let mut v = Vec::new();
+    for p in paths {
+        if p.kind != 0 && p.kind != 2 {
+            continue;
+        }
+        let x = p.start[0] as f64 * mirror;
+        let z = p.start[2] as f64;
+        let direction = match (p.direction, s.mirror) {
+            (0, true) => 1,
+            (1, true) => 0,
+            (d, _) => d,
+        };
+        for at_end in [false, true] {
+            let free = if at_end { s.next_id == 0 } else { s.prev_id == 0 };
+            if !free {
+                continue;
+            }
+            let at = if at_end { s.length } else { 0.0 };
+            let along = roads::norm_deg(c.heading_at(at));
+            let slope = c.slope_at(at);
+            let pos = c.offset_point(at, x, z);
+            // (0 runs with the spline and leaves at its end; 1 runs against it and leaves at its start)
+            let (outgoing, travel, rise) = match direction {
+                0 if at_end => (true, along, slope),
+                0 => (false, along, slope),
+                1 if at_end => (false, roads::norm_deg(along + 180.0), -slope),
+                1 => (true, roads::norm_deg(along + 180.0), -slope),
+                _ => {
+                    let out = at_end;
+                    let travel = if out { along } else { roads::norm_deg(along + 180.0) };
+                    v.push(PathTip { pos, travel, slope: if out { slope } else { -slope }, outgoing: true, kind: p.kind });
+                    v.push(PathTip { pos, travel: roads::norm_deg(travel + 180.0), slope: if out { -slope } else { slope }, outgoing: false, kind: p.kind });
+                    continue;
+                }
+            };
+            v.push(PathTip { pos, travel, slope: rise, outgoing, kind: p.kind });
+        }
+    }
+    v
+}
+
+/// The shortest new piece from a path that is leaving one spline to a path that is entering the other.
+fn pick_path_join(a: &[PathTip], b: &[PathTip]) -> Option<PathJoin> {
+    let mut best: Option<(f64, PathJoin)> = None;
+    for (from, to) in [(a, b), (b, a)] {
+        for leave in from.iter().filter(|t| t.outgoing) {
+            for arrive in to.iter().filter(|t| !t.outgoing && t.kind == leave.kind) {
+                let gap = (arrive.pos.truncate() - leave.pos.truncate()).length();
+                if gap < 0.5 {
+                    continue;
+                }
+                let Some(segs) = crate::complete::plan(
+                    &path_end(leave.pos, leave.travel, leave.slope),
+                    &path_end(arrive.pos, roads::norm_deg(arrive.travel + 180.0), -arrive.slope),
+                ) else {
+                    continue;
+                };
+                let len = roads::total_length(&segs);
+                if best.as_ref().is_none_or(|(was, _)| len < *was) {
+                    best = Some((len, PathJoin { segs, leave: leave.pos, arrive: arrive.pos, leave_slope: leave.slope, arrive_slope: arrive.slope, kind: leave.kind }));
+                }
+            }
+        }
+    }
+    best.map(|(_, j)| j)
+}
+
+/// The spline's own line, so a path `x` metres to its right runs along `segs`.
+fn offset_centerline(segs: &[Seg], x: f64) -> Option<Vec<Seg>> {
+    let mut out = Vec::with_capacity(segs.len());
+    for s in segs {
+        let start = s.start - roads::right(s.heading) * x;
+        if s.radius.abs() < 1e-6 {
+            out.push(Seg { start, heading: s.heading, length: s.length, radius: 0.0 });
+            continue;
+        }
+        let radius = s.radius + x;
+        if radius.abs() < 1.0 {
+            return None;
+        }
+        out.push(Seg { start, heading: s.heading, length: s.length * radius / s.radius, radius });
+    }
+    Some(out)
 }
 
 /// The whole road a piece is part of: every piece linked on from it, both ways (the double

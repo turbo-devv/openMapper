@@ -5509,3 +5509,467 @@ Place buildings and trees with Objects	Đặt nhà và cây bằng công cụ Đ
 Add a start point and bus stops with Game logic	Thêm điểm xuất phát và trạm dừng bằng Logic trò chơi
 Drive it in openOMSI with Test drive	Lái trên bản đồ trong openOMSI bằng Lái thử
 What you build follows the ground: roads, paths and tracks take its height (off: they run level from where they start)	Những gì bạn xây theo mặt đất: đường, lối đi và ray lấy độ cao của nó (tắt: chạy phẳng từ chỗ bắt đầu)
+Connect these two paths	Nối hai đường này
+Select one path, then the other with Shift+click	Chọn một đường, rồi đường kia bằng Shift+nhấp
+A new spline is laid between a free path of each, so those paths meet. The splines themselves are not linked. This is not J	Một spline mới được đặt giữa một đường trống của mỗi bên, để các đường gặp nhau. Bản thân các spline không được nối. Đây không phải J
+These two have no path	Hai cái này không có đường
+UV layout of the building	Bố trí UV của tòa nhà
+Export the building	Xuất tòa nhà
+Files written:	Tệp đã ghi:
+the selected building is now a copy of its own to paint (Textures and looks puts the painted picture on)	tòa nhà được chọn giờ là bản sao của chính nó để tô (Texture và diện mạo sẽ gắn hình đã tô)
+The building could not be exported	Không xuất được tòa nhà
+Select an object to change its textures	Chọn một đối tượng để đổi texture của nó
+Look put on:	Đã gắn diện mạo:
+Look deleted; back to the original:	Đã xóa diện mạo; trở lại bản gốc:
+The look could not be deleted	Không xóa được diện mạo
+Export tiles	Xuất các ô
+This object has no openMapper source	Đối tượng này không có nguồn openMapper
+painted	đã tô
+Hide the selection	Ẩn vùng chọn
+Hide everything else (isolate the selection)	Ẩn mọi thứ khác (chỉ để lại vùng chọn)
+Show everything hidden	Hiện mọi thứ đã ẩn
+Paste special: copies with an offset, turn and size step…	Dán đặc biệt: các bản sao có độ lệch, góc xoay và bước kích thước…
+Hide everything else	Ẩn mọi thứ khác
+Paste special…	Dán đặc biệt…
+Randomize…	Ngẫu nhiên hóa…
+Cordon to the selection	Vùng cô lập theo vùng chọn
+Cordon off: the whole map	Tắt vùng cô lập: cả bản đồ
+Paths through this junction…	Các lối qua nút giao này…
+Textures and looks…	Texture và diện mạo…
+Export the building (OBJ)…	Xuất tòa nhà (OBJ)…
+UV layout to paint…	Bố trí UV để tô…
+Export as OBJ or .x…	Xuất dạng OBJ hoặc .x…
+Back as last saved	Trở lại như lần lưu cuối
+Only the selection stays in sight, as Hammer's isolate; the map files are not changed	Chỉ vùng chọn còn trong tầm nhìn, như Isolate của Hammer; tệp bản đồ không đổi
+Everything hidden is drawn again (and selected, when it is a handful)	Mọi thứ đã ẩn được vẽ lại (và được chọn, nếu chỉ có ít)
+Copies of the selection with an offset, a turn and a size step, or along a road; one undo step	Các bản sao của vùng chọn với độ lệch, góc xoay và bước kích thước, hoặc dọc theo đường; một bước hoàn tác
+Each selected object turned, tilted, grown and moved by its own random amount	Mỗi đối tượng được chọn xoay, nghiêng, phóng to và dịch chuyển một lượng ngẫu nhiên riêng
+Outside a box round the selection nothing is drawn or picked; only the view, the map is saved whole	Ngoài hộp quanh vùng chọn không vẽ cũng không chọn được gì; chỉ là khung nhìn, bản đồ vẫn được lưu trọn
+The cordon box goes: everything is drawn again	Hộp vùng cô lập biến mất: mọi thứ được vẽ lại
+Its looks (texture variants) side by side; one click puts one on, or change a picture of it	Các diện mạo (biến thể texture) đặt cạnh nhau; một cú nhấp gắn một cái, hoặc đổi một hình của nó
+The made building as a Wavefront OBJ with its textures (PNG)	Tòa nhà đã tạo dưới dạng Wavefront OBJ kèm texture (PNG)
+This building becomes a copy of its own with one texture; its UV layout (2048 px PNG) and that texture are written to paint on	Tòa nhà này trở thành bản sao của chính nó với một texture; bố trí UV (PNG 2048 px) và texture đó được ghi ra để tô
+The tile's ground, roads and objects written as an OBJ or DirectX .x model	Mặt đất, đường và đối tượng của ô được ghi thành mô hình OBJ hoặc DirectX .x
+This tile alone read again from the saved map: its changes since go, the other tiles keep theirs (Undo brings them back)	Chỉ ô này được đọc lại từ bản đồ đã lưu: thay đổi từ đó mất đi, các ô khác giữ nguyên (Hoàn tác sẽ đưa lại)
+No changes since it was saved	Không có thay đổi kể từ khi lưu
+Visibility	Hiển thị
+Hide it, hide everything else, lock it, cut the view down to it	Ẩn nó, ẩn mọi thứ khác, khóa nó, cắt khung nhìn xuống còn nó
+The view is cut down to the cordon; the status bar turns it off	Khung nhìn bị cắt xuống vùng cô lập; thanh trạng thái tắt nó
+No road within 60 m to put the copies along	Không có đường trong vòng 60 m để đặt các bản sao dọc theo
+No copies to make	Không có bản sao để tạo
+Paste special	Dán đặc biệt
+Randomize	Ngẫu nhiên hóa
+Cordon: click one corner on the map, then the other (or drag); Esc calls it off	Vùng cô lập: nhấp một góc trên bản đồ, rồi góc kia (hoặc kéo); Esc hủy
+The cordon box is too small	Hộp vùng cô lập quá nhỏ
+Set	Tập
+Stops placed:	Điểm dừng đã đặt:
+already there:	đã có sẵn:
+no road near:	không có đường gần:
+off the map:	ngoài bản đồ:
+trips:	chuyến:
+found their way:	tìm được đường:
+tours:	lượt chạy:
+departures:	lượt xuất bến:
+Stops from GTFS	Điểm dừng từ GTFS
+Import GTFS	Nhập GTFS
+Lines from GTFS	Tuyến từ GTFS
+not given	không cho
+latitude / longitude	vĩ độ / kinh độ
+not supported: placed at the view	không hỗ trợ: đặt ở giữa khung nhìn
+never classified	chưa từng phân loại
+unclassified	không phân loại
+low vegetation	thảm thực vật thấp
+medium vegetation	thảm thực vật trung bình
+high vegetation	thảm thực vật cao
+building	tòa nhà
+noise	nhiễu
+rail	ray
+road surface	mặt đường
+bridge deck	mặt cầu
+high noise	nhiễu mạnh
+class	lớp
+the cloud cannot be placed on the map	không đặt được đám mây điểm lên bản đồ
+the cloud is empty	đám mây điểm trống
+the cloud lies outside the map's tiles	đám mây điểm nằm ngoài các ô của bản đồ
+Import LiDAR	Nhập LiDAR
+Road type from LiDAR	Loại đường từ LiDAR
+street lamps	đèn đường
+benches	ghế
+bins	thùng rác
+hydrants	trụ cứu hỏa
+bollards	cột chắn
+post boxes	hòm thư
+bicycle stands	giá xe đạp
+fields	cánh đồng
+grass	cỏ
+forest floor	nền rừng
+sand	cát
+gravel	sỏi
+Ground from LiDAR	Mặt đất từ LiDAR
+No asphalt texture was found in the installation's Texture folder: roads were left out	Không tìm thấy texture nhựa đường trong thư mục Texture của bản cài: đường đã bị bỏ
+No track spline in the catalogue: rails and tram tracks were left out	Không có spline đường ray trong danh mục: đường ray và đường tàu điện đã bị bỏ
+Map generator: objects	Bộ tạo bản đồ: đối tượng
+Map generator	Bộ tạo bản đồ
+Ground layer for the map generator	Lớp mặt đất cho bộ tạo bản đồ
+Ground by land use	Mặt đất theo mục đích sử dụng đất
+roads	đường
+divided	có dải phân cách
+made	đang dựng
+water areas	vùng nước
+crossings	lối sang đường
+fences and walls	hàng rào và tường
+ground areas painted	vùng đất đã tô
+Vegetation	Thảm thực vật
+Street lamps, furniture and street trees	Đèn đường, đồ đường phố và cây ven đường
+Plan ready	Kế hoạch đã sẵn sàng
+Roads:	Đường:
+lamps and furniture:	đèn và đồ đường phố:
+fences and walls:	hàng rào và tường:
+tracks:	đường ray:
+buildings made:	tòa nhà đã tạo:
+ground painted by land use	mặt đất đã tô theo mục đích sử dụng đất
+streets	phố
+divided (two carriageways made one)	có dải phân cách (hai lòng đường thành một đường)
+lanes from tags	làn từ thẻ
+measured on LiDAR	đo trên LiDAR
+Slip roads merging:	Đường nhánh nhập làn:
+[switch] but no path sets the points ([switchdir])	có [switch] nhưng không đường nào đặt ghi ([switchdir])
+[switchdir] on path	[switchdir] trên đường
+that is no track	không phải đường ray
+only one path sets the points: the train cannot be sent the other way	chỉ một đường đặt ghi: không thể cho tàu đi hướng kia
+every [switchdir] is	mọi [switchdir] đều bằng nhau
+the points never change	ghi không bao giờ đổi
+the paths that set the points do not part at one point	các đường đặt ghi không tách từ một điểm
+tracks go on, no switch sets which	đường ray tiếp tục, không có ghi chọn hướng
+Tracks ending in the open	Đường ray kết thúc giữa chừng
+Switch branches leading nowhere	Nhánh ghi không dẫn đi đâu
+Switches whose data cannot work	Ghi có dữ liệu không chạy được
+Tracks parting without a switch	Đường ray tách mà không có ghi
+A track ends here joined to no other (the ends must meet within 1.5 m, running on within 40°), away from the edge of the map and from any buffer stop: a tram or train runs off its end. Join it to the track it should run on into, or put a buffer stop there.	Một đường ray kết thúc ở đây mà không nối với đường nào khác (các đầu phải gặp nhau trong 1,5 m, hướng chạy trong 40°), xa mép bản đồ và xa mọi ụ chặn: tàu điện hoặc tàu sẽ chạy khỏi đầu đó. Hãy nối nó với đường ray mà nó phải chạy tiếp, hoặc đặt một ụ chặn ở đó.
+A branch of a switch object leads on to no track: a train sent that way runs off its end. Lay a track from the branch, or draw the track off another one so that openMapper lays the switch.	Một nhánh của đối tượng ghi không dẫn tới đường ray nào: tàu được gửi hướng đó sẽ chạy khỏi đầu nhánh. Hãy đặt đường ray từ nhánh, hoặc vẽ đường ray tách từ đường khác để openMapper đặt ghi.
+A switch object's file is not right: its paths set the points ([switchdir] after a [path]) so that the game cannot send a train both ways. It needs at least two tracks parting at its toe, each with its own [switchdir] within the [switch]'s positions. Use another switch, or put the file right.	Tệp của đối tượng ghi không đúng: các đường của nó đặt ghi ([switchdir] sau một [path]) nên trò chơi không thể gửi tàu cả hai hướng. Cần ít nhất hai đường ray tách tại mũi, mỗi đường có [switchdir] riêng trong các vị trí của [switch]. Hãy dùng ghi khác, hoặc sửa tệp.
+Two or more tracks go on from the end of one, and no switch object stands there to set which: trams and trains cannot be sent one way or the other. Draw the branch off the track with the Tracks tool (it lays a switch), or put a switch object there and join the tracks to it.	Hai hoặc nhiều đường ray đi tiếp từ đầu một đường, và không có đối tượng ghi ở đó để chọn hướng: không thể gửi tàu điện và tàu về một phía hay phía kia. Hãy vẽ nhánh tách khỏi đường ray bằng công cụ Đường ray (nó đặt một ghi), hoặc đặt một đối tượng ghi ở đó và nối các đường ray vào.
+Tile back as saved	Ô về như đã lưu
+The tile has no saved file to go back to	Ô không có tệp đã lưu để quay lại
+Tile back as saved:	Ô về như đã lưu:
+Tools (the left bar)	Công cụ (thanh bên trái)
+Toolbox of presets…	Hộp công cụ mẫu đặt sẵn…
+Save the selection as a preset…	Lưu vùng chọn thành mẫu đặt sẵn…
+Editors	Trình biên tập
+Paths through a junction object…	Các lối qua một đối tượng nút giao…
+The top bar	Thanh trên
+From the real world	Từ thế giới thực
+Real place: satellite, terrain, OSM…	Nơi thực: vệ tinh, địa hình, OSM…
+Import LiDAR…	Nhập LiDAR…
+This map	Bản đồ này
+Check and fix	Kiểm tra và sửa
+Road types from LiDAR…	Loại đường từ LiDAR…
+Drive it	Lái thử
+Transit	Giao thông
+Import GTFS (stops, lines, timetable)…	Nhập GTFS (điểm dừng, tuyến, thời gian biểu)…
+On the road	Trên đường
+Draw custom shape	Vẽ hình tùy ý
+Primitives and lamps	Hình cơ bản và đèn
+Export tiles as OBJ or DirectX .x…	Xuất các ô dạng OBJ hoặc DirectX .x…
+Click a tile, Shift+click to add more. Writes the ground and every object, road and row of objects on those tiles into one OBJ for Blender, or one DirectX .x (choose the type in the file dialog).	Nhấp một ô, Shift+nhấp để thêm. Mặt đất và mọi đối tượng, đường và hàng đối tượng trên các ô đó được ghi vào một OBJ cho Blender, hoặc một DirectX .x (chọn loại trong hộp thoại tệp).
+Spray brush: paint trees or any objects	Cọ phun: tô cây hoặc bất kỳ đối tượng nào
+Change the object's pictures or put on another look of it: one model, as many looks as you like, for one object or every one of its kind	Đổi hình của đối tượng hoặc gắn diện mạo khác: một mô hình, bao nhiêu diện mạo cũng được, cho một đối tượng hoặc mọi đối tượng cùng loại
+Export OBJ…	Xuất OBJ…
+The building as a Wavefront OBJ with its textures (PNG)	Tòa nhà dưới dạng Wavefront OBJ kèm texture (PNG)
+UV layout…	Bố trí UV…
+The selected building becomes a copy of its own with one texture (its look baked in; the others of its kind stay as they are), and its UV layout is written as a 2048 px PNG with that texture beside it: paint it, then put it on in Textures and looks	Tòa nhà được chọn trở thành bản sao của chính nó với một texture (diện mạo hiện tại được nung vào; các cái cùng loại khác giữ nguyên), và bố trí UV được ghi thành PNG 2048 px cùng texture đó: hãy tô, rồi gắn trong Texture và diện mạo
+Texture offset	Độ lệch texture
+Where along its textures the spline starts: the markings, sleepers or kerb stones slide along it (OMSI counts it on along a linked road)	Chỗ trên texture mà spline bắt đầu: vạch kẻ, tà vẹt hoặc đá lề trượt dọc theo nó (OMSI đếm tiếp dọc đường đã nối)
+Spray it with the brush	Phun bằng cọ
+Paint it over the map with the mouse held down, scattered and turned at random (the Objects tool's spray brush)	Tô nó lên bản đồ khi giữ chuột, rải và xoay ngẫu nhiên (cọ phun của công cụ Đối tượng)
+Add to the spray mix	Thêm vào hỗn hợp phun
+Shift+click more assets in the grid to spray a mix	Shift+nhấp thêm tài nguyên trên lưới để phun một hỗn hợp
+Play the program: the drawing and the signal heads on the map show each second of it	Phát chương trình: hình vẽ và đèn tín hiệu trên bản đồ cho thấy từng giây
+Stop: the map shows the lights as the game runs them again	Dừng: bản đồ lại hiện đèn như trò chơi chạy
+Drag a ball of one of them: the matching balls of the others beside it come along, and splines lying side by side stay parallel	Kéo một quả cầu của một cái: các quả cầu tương ứng của những cái bên cạnh đi theo, và các spline nằm cạnh nhau vẫn song song
+Custom shape between them	Hình tùy ý ở giữa chúng
+A custom shape filling the space between the selected splines (two kerbs, road edges), or what they close when they join round an outline. Its vertices, texture and Flip UV are then on the right	Một hình tùy ý lấp chỗ giữa các spline được chọn (hai lề đá, mép đường), hoặc phần chúng khép khi nối thành một đường viền. Đỉnh, texture và Flip UV của nó rồi nằm bên phải
+Place the map on the Earth first (Real place: satellite, terrain, OSM…)	Hãy đặt bản đồ lên Trái Đất trước (Nơi thực: vệ tinh, địa hình, OSM…)
+Real place: satellite, terrain, OSM	Nơi thực: vệ tinh, địa hình, OSM
+Take out single-pixel spikes and pits	Bỏ các đỉnh nhọn và hố một điểm ảnh
+A point of the data far above or below all the points round it (a building, a bridge or a hole the satellite saw) takes their height	Một điểm dữ liệu cao hoặc thấp hơn nhiều so với mọi điểm quanh nó (một tòa nhà, một cầu hoặc một hố mà vệ tinh thấy) nhận chiều cao của chúng
+Lay lakes and rivers flat at their banks (OpenStreetMap)	Đặt hồ và sông phẳng theo bờ (OpenStreetMap)
+The water areas of OpenStreetMap are fetched with the heights; the ground under each is laid flat at the height of its banks	Các vùng nước của OpenStreetMap được lấy cùng độ cao; mặt đất dưới mỗi vùng được đặt phẳng theo chiều cao bờ
+Generate the map from OpenStreetMap (+ LiDAR)	Tạo bản đồ từ OpenStreetMap (+ LiDAR)
+Precise placement	Đặt chính xác
+Map point	Điểm bản đồ
+The middle of what is selected in the view	Giữa những gì được chọn trong khung nhìn
+lies at	nằm tại
+latitude, longitude (paste from a web map)	vĩ độ, kinh độ (dán từ bản đồ web)
+Put it there	Đặt vào đó
+The map moves so that this point lies at these coordinates; its turn and scale stay	Bản đồ dịch sao cho điểm này nằm ở các tọa độ ấy; góc xoay và tỉ lệ giữ nguyên
+Keep as point 1	Nhớ làm điểm 1
+Keep as point 2	Nhớ làm điểm 2
+Fit turn and scale to the two points	Khớp góc xoay và tỉ lệ theo hai điểm
+scale	tỉ lệ
+The two points lie on one another	Hai điểm chồng lên nhau
+Move the map by	Dịch bản đồ đi
+South	Nam
+West	Tây
+Metres on the ground to a metre of the map (1: true size)	Mét trên mặt đất cho một mét bản đồ (1: kích thước thật)
+True size	Kích thước thật
+tiles show imagery made for an earlier placement.	ô hiển thị ảnh làm cho lần đặt trước đó.
+Make it again	Làm lại
+Bus	Xe buýt
+Trolleybus	Xe điện bánh lốp
+Tram	Tàu điện
+Monday	thứ Hai
+Tuesday	thứ Ba
+Wednesday	thứ Tư
+Thursday	thứ Năm
+Friday	thứ Sáu
+Saturday	thứ Bảy
+Sunday	Chủ nhật
+Reading the feed…	Đang đọc nguồn cấp…
+stops near the map	điểm dừng gần bản đồ
+routes through it	tuyến đi qua đó
+Could not read the feed	Không đọc được nguồn cấp
+A transit agency's GTFS timetable (a .zip): its stops put down at the roads of the map, its routes made lines with their trips, and its departures of a day the lines' tours. Build the roads first.	Thời gian biểu GTFS của một đơn vị vận tải (một tệp .zip): điểm dừng được đặt ở đường của bản đồ, tuyến trở thành các tuyến kèm chuyến, và các lượt xuất bến trong ngày thành lượt chạy của tuyến. Hãy dựng đường trước.
+The map does not lie on the Earth yet: place it in Real place (Map menu, I) first.	Bản đồ chưa nằm trên Trái Đất: hãy đặt nó trong Nơi thực (menu Bản đồ, I) trước.
+Open a GTFS zip…	Mở một zip GTFS…
+A folder…	Một thư mục…
+A GTFS feed unpacked into a folder	Một nguồn cấp GTFS đã giải nén vào thư mục
+Day	Ngày
+The busiest weekday, every day	Ngày thường đông nhất, cho mọi ngày
+The weekday of the feed with the most trips; its tours run every day	Ngày thường của nguồn cấp có nhiều chuyến nhất; các lượt chạy của nó chạy mỗi ngày
+Weekdays, Saturday and Sunday	Ngày thường, thứ Bảy và Chủ nhật
+The busiest of each, each with its own tours (Sunday's on holidays too)	Ngày đông nhất của mỗi loại, mỗi loại có lượt chạy riêng (của Chủ nhật cả ngày lễ)
+On a date	Vào một ngày
+No such day in the feed's calendar	Không có ngày ấy trong lịch của nguồn cấp
+Place stops at the nearest road	Đặt điểm dừng ở đường gần nhất
+Each stop at the kerb of the road beside it, on the side its buses go, as one placed by hand; a stop with no road within 25 m is left out. Off: each where the feed has it.	Mỗi điểm dừng ở lề đá của đường bên cạnh, phía xe buýt của nó đi, như đặt bằng tay; điểm dừng không có đường trong 25 m thì bỏ. Tắt: mỗi điểm đúng chỗ trong nguồn cấp.
+Leave out stops nearer the map's edge than	Bỏ các điểm dừng gần mép bản đồ hơn
+Make lines, trips and tours	Tạo tuyến, chuyến và lượt chạy
+A line for each route, a trip for each way it goes through the map's stops (the way found along the roads), and the day's departures put into tours	Một tuyến cho mỗi lộ trình, một chuyến cho mỗi hướng nó đi qua các điểm dừng của bản đồ (đường đi được tìm dọc theo đường), và các lượt xuất bến trong ngày được xếp vào lượt chạy
+Timetable from stop_times (exact)	Thời gian biểu từ stop_times (chính xác)
+Each departure at the feed's own time, the times at the stops too	Mỗi lượt xuất bến đúng giờ của nguồn cấp, giờ tại điểm dừng cũng vậy
+By headway (first to last, evenly)	Theo giãn cách (từ đầu đến cuối, đều nhau)
+As many departures as the feed has, spread evenly from its first to its last	Số lượt xuất bến bằng nguồn cấp, rải đều từ lượt đầu đến lượt cuối
+Stop object	Đối tượng điểm dừng
+none in the catalogue	không có trong danh mục
+Stops on the map:	Điểm dừng trên bản đồ:
+off it	ngoài đó
+None of the chosen routes' stops on that day lie on the map	Không điểm dừng nào của các tuyến đã chọn trong ngày ấy nằm trên bản đồ
+A real place? Map > Real place: find it, load the satellite and the terrain, then Generate the map from OpenStreetMap (+ LiDAR) builds its roads, buildings, trees, water and stops.	Một nơi thực? Bản đồ > Nơi thực: tìm nó, tải vệ tinh và địa hình, rồi Tạo bản đồ từ OpenStreetMap (+ LiDAR) dựng đường, tòa nhà, cây, nước và điểm dừng.
+The selection copied again and again, each copy a step on from the one before: the green ghosts show where they go	Vùng chọn được sao đi sao lại, mỗi bản sao tiến thêm một bước so với bản trước: các bóng ma màu lục cho thấy chúng sẽ đến đâu
+From one copy to the next: east, north and up	Từ bản sao này đến bản sau: đông, bắc và lên
+Each copy turned this much more than the one before, round its own middle	Mỗi bản sao xoay thêm ngần này so với bản trước, quanh giữa của chính nó
+Grow each	Phóng mỗi cái
+Each object copy this much bigger than the one before (scaled copies of its type are made, as the scale handles make them)	Mỗi bản sao đối tượng lớn hơn bản trước ngần này (các bản sao đã đổi tỉ lệ của loại đó được tạo, như tay nắm tỉ lệ tạo ra)
+The copies follow a road and turn as it does: the selected road (it is not copied), else the nearest one	Các bản sao đi theo một đường và xoay theo nó: đường được chọn (nó không bị sao), không thì đường gần nhất
+every 	mỗi 
+selected	đã chọn
+copies, one undo step	bản sao, một bước hoàn tác
+Make the copies	Tạo các bản sao
+Select what is to be copied	Chọn thứ cần sao
+Made:	Đã tạo:
+Each selected object turned, tilted, grown and moved by its own random amount, up to these (a wood, rocks, a car park that looks lived in)	Mỗi đối tượng được chọn xoay, nghiêng, phóng to và dịch chuyển một lượng ngẫu nhiên riêng, tới các mức này (một khu rừng, đá, bãi xe trông đã có người dùng)
+Tilt	Nghiêng
+From the smaller to the larger, 1 being as it is (scaled copies of its type are made)	Từ nhỏ hơn đến lớn hơn, 1 là giữ nguyên (các bản sao đã đổi tỉ lệ của loại đó được tạo)
+One undo step; again for another throw	Một bước hoàn tác; làm lại để được lần gieo khác
+Select some objects	Chọn vài đối tượng
+Randomized:	Đã ngẫu nhiên hóa:
+Select what is to stay in sight first	Hãy chọn trước thứ cần còn trong tầm nhìn
+shows it all again	hiện lại tất cả
+Choose an object in the catalogue first	Hãy chọn một đối tượng trong danh mục trước
+Copies of the selection with an offset, a turn and a size step, or along a road	Các bản sao của vùng chọn với độ lệch, góc xoay và bước kích thước, hoặc dọc theo đường
+Random turns, tilts, sizes and places for the selected objects	Góc xoay, độ nghiêng, kích thước và chỗ đặt ngẫu nhiên cho các đối tượng được chọn
+Replace with the chosen asset	Thay bằng tài nguyên đã chọn
+The selected objects become the object chosen in the catalogue, where they stand and turned as they were	Các đối tượng được chọn trở thành đối tượng đã chọn trong danh mục, đúng chỗ và đúng hướng xoay như cũ
+Not drawn and not picked until shown again; the map files are not changed	Không vẽ và không chọn được cho đến khi hiện lại; tệp bản đồ không đổi
+Only the selection stays in sight (isolate it)	Chỉ vùng chọn còn trong tầm nhìn (cô lập nó)
+Everything hidden is drawn again	Mọi thứ đã ẩn được vẽ lại
+Hidden things	Thứ đã ẩn
+Cordon	Vùng cô lập
+A box on the map: outside it nothing is drawn or picked. Only the view; the map is saved whole	Một hộp trên bản đồ: ngoài nó không vẽ cũng không chọn được gì. Chỉ khung nhìn; bản đồ được lưu trọn
+Cordon on	Vùng cô lập bật
+Draw a cordon box first	Hãy vẽ một hộp vùng cô lập trước
+Draw a cordon box	Vẽ một hộp vùng cô lập
+Click two corners on the map, or drag from one to the other	Nhấp hai góc trên bản đồ, hoặc kéo từ góc này sang góc kia
+The box round what is selected, 10 m more each way	Hộp quanh thứ được chọn, thêm 10 m mỗi phía
+Clear the cordon	Xóa vùng cô lập
+The whole map in sight again	Cả bản đồ lại trong tầm nhìn
+Click to show them all again	Nhấp để hiện lại tất cả
+cordon	vùng cô lập
+The view is cut down to the cordon box. Click to see the whole map (right-click: more)	Khung nhìn bị cắt xuống hộp vùng cô lập. Nhấp để xem cả bản đồ (nhấp phải: thêm)
+The cordon is off. Click to cut the view down to its box again (right-click: more)	Vùng cô lập đang tắt. Nhấp để cắt khung nhìn xuống hộp của nó lần nữa (nhấp phải: thêm)
+A point cloud (LAS, LAZ, XYZ) or an elevation GeoTIFF laid on the map as its ground	Một đám mây điểm (LAS, LAZ, XYZ) hoặc GeoTIFF độ cao đặt lên bản đồ làm mặt đất
+Road types…	Loại đường…
+The roads whose type does not fit what the LiDAR measured	Những đường có loại không khớp với thứ LiDAR đã đo
+LiDAR point clouds or elevation rasters	Đám mây điểm LiDAR hoặc raster độ cao
+Reading the files…	Đang đọc tệp…
+By its coordinates on the map's place on the Earth	Theo tọa độ của nó trên chỗ bản đồ đặt trên Trái Đất
+By its coordinates, moved by hand	Theo tọa độ, đã dịch bằng tay
+Its middle on the view's middle	Giữa của nó ở giữa khung nhìn
+Its coordinate system is not known: its middle goes on the view's middle	Không biết hệ tọa độ của nó: giữa của nó được đặt vào giữa khung nhìn
+The map is not placed on the Earth (Real place): its middle goes on the view's middle	Bản đồ chưa được đặt trên Trái Đất (Nơi thực): giữa của nó được đặt vào giữa khung nhìn
+The map has no tiles	Bản đồ không có ô
+no ground points fell on the map's tiles	không điểm mặt đất nào rơi trên các ô của bản đồ
+Gathering the points…	Đang gom các điểm…
+The LiDAR import stopped	Việc nhập LiDAR đã dừng
+The LiDAR could not be imported	Không nhập được LiDAR
+The LiDAR surface could not be kept with the map	Không giữ được bề mặt LiDAR cùng bản đồ
+The cloud covers none of the map's terrain	Đám mây không phủ địa hình nào của bản đồ
+LiDAR laid on	Đã đặt LiDAR lên
+cells of ground	ô mặt đất
+Road types from LiDAR	Loại đường từ LiDAR
+Choose files…	Chọn tệp…
+Choose one or more files of one area. Classified clouds (ground = class 2) give the cleanest ground; LAZ is read as it is.	Chọn một hoặc nhiều tệp của một khu vực. Đám mây đã phân loại (mặt đất = lớp 2) cho mặt đất sạch nhất; LAZ được đọc nguyên trạng.
+points/m²	điểm/m²
+Coordinates	Tọa độ
+No ground class: the lowest point of each cell is taken as the ground	Không có lớp mặt đất: điểm thấp nhất của mỗi ô được lấy làm mặt đất
+Classes	Lớp
+Placement	Vị trí đặt
+By coordinates	Theo tọa độ
+Move by	Dịch đi
+east 	đông 
+north 	bắc 
+Blend at the edges	Hòa ở các mép
+Heights	Độ cao
+The map's (base taken off)	Của bản đồ (đã trừ nền)
+The height the map's fetched terrain was lowered by (or an earlier LiDAR import's) is taken off, so the ground lies near 0 m	Chiều cao mà địa hình bản đồ đã tải bị hạ xuống (hoặc của một lần nhập LiDAR trước) được trừ đi, nên mặt đất nằm gần 0 m
+Above the sea	Trên mực nước biển
+Raise by	Nâng lên
+Detail	Chi tiết
+Ground points only (class 2)	Chỉ điểm mặt đất (lớp 2)
+Roads and objects keep their heights: best done before building. The fine surface is kept with the map for the road types' fit.	Đường và đối tượng giữ chiều cao của chúng: nên làm trước khi dựng. Bề mặt chi tiết được giữ cùng bản đồ để khớp loại đường.
+Measured:	Đã đo:
+Few kerbs found: the edges are read from the asphalt	Ít lề đá: các mép được đọc từ nhựa đường
+Recommended:	Đề xuất:
+The road's type fits	Loại đường phù hợp
+▾ other fits	▾ các lựa chọn khác
+ · now	 · hiện tại
+The map has no LiDAR yet: Terrain tool > Import LiDAR…	Bản đồ chưa có LiDAR: công cụ Địa hình > Nhập LiDAR…
+Look at every road	Xem mọi đường
+Apply all	Áp dụng tất cả
+Roads given another type:	Đường được đổi loại khác:
+Each road read across every 3 m: kerbs, the asphalt's width and the footways, compared with the road types of the catalogue	Mỗi đường được đọc cứ 3 m: lề đá, chiều rộng nhựa đường và vỉa hè, so với các loại đường trong danh mục
+Every road the LiDAR covers has a type that fits	Mọi đường mà LiDAR phủ đều có loại phù hợp
+Measured	Đã đo
+Recommended	Đề xuất
+Download OSM for the map's area	Tải OSM cho vùng của bản đồ
+Find the map's place above first	Hãy tìm chỗ của bản đồ ở trên trước
+Open a file (.osm, .json)…	Mở một tệp (.osm, .json)…
+areas	vùng
+the map's surface is used (heights of ground, buildings and trees)	dùng bề mặt của bản đồ (độ cao mặt đất, tòa nhà và cây)
+LiDAR: none for this map (Map → LiDAR… imports it); OSM alone is used	LiDAR: bản đồ này không có (Bản đồ → LiDAR… sẽ nhập); chỉ dùng OSM
+Reading the installation's models	Đang đọc mô hình của bản cài
+building models	mô hình tòa nhà
+tree models	mô hình cây
+street furniture models	mô hình đồ đường phố
+ground textures	texture mặt đất
+asphalt found	đã thấy nhựa đường
+no asphalt texture	không có texture nhựa đường
+A street lamp model was found	Đã tìm thấy một mô hình đèn đường
+No street lamp model: openMapper's own lamp is made	Không có mô hình đèn đường: đèn riêng của openMapper được tạo
+What to make	Thứ cần tạo
+Roads and junctions	Đường và nút giao
+Footpaths and cycleways	Đường đi bộ và đường xe đạp
+Zebra crossings at junctions	Vạch sang đường tại các nút giao
+Street lamps	Đèn đường
+Along every street at its kerb, both sides of wide and divided ones; OSM's own lamps where a street has them. Without a lamp model in the installation, openMapper's own lamp that lights up at night	Dọc mỗi phố ở lề đá, cả hai bên với phố rộng và phố có dải phân cách; đèn riêng của OSM ở phố nào có. Nếu bản cài không có mô hình đèn, dùng đèn riêng của openMapper, sáng vào ban đêm
+Benches, bins, hydrants, bollards, post boxes	Ghế, thùng rác, trụ cứu hỏa, cột chắn, hòm thư
+Where OSM has them, turned to the street; each with a fitting model of the installation	Ở chỗ OSM có, quay về phía phố; mỗi cái một mô hình phù hợp của bản cài
+Fences and walls	Hàng rào và tường
+Where OSM draws them, with the installation's fence and wall splines; cut where they would cross a road	Ở chỗ OSM vẽ, bằng spline hàng rào và tường của bản cài; cắt ở chỗ chúng sẽ cắt ngang một đường
+Bus and tram stops	Điểm dừng xe buýt và tàu điện
+Buildings from OSM footprints (with their parts)	Tòa nhà từ đường viền OSM (kèm các phần)
+Make 3D buildings (heights, roof shapes)	Tạo tòa nhà 3D (chiều cao, dạng mái)
+library models where they fit	mô hình thư viện ở chỗ vừa
+0: every building made from its footprint. Higher: a model of the installation is put where its size fits the footprint this well	0: mọi tòa nhà được tạo từ đường viền. Cao hơn: một mô hình của bản cài được đặt ở chỗ kích thước của nó khớp đường viền đến mức này
+Woods, parks, tree rows, hedges	Rừng, công viên, hàng cây, hàng rào cây
+trees a hectare in woods	cây trên một héc-ta trong rừng
+Where LiDAR does not show the crowns themselves	Ở chỗ LiDAR không cho thấy chính tán cây
+Trees along residential streets	Cây dọc phố khu dân cư
+In the verge behind the sidewalk, where there is room before the houses	Trên dải đất sau vỉa hè, chỗ còn khoảng trống trước nhà
+Paint the ground by land use	Tô mặt đất theo mục đích sử dụng đất
+Grass in parks and lawns, forest floor in woods, fields, sand, gravel by railways: with the installation's ground textures, each on its own layer	Cỏ trong công viên và bãi cỏ, nền rừng trong rừng, cánh đồng, cát, sỏi cạnh đường ray: bằng texture mặt đất của bản cài, mỗi loại một lớp riêng
+The map has no LiDAR surface (Map → LiDAR…)	Bản đồ không có bề mặt LiDAR (Bản đồ → LiDAR…)
+Left-hand traffic	Giao thông tay trái
+Variation 	Biến thể 
+The same variation gives the same map every time; another one picks other models and turns	Cùng một biến thể cho cùng một bản đồ mỗi lần; biến thể khác chọn mô hình và góc xoay khác
+Plan, then generate	Lập kế hoạch, rồi tạo
+Work out the plan	Lập kế hoạch
+How it was read	Cách nó được đọc
+Generate (one undo step)	Tạo (một bước hoàn tác)
+Import roads by hand instead (types per road class, bus lines)…	Thay vào đó nhập đường bằng tay (loại theo hạng đường, tuyến xe buýt)…
+Download failed:	Tải thất bại:
+The plan could not be made (see the log)	Không lập được kế hoạch (xem nhật ký)
+LiDAR	LiDAR
+Load the terrain heights first (Real place): the roads follow the ground as it is when they are built.	Hãy tải độ cao địa hình trước (Nơi thực): đường bám mặt đất đúng như lúc được dựng.
+Objects only	Chỉ đối tượng
+Splines	Spline
+Roads and splines only	Chỉ đường và spline
+hidden	đã ẩn
+Show all	Hiện tất cả
+Selection sets	Các tập vùng chọn
+Save the selection as a set	Lưu vùng chọn thành một tập
+Kept until the map is closed: a click selects it again (Shift: adds it). Unlike a group, its things are picked one by one as before	Giữ đến khi đóng bản đồ: một cú nhấp chọn lại (Shift: thêm vào). Khác với nhóm, các thứ của nó vẫn được chọn từng cái như trước
+Select something first	Hãy chọn thứ gì đó trước
+Select it again (Shift: add it to the selection)	Chọn lại (Shift: thêm vào vùng chọn)
+Forget this set	Quên tập này
+Saved as	Đã lưu với tên
+Hidden: click to show it	Đã ẩn: nhấp để hiện
+Partly hidden: click to hide all of it	Ẩn một phần: nhấp để ẩn hết
+Click to hide it in the view (the map files are not changed)	Nhấp để ẩn nó trong khung nhìn (tệp bản đồ không đổi)
+Hide or show it	Ẩn hoặc hiện nó
+Hide or show all of them	Ẩn hoặc hiện tất cả
+Replace the selection with the chosen asset	Thay vùng chọn bằng tài nguyên đã chọn
+Custom shape: draw on the map	Hình tùy ý: vẽ trên bản đồ
+Custom shape from the selected splines	Hình tùy ý từ các spline được chọn
+Generate the map from OpenStreetMap…	Tạo bản đồ từ OpenStreetMap…
+Import GTFS…	Nhập GTFS…
+Cordon on / off	Vùng cô lập bật / tắt
+Suggest types for all roads from LiDAR	Gợi ý loại cho mọi đường từ LiDAR
+Original	Bản gốc
+look:	diện mạo:
+Looks — click one to put it on	Diện mạo — nhấp một cái để gắn
+Put on:	Gắn cho:
+all of this kind on the map	mọi cái cùng loại trên bản đồ
+Every object on the map of the same file as the selected ones	Mọi đối tượng trên bản đồ cùng tệp với các cái được chọn
+Select the objects to put the look on first	Hãy chọn trước các đối tượng để gắn diện mạo
+This object has no textures to change.	Đối tượng này không có texture để đổi.
+Before	Trước
+After	Sau
+Another picture…	Hình khác…
+Put a picture of your own in its place (or drop one onto this window): it is made the original's size	Đặt một hình của bạn vào chỗ đó (hoặc thả một hình lên cửa sổ này): nó được làm bằng kích thước bản gốc
+Own picture off	Tắt hình riêng
+Hue	Sắc độ
+Saturation	Độ bão hòa
+Brightness	Độ sáng
+Contrast	Độ tương phản
+Laid over the picture, its light and dark kept: a white sign takes the colour, its black letters stay black	Phủ lên hình, giữ chỗ sáng và tối: một biển trắng nhận màu, chữ đen vẫn đen
+left–right	trái–phải
+up–down	trên–dưới
+As the original	Như bản gốc
+New look:	Diện mạo mới:
+The pictures as changed here saved as a look of their own (the original is not touched) and put on the objects chosen above	Các hình đã đổi ở đây được lưu thành một diện mạo riêng (bản gốc không bị đụng) và gắn lên các đối tượng đã chọn ở trên
+Save as new look	Lưu thành diện mạo mới
+A look of that name is there already	Đã có một diện mạo mang tên ấy
+Look saved:	Đã lưu diện mạo:
+Every object wearing this look changes with it	Mọi đối tượng đang mang diện mạo này đổi theo nó
+Save into	Lưu vào
+Delete look	Xóa diện mạo
+The objects wearing it go back to the original	Các đối tượng đang mang nó trở lại bản gốc
+Delete its files?	Xóa các tệp của nó?
+The original stays as it is: changes are saved as a look of its own.	Bản gốc giữ nguyên: các thay đổi được lưu thành một diện mạo riêng.
+Custom shapes	Hình tùy ý
+A surface of your own (a square, a platform, a pavement, an island): click its outline on the map, or pick roads or kerbs first and make it between them. Its vertices, texture, Flip UV and Fit To Mesh are on the right once it is made	Một mặt của riêng bạn (một quảng trường, một ke ga, một vỉa hè, một đảo): nhấp đường viền trên bản đồ, hoặc chọn đường hay lề đá trước rồi tạo nó ở giữa chúng. Đỉnh, texture, Flip UV và Fit To Mesh nằm bên phải sau khi tạo xong
+Click the hole's vertices inside the shape, one after another round it	Nhấp các đỉnh của lỗ bên trong hình, lần lượt quanh lỗ
+Click the shape's vertices on the ground or a road, one after another round it	Nhấp các đỉnh của hình trên mặt đất hoặc một đường, lần lượt quanh hình
+The first vertex clicked again, or Enter, closes the outline. A right click, Esc or Backspace takes the last vertex back	Nhấp lại đỉnh đầu, hoặc Enter, sẽ khép đường viền. Nhấp phải, Esc hoặc Backspace đưa đỉnh cuối trở lại
+Vertices:	Đỉnh:
+Close the outline (Enter)	Khép đường viền (Enter)
+Last vertex back (Esc)	Đưa đỉnh cuối trở lại (Esc)
+Stop drawing: no shape is made	Ngừng vẽ: không tạo hình
+Then: drag its vertices, Ctrl+click on an edge adds one, Tab when done. Its texture, Flip UV and Fit To Mesh are in the properties on the right	Rồi: kéo các đỉnh, Ctrl+nhấp trên một cạnh thêm một đỉnh, Tab khi xong. Texture, Flip UV và Fit To Mesh nằm trong thuộc tính bên phải
+Flip U	Flip U
+Flip the texture left to right (mirror along U); again to put it back	Lật texture trái sang phải (đối xứng theo U); làm lại để trả về
+Flip V	Flip V
+Flip the texture top to bottom (mirror along V); again to put it back	Lật texture trên xuống dưới (đối xứng theo V); làm lại để trả về
+Place the map on the Earth first (Map > Real place)	Hãy đặt bản đồ lên Trái Đất trước (Bản đồ > Nơi thực)

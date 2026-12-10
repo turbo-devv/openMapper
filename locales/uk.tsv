@@ -5507,3 +5507,467 @@ Place buildings and trees with Objects	Поставте будинки й дер
 Add a start point and bus stops with Game logic	Додайте точку старту й зупинки у «Службовому»
 Drive it in openOMSI with Test drive	Проїдьте її в openOMSI: «Тест-драйв»
 What you build follows the ground: roads, paths and tracks take its height (off: they run level from where they start)	Нове підлаштовується під рельєф: дороги, шляхи й рейки беруть його висоту (вимк.: йдуть рівно від точки початку)
+Connect these two paths	З'єднати ці два шляхи
+Select one path, then the other with Shift+click	Виберіть один шлях, потім інший із Shift+клацанням
+A new spline is laid between a free path of each, so those paths meet. The splines themselves are not linked. This is not J	Між вільним шляхом кожного кладеться новий сплайн, щоб шляхи зійшлися. Самі сплайни не з'єднуються. Це не J
+These two have no path	У цих двох немає шляху
+UV layout of the building	UV-розкладка будівлі
+Export the building	Експортувати будівлю
+Files written:	Записано файлів:
+the selected building is now a copy of its own to paint (Textures and looks puts the painted picture on)	виділена будівля тепер власна копія для розфарбування («Текстури й вигляди» накладає намальоване)
+The building could not be exported	Будівлю не вдалося експортувати
+Select an object to change its textures	Виділіть об'єкт, щоб змінити його текстури
+Look put on:	Вигляд накладено на:
+Look deleted; back to the original:	Вигляд видалено; повернено до оригіналу:
+The look could not be deleted	Не вдалося видалити вигляд
+Export tiles	Експорт тайлів
+This object has no openMapper source	У цього об'єкта немає джерела openMapper
+painted	розфарбовано
+Hide the selection	Сховати виділення
+Hide everything else (isolate the selection)	Сховати все інше (лишити лише виділення)
+Show everything hidden	Показати все сховане
+Paste special: copies with an offset, turn and size step…	Особлива вставка: копії зі зсувом, поворотом і кроком розміру…
+Hide everything else	Сховати все інше
+Paste special…	Особлива вставка…
+Randomize…	Випадковий розкид…
+Cordon to the selection	Кордон за виділенням
+Cordon off: the whole map	Вимкнути кордон: уся мапа
+Paths through this junction…	Шляхи крізь це перехрестя…
+Textures and looks…	Текстури й вигляди…
+Export the building (OBJ)…	Експорт будівлі (OBJ)…
+UV layout to paint…	UV-розкладка для розфарбування…
+Export as OBJ or .x…	Експорт як OBJ або .x…
+Back as last saved	Повернути як востаннє збережено
+Only the selection stays in sight, as Hammer's isolate; the map files are not changed	У полі зору лишається лише виділення, як ізоляція в Hammer; файли мапи не змінюються
+Everything hidden is drawn again (and selected, when it is a handful)	Усе сховане знову малюється (і виділяється, якщо його небагато)
+Copies of the selection with an offset, a turn and a size step, or along a road; one undo step	Копії виділення зі зсувом, поворотом і кроком розміру або вздовж дороги; один крок скасування
+Each selected object turned, tilted, grown and moved by its own random amount	Кожен виділений об'єкт повернуто, нахилено, збільшено й зсунуто на власну випадкову величину
+Outside a box round the selection nothing is drawn or picked; only the view, the map is saved whole	Поза рамкою навколо виділення нічого не малюється й не вибирається; лише перегляд, мапа зберігається цілком
+The cordon box goes: everything is drawn again	Рамка кордону зникає: знову видно все
+Its looks (texture variants) side by side; one click puts one on, or change a picture of it	Його вигляди (варіанти текстур) поруч; один клац накладає, або змініть його зображення
+The made building as a Wavefront OBJ with its textures (PNG)	Зібрана будівля як Wavefront OBJ разом із текстурами (PNG)
+This building becomes a copy of its own with one texture; its UV layout (2048 px PNG) and that texture are written to paint on	Ця будівля стає власною копією з однією текстурою; її UV-розкладка (PNG 2048 px) і ця текстура записуються для розфарбування
+The tile's ground, roads and objects written as an OBJ or DirectX .x model	Земля, дороги й об'єкти тайла записуються як модель OBJ або DirectX .x
+This tile alone read again from the saved map: its changes since go, the other tiles keep theirs (Undo brings them back)	Лише цей тайл читається знову зі збереженої мапи: його зміни відтоді зникають, інші тайли свої лишають (Скасувати поверне їх)
+No changes since it was saved	Від збереження змін немає
+Visibility	Видимість
+Hide it, hide everything else, lock it, cut the view down to it	Сховати його, сховати все інше, заблокувати, обрізати перегляд до нього
+The view is cut down to the cordon; the status bar turns it off	Перегляд обрізано до кордону; рядок стану його вимикає
+No road within 60 m to put the copies along	У межах 60 м немає дороги, уздовж якої ставити копії
+No copies to make	Копій не задано
+Paste special	Особлива вставка
+Randomize	Випадковий розкид
+Cordon: click one corner on the map, then the other (or drag); Esc calls it off	Кордон: клацніть один кут на мапі, потім другий (або протягніть); Esc скасовує
+The cordon box is too small	Рамка кордону замала
+Set	Добірка
+Stops placed:	Зупинок поставлено:
+already there:	уже були:
+no road near:	немає дороги поруч:
+off the map:	поза мапою:
+trips:	рейсів:
+found their way:	зі шляхом:
+tours:	оборотів:
+departures:	відправлень:
+Stops from GTFS	Зупинки з GTFS
+Import GTFS	Імпорт GTFS
+Lines from GTFS	Лінії з GTFS
+not given	не вказано
+latitude / longitude	широта / довгота
+not supported: placed at the view	не підтримується: ставиться в центр перегляду
+never classified	ніколи не класифіковано
+unclassified	без класу
+low vegetation	низька рослинність
+medium vegetation	середня рослинність
+high vegetation	висока рослинність
+building	будівлі
+noise	завада
+rail	рейки
+road surface	покриття дороги
+bridge deck	полотно мосту
+high noise	сильна завада
+class	клас
+the cloud cannot be placed on the map	хмару не можна поставити на мапу
+the cloud is empty	хмара порожня
+the cloud lies outside the map's tiles	хмара лежить поза тайлами мапи
+Import LiDAR	Імпорт LiDAR
+Road type from LiDAR	Тип дороги за LiDAR
+street lamps	ліхтарів
+benches	лавок
+bins	смітників
+hydrants	гідрантів
+bollards	стовпчиків
+post boxes	поштових скриньок
+bicycle stands	велостоянок
+fields	ланів
+grass	трав'яний покрив
+forest floor	лісова підстилка
+sand	пісок
+gravel	щебінь
+Ground from LiDAR	Рельєф із LiDAR
+No asphalt texture was found in the installation's Texture folder: roads were left out	У теці Texture інсталяції не знайдено текстуру асфальту: дороги пропущено
+No track spline in the catalogue: rails and tram tracks were left out	У каталозі немає сплайна колії: рейки й трамвайні колії пропущено
+Map generator: objects	Генератор мапи: об'єкти
+Map generator	Генератор мапи
+Ground layer for the map generator	Шар землі для генератора мапи
+Ground by land use	Земля за землекористуванням
+roads	доріг
+divided	з розділювачем
+made	будується
+water areas	водойм
+crossings	переходів
+fences and walls	огорож і стін
+ground areas painted	ділянок землі зафарбовано
+Vegetation	Рослинність
+Street lamps, furniture and street trees	Ліхтарі, вуличні меблі й дерева вздовж вулиць
+Plan ready	План готовий
+Roads:	Доріг:
+lamps and furniture:	ліхтарів і меблів:
+fences and walls:	огорож і стін:
+tracks:	колій:
+buildings made:	будівель зібрано:
+ground painted by land use	землю зафарбовано за землекористуванням
+streets	вулиць
+divided (two carriageways made one)	з розділювачем (дві проїзні частини — одна дорога)
+lanes from tags	смуги з тегів
+measured on LiDAR	виміряно за LiDAR
+Slip roads merging:	З'їзди й в'їзди:
+[switch] but no path sets the points ([switchdir])	[switch], але жоден шлях не задає положення стрілки ([switchdir])
+[switchdir] on path	[switchdir] на шляху
+that is no track	який не є рейковим
+only one path sets the points: the train cannot be sent the other way	положення задає лише один шлях: поїзд не можна спрямувати іншим
+every [switchdir] is	усі [switchdir] дорівнюють
+the points never change	стрілка ніколи не переводиться
+the paths that set the points do not part at one point	шляхи, що задають положення, не розходяться з однієї точки
+tracks go on, no switch sets which	колії розходяться, стрілки немає
+Tracks ending in the open	Колії, що обриваються в нікуди
+Switch branches leading nowhere	Гілки стрілок, що ведуть у нікуди
+Switches whose data cannot work	Стрілки з даними, що не працюють
+Tracks parting without a switch	Розгалуження колій без стрілки
+A track ends here joined to no other (the ends must meet within 1.5 m, running on within 40°), away from the edge of the map and from any buffer stop: a tram or train runs off its end. Join it to the track it should run on into, or put a buffer stop there.	Колія закінчується тут, ні з чим не з'єднавшись (кінці мають сходитися не далі ніж 1,5 м і під кутом до 40°), далеко від краю мапи і без тупикового упора: трамвай або поїзд з'їде з її кінця. З'єднайте її з колією, на яку вона має переходити, або поставте там упор.
+A branch of a switch object leads on to no track: a train sent that way runs off its end. Lay a track from the branch, or draw the track off another one so that openMapper lays the switch.	Гілка об'єкта стрілки не переходить у жоден шлях: поїзд, спрямований туди, з'їде з її кінця. Прокладіть колію від гілки або відведіть колію від іншої, щоб openMapper сам поставив стрілку.
+A switch object's file is not right: its paths set the points ([switchdir] after a [path]) so that the game cannot send a train both ways. It needs at least two tracks parting at its toe, each with its own [switchdir] within the [switch]'s positions. Use another switch, or put the file right.	Файл об'єкта стрілки неправильний: його шляхи задають положення ([switchdir] після [path]) так, що гра не може спрямувати поїзд в обидва боки. Потрібні щонайменше дві рейкові колії, що розходяться від вістря, у кожної свій [switchdir] у межах положень [switch]. Візьміть іншу стрілку або виправте файл.
+Two or more tracks go on from the end of one, and no switch object stands there to set which: trams and trains cannot be sent one way or the other. Draw the branch off the track with the Tracks tool (it lays a switch), or put a switch object there and join the tracks to it.	Від кінця однієї колії відходять дві або більше, і там немає стрілки, що задає напрямок: трамвай чи поїзд не можна спрямувати ні туди, ні сюди. Відведіть гілку інструментом «Рейки» (він ставить стрілку) або поставте там об'єкт стрілки й з'єднайте з ним колії.
+Tile back as saved	Тайл як збережено
+The tile has no saved file to go back to	У тайла немає збереженого файлу, до якого можна повернутися
+Tile back as saved:	Тайл як збережено:
+Tools (the left bar)	Інструменти (ліва панель)
+Toolbox of presets…	Набір пресетів…
+Save the selection as a preset…	Зберегти виділення як пресет…
+Editors	Редактори
+Paths through a junction object…	Шляхи крізь об'єкт перехрестя…
+The top bar	Верхня панель
+From the real world	З реального світу
+Real place: satellite, terrain, OSM…	Реальне місце: супутник, рельєф, OSM…
+Import LiDAR…	Імпорт LiDAR…
+This map	Ця мапа
+Check and fix	Перевірка й виправлення
+Road types from LiDAR…	Типи доріг за LiDAR…
+Drive it	Проїхати
+Transit	Громадський транспорт
+Import GTFS (stops, lines, timetable)…	Імпорт GTFS (зупинки, лінії, розклад)…
+On the road	На дорозі
+Draw custom shape	Малювання довільної форми
+Primitives and lamps	Примітиви й світильники
+Export tiles as OBJ or DirectX .x…	Експорт тайлів як OBJ або DirectX .x…
+Click a tile, Shift+click to add more. Writes the ground and every object, road and row of objects on those tiles into one OBJ for Blender, or one DirectX .x (choose the type in the file dialog).	Клацніть тайл, Shift+клац додає ще. Земля і всі об'єкти, дороги й ряди об'єктів цих тайлів записуються в один OBJ для Blender або один DirectX .x (тип обирається у вікні збереження).
+Spray brush: paint trees or any objects	Пензель-розпилювач: малювати деревами або будь-якими об'єктами
+Change the object's pictures or put on another look of it: one model, as many looks as you like, for one object or every one of its kind	Змінити зображення об'єкта або накласти інший його вигляд: одна модель — скільки завгодно виглядів, для одного об'єкта або для всіх таких
+Export OBJ…	Експорт OBJ…
+The building as a Wavefront OBJ with its textures (PNG)	Будівля як Wavefront OBJ із текстурами (PNG)
+UV layout…	UV-розкладка…
+The selected building becomes a copy of its own with one texture (its look baked in; the others of its kind stay as they are), and its UV layout is written as a 2048 px PNG with that texture beside it: paint it, then put it on in Textures and looks	Виділена будівля стає власною копією з однією текстурою (з її нинішнім виглядом; решта таких не змінюються), а UV-розкладка записується в PNG 2048 px разом із цією текстурою: розфарбуйте її й накладіть у «Текстури й вигляди»
+Texture offset	Зсув текстури
+Where along its textures the spline starts: the markings, sleepers or kerb stones slide along it (OMSI counts it on along a linked road)	З якого місця текстур починається сплайн: розмітка, шпали чи бордюрне каміння зсуваються вздовж нього (OMSI веде його далі зв'язаною дорогою)
+Spray it with the brush	Розпилювати пензлем
+Paint it over the map with the mouse held down, scattered and turned at random (the Objects tool's spray brush)	Малюйте ним по мапі із затиснутою кнопкою миші: розкидається й повертається випадково (пензель-розпилювач інструмента «Об'єкти»)
+Add to the spray mix	Додати до суміші розпилювача
+Shift+click more assets in the grid to spray a mix	Shift+клац по інших ассетах у сітці — розпилювати суміш
+Play the program: the drawing and the signal heads on the map show each second of it	Програти програму: малюнок і сигнальні головки на мапі показують кожну її секунду
+Stop: the map shows the lights as the game runs them again	Стоп: мапа знову показує світлофори так, як їх веде гра
+Drag a ball of one of them: the matching balls of the others beside it come along, and splines lying side by side stay parallel	Тягніть кульку одного з них: відповідні кульки решти, що лежать поруч, ідуть слідом, і сплайни поруч лишаються паралельними
+Custom shape between them	Довільна форма між ними
+A custom shape filling the space between the selected splines (two kerbs, road edges), or what they close when they join round an outline. Its vertices, texture and Flip UV are then on the right	Довільна форма, що заповнює місце між виділеними сплайнами (два бордюри, краї дороги), або те, що вони замикають, якщо сходяться в контур. Її вершини, текстура й Flip UV потім праворуч
+Place the map on the Earth first (Real place: satellite, terrain, OSM…)	Спершу розмістіть мапу на Землі (Реальне місце: супутник, рельєф, OSM…)
+Real place: satellite, terrain, OSM	Реальне місце: супутник, рельєф, OSM
+Take out single-pixel spikes and pits	Прибирати поодинокі піки й ями
+A point of the data far above or below all the points round it (a building, a bridge or a hole the satellite saw) takes their height	Точка даних, набагато вища або нижча за всі точки навколо (будівля, міст або яма, які побачив супутник), отримує їхню висоту
+Lay lakes and rivers flat at their banks (OpenStreetMap)	Вирівнювати озера й річки за висотою берегів (OpenStreetMap)
+The water areas of OpenStreetMap are fetched with the heights; the ground under each is laid flat at the height of its banks	Водні області OpenStreetMap завантажуються разом із висотами; земля під кожною вирівнюється за висотою її берегів
+Generate the map from OpenStreetMap (+ LiDAR)	Згенерувати мапу з OpenStreetMap (+ LiDAR)
+Precise placement	Точне розміщення
+Map point	Точка мапи
+The middle of what is selected in the view	Середина виділеного в перегляді
+lies at	лежить у
+latitude, longitude (paste from a web map)	широта, довгота (вставте з вебкарти)
+Put it there	Поставити туди
+The map moves so that this point lies at these coordinates; its turn and scale stay	Мапа зсувається так, щоб ця точка лягла в ці координати; поворот і масштаб лишаються
+Keep as point 1	Запам'ятати як точку 1
+Keep as point 2	Запам'ятати як точку 2
+Fit turn and scale to the two points	Підігнати поворот і масштаб за двома точками
+scale	масштаб
+The two points lie on one another	Дві точки збігаються
+Move the map by	Зсунути мапу на
+South	Південь
+West	Захід
+Metres on the ground to a metre of the map (1: true size)	Метрів на землі в метрі мапи (1: справжній розмір)
+True size	Справжній розмір
+tiles show imagery made for an earlier placement.	тайлів показують знімки для попереднього розміщення.
+Make it again	Зробити знову
+Bus	Автобус
+Trolleybus	Тролейбус
+Tram	Трамвай
+Monday	понеділок
+Tuesday	вівторок
+Wednesday	середа
+Thursday	четвер
+Friday	п'ятниця
+Saturday	субота
+Sunday	неділя
+Reading the feed…	Читання фіда…
+stops near the map	зупинок біля мапи
+routes through it	маршрутів крізь неї
+Could not read the feed	Не вдалося прочитати фід
+A transit agency's GTFS timetable (a .zip): its stops put down at the roads of the map, its routes made lines with their trips, and its departures of a day the lines' tours. Build the roads first.	Розклад перевізника у форматі GTFS (.zip): його зупинки ставляться біля доріг мапи, маршрути стають лініями з рейсами, а відправлення дня — оборотами ліній. Спершу побудуйте дороги.
+The map does not lie on the Earth yet: place it in Real place (Map menu, I) first.	Мапа ще не прив'язана до Землі: спершу розмістіть її в «Реальне місце» (меню Мапа, I).
+Open a GTFS zip…	Відкрити GTFS (.zip)…
+A folder…	Тека…
+A GTFS feed unpacked into a folder	GTFS, розпакований у теку
+Day	День
+The busiest weekday, every day	Найзавантаженіший будень, на кожен день
+The weekday of the feed with the most trips; its tours run every day	Будень фіда з найбільшою кількістю рейсів; його обороти працюють щодня
+Weekdays, Saturday and Sunday	Будні, субота й неділя
+The busiest of each, each with its own tours (Sunday's on holidays too)	Найзавантаженіший день кожного виду, у кожного свої обороти (недільні й у свята)
+On a date	На дату
+No such day in the feed's calendar	Такого дня немає в календарі фіда
+Place stops at the nearest road	Ставити зупинки біля найближчої дороги
+Each stop at the kerb of the road beside it, on the side its buses go, as one placed by hand; a stop with no road within 25 m is left out. Off: each where the feed has it.	Кожна зупинка біля бордюру дороги поруч, з того боку, куди йдуть її автобуси, як поставлена вручну; зупинка без дороги в межах 25 м пропускається. Вимкнено: точно там, де у фіді.
+Leave out stops nearer the map's edge than	Пропускати зупинки ближче до краю мапи, ніж
+Make lines, trips and tours	Створити лінії, рейси й обороти
+A line for each route, a trip for each way it goes through the map's stops (the way found along the roads), and the day's departures put into tours	Лінія на кожен маршрут, рейс на кожен його шлях крізь зупинки мапи (шлях дорогами знаходиться сам), а відправлення дня розкладаються по оборотах
+Timetable from stop_times (exact)	Розклад із stop_times (точний)
+Each departure at the feed's own time, the times at the stops too	Кожне відправлення у свій час за фідом, і час на зупинках теж
+By headway (first to last, evenly)	За інтервалом (від першого до останнього, рівномірно)
+As many departures as the feed has, spread evenly from its first to its last	Стільки ж відправлень, як у фіді, рівномірно від першого до останнього
+Stop object	Об'єкт зупинки
+none in the catalogue	немає в каталозі
+Stops on the map:	Зупинок на мапі:
+off it	поза нею
+None of the chosen routes' stops on that day lie on the map	Жодна зупинка вибраних маршрутів цього дня не лежить на мапі
+A real place? Map > Real place: find it, load the satellite and the terrain, then Generate the map from OpenStreetMap (+ LiDAR) builds its roads, buildings, trees, water and stops.	Реальне місце? «Мапа > Реальне місце»: знайдіть його, завантажте супутник і рельєф, тоді «Згенерувати мапу з OpenStreetMap (+ LiDAR)» побудує дороги, будівлі, дерева, воду й зупинки.
+The selection copied again and again, each copy a step on from the one before: the green ghosts show where they go	Виділення копіюється знову й знову, кожна копія на крок далі за попередню: зелені привиди показують, куди вони стануть
+From one copy to the next: east, north and up	Від однієї копії до наступної: схід, північ і вгору
+Each copy turned this much more than the one before, round its own middle	Кожна копія повернута на стільки більше за попередню, навколо власної середини
+Grow each	Ріст кожної
+Each object copy this much bigger than the one before (scaled copies of its type are made, as the scale handles make them)	Кожна копія об'єкта на стільки більша за попередню (робляться масштабовані копії його типу, як ручками масштабу)
+The copies follow a road and turn as it does: the selected road (it is not copied), else the nearest one	Копії йдуть уздовж дороги й повертають разом із нею: виділена дорога (вона не копіюється), інакше найближча
+every 	кожні 
+selected	виділено
+copies, one undo step	копій, одним кроком скасування
+Make the copies	Зробити копії
+Select what is to be copied	Виділіть те, що копіювати
+Made:	Зроблено:
+Each selected object turned, tilted, grown and moved by its own random amount, up to these (a wood, rocks, a car park that looks lived in)	Кожен виділений об'єкт повертається, нахиляється, росте й зсувається на власну випадкову величину, до цих меж (ліс, каміння, обжита стоянка)
+Tilt	Нахил
+From the smaller to the larger, 1 being as it is (scaled copies of its type are made)	Від меншого до більшого, 1 — як є (робляться масштабовані копії його типу)
+One undo step; again for another throw	Один крок скасування; ще раз — інший кидок
+Select some objects	Виділіть об'єкти
+Randomized:	Розкидано:
+Select what is to stay in sight first	Спершу виділіть те, що має лишитися видно
+shows it all again	показує все знову
+Choose an object in the catalogue first	Спершу виберіть об'єкт у каталозі
+Copies of the selection with an offset, a turn and a size step, or along a road	Копії виділення зі зсувом, поворотом і кроком розміру або вздовж дороги
+Random turns, tilts, sizes and places for the selected objects	Випадкові повороти, нахили, розміри й місця виділених об'єктів
+Replace with the chosen asset	Замінити вибраним ассетом
+The selected objects become the object chosen in the catalogue, where they stand and turned as they were	Виділені об'єкти стають об'єктом, вибраним у каталозі, на тому ж місці й так само повернуті
+Not drawn and not picked until shown again; the map files are not changed	Не малюється й не вибирається, доки не показано знову; файли мапи не змінюються
+Only the selection stays in sight (isolate it)	У полі зору лишається лише виділення (ізолювати)
+Everything hidden is drawn again	Усе сховане знову малюється
+Hidden things	Сховане
+Cordon	Кордон
+A box on the map: outside it nothing is drawn or picked. Only the view; the map is saved whole	Рамка на мапі: поза нею нічого не малюється й не вибирається. Лише перегляд; мапа зберігається цілком
+Cordon on	Кордон увімкнено
+Draw a cordon box first	Спершу намалюйте рамку кордону
+Draw a cordon box	Намалювати рамку кордону
+Click two corners on the map, or drag from one to the other	Клацніть два кути на мапі або протягніть від одного до другого
+The box round what is selected, 10 m more each way	Рамка навколо виділеного, на 10 м більша з кожного боку
+Clear the cordon	Прибрати кордон
+The whole map in sight again	Знову видно всю мапу
+Click to show them all again	Клац: показати все знову
+cordon	кордон
+The view is cut down to the cordon box. Click to see the whole map (right-click: more)	Перегляд обрізано до рамки кордону. Клац: уся мапа (правий клац: ще)
+The cordon is off. Click to cut the view down to its box again (right-click: more)	Кордон вимкнено. Клац: знову обрізати перегляд до його рамки (правий клац: ще)
+A point cloud (LAS, LAZ, XYZ) or an elevation GeoTIFF laid on the map as its ground	Хмара точок (LAS, LAZ, XYZ) або GeoTIFF висот як рельєф мапи
+Road types…	Типи доріг…
+The roads whose type does not fit what the LiDAR measured	Дороги, тип яких не збігається з виміряним LiDAR
+LiDAR point clouds or elevation rasters	Хмари точок LiDAR або растри висот
+Reading the files…	Читання файлів…
+By its coordinates on the map's place on the Earth	За координатами на місці мапи на Землі
+By its coordinates, moved by hand	За координатами, зсунуто вручну
+Its middle on the view's middle	Середина хмари в центрі перегляду
+Its coordinate system is not known: its middle goes on the view's middle	Система координат невідома: середина хмари в центрі перегляду
+The map is not placed on the Earth (Real place): its middle goes on the view's middle	Мапа не прив'язана до Землі («Реальне місце»): середина хмари в центрі перегляду
+The map has no tiles	На мапі немає тайлів
+no ground points fell on the map's tiles	жодна точка землі не потрапила на тайли мапи
+Gathering the points…	Збір точок…
+The LiDAR import stopped	Імпорт LiDAR перервався
+The LiDAR could not be imported	Не вдалося імпортувати LiDAR
+The LiDAR surface could not be kept with the map	Поверхню LiDAR не вдалося зберегти з мапою
+The cloud covers none of the map's terrain	Хмара не покриває рельєф мапи
+LiDAR laid on	LiDAR накладено на
+cells of ground	комірок землі
+Road types from LiDAR	Типи доріг за LiDAR
+Choose files…	Вибрати файли…
+Choose one or more files of one area. Classified clouds (ground = class 2) give the cleanest ground; LAZ is read as it is.	Виберіть один або кілька файлів однієї місцевості. Класифіковані хмари (земля = клас 2) дають найчистіший рельєф; LAZ читається як є.
+points/m²	точок/м²
+Coordinates	Координати
+No ground class: the lowest point of each cell is taken as the ground	Немає класу «земля»: землею вважається нижня точка кожної комірки
+Classes	Класи
+Placement	Розміщення
+By coordinates	За координатами
+Move by	Зсув
+east 	схід 
+north 	північ 
+Blend at the edges	Згладити краї
+Heights	Висоти
+The map's (base taken off)	Мапи (без бази)
+The height the map's fetched terrain was lowered by (or an earlier LiDAR import's) is taken off, so the ground lies near 0 m	Віднімається висота, на яку опущено завантажений рельєф мапи (або попередній імпорт LiDAR): земля близько 0 м
+Above the sea	Над рівнем моря
+Raise by	Підняти на
+Detail	Деталі
+Ground points only (class 2)	Лише точки землі (клас 2)
+Roads and objects keep their heights: best done before building. The fine surface is kept with the map for the road types' fit.	Дороги й об'єкти лишаються на своїй висоті: краще робити до будівництва. Докладна поверхня зберігається з мапою для підбору типів доріг.
+Measured:	Виміряно:
+Few kerbs found: the edges are read from the asphalt	Бордюрів мало: краї взято з асфальту
+Recommended:	Рекомендується:
+The road's type fits	Тип дороги пасує
+▾ other fits	▾ інші варіанти
+ · now	 · зараз
+The map has no LiDAR yet: Terrain tool > Import LiDAR…	На мапі ще немає LiDAR: інструмент «Рельєф» > Імпорт LiDAR…
+Look at every road	Перевірити всі дороги
+Apply all	Застосувати всі
+Roads given another type:	Доріг з іншим типом:
+Each road read across every 3 m: kerbs, the asphalt's width and the footways, compared with the road types of the catalogue	Кожна дорога через кожні 3 м: бордюри, ширина асфальту й тротуари порівнюються з типами доріг каталогу
+Every road the LiDAR covers has a type that fits	У всіх доріг, покритих LiDAR, є тип, що пасує
+Measured	Виміряно
+Recommended	Рекомендується
+Download OSM for the map's area	Завантажити OSM для області мапи
+Find the map's place above first	Спершу знайдіть місце мапи вище
+Open a file (.osm, .json)…	Відкрити файл (.osm, .json)…
+areas	ділянок
+the map's surface is used (heights of ground, buildings and trees)	використовується поверхня мапи (висоти землі, будівель і дерев)
+LiDAR: none for this map (Map → LiDAR… imports it); OSM alone is used	LiDAR: у мапи немає (Мапа → LiDAR… імпортує); використовується лише OSM
+Reading the installation's models	Читаю моделі інсталяції
+building models	моделей будівель
+tree models	моделей дерев
+street furniture models	моделей вуличних меблів
+ground textures	текстур землі
+asphalt found	асфальт знайдено
+no asphalt texture	немає текстури асфальту
+A street lamp model was found	Знайдено модель ліхтаря
+No street lamp model: openMapper's own lamp is made	Моделі ліхтаря немає: буде зроблено власний ліхтар openMapper
+What to make	Що будувати
+Roads and junctions	Дороги й перехрестя
+Footpaths and cycleways	Пішохідні й велодоріжки
+Zebra crossings at junctions	Пішохідні переходи на перехрестях
+Street lamps	Ліхтарі
+Along every street at its kerb, both sides of wide and divided ones; OSM's own lamps where a street has them. Without a lamp model in the installation, openMapper's own lamp that lights up at night	Уздовж кожної вулиці біля бордюру, на широких і розділених — з обох боків; де в OSM є власні ліхтарі — за ними. Якщо в інсталяції немає моделі ліхтаря, ставиться власний ліхтар openMapper, який світить уночі
+Benches, bins, hydrants, bollards, post boxes	Лавки, смітники, гідранти, стовпчики, поштові скриньки
+Where OSM has them, turned to the street; each with a fitting model of the installation	Там, де вони є в OSM, повернуті до вулиці; для кожного — підхожа модель інсталяції
+Fences and walls	Огорожі й стіни
+Where OSM draws them, with the installation's fence and wall splines; cut where they would cross a road	Там, де їх намальовано в OSM, сплайнами огорож і стін з інсталяції; обрізаються там, де перетнули б дорогу
+Bus and tram stops	Автобусні й трамвайні зупинки
+Buildings from OSM footprints (with their parts)	Будівлі за контурами OSM (з частинами)
+Make 3D buildings (heights, roof shapes)	Будувати 3D-будівлі (висоти, форми дахів)
+library models where they fit	моделі бібліотеки, де пасують
+0: every building made from its footprint. Higher: a model of the installation is put where its size fits the footprint this well	0 — усі будівлі будуються за контурами. Більше — де модель інсталяції пасує за розміром настільки, ставиться вона
+Woods, parks, tree rows, hedges	Ліси, парки, ряди дерев, живоплоти
+trees a hectare in woods	дерев на гектар у лісі
+Where LiDAR does not show the crowns themselves	Там, де LiDAR не показує самі крони
+Trees along residential streets	Дерева вздовж житлових вулиць
+In the verge behind the sidewalk, where there is room before the houses	На газоні за тротуаром, де до будинків є місце
+Paint the ground by land use	Фарбувати землю за землекористуванням
+Grass in parks and lawns, forest floor in woods, fields, sand, gravel by railways: with the installation's ground textures, each on its own layer	Трава в парках і на газонах, лісова підстилка в лісах, поля, пісок, щебінь біля колій — текстурами землі з інсталяції, кожна на своєму шарі
+The map has no LiDAR surface (Map → LiDAR…)	У мапи немає поверхні LiDAR (Мапа → LiDAR…)
+Left-hand traffic	Лівосторонній рух
+Variation 	Варіант 
+The same variation gives the same map every time; another one picks other models and turns	Той самий варіант щоразу дає ту саму мапу; інший обирає інші моделі й повороти
+Plan, then generate	План, потім генерація
+Work out the plan	Скласти план
+How it was read	Як це прочитано
+Generate (one undo step)	Згенерувати (один крок скасування)
+Import roads by hand instead (types per road class, bus lines)…	Натомість імпорт доріг вручну (типи за класами доріг, автобусні лінії)…
+Download failed:	Завантажити не вдалося:
+The plan could not be made (see the log)	План скласти не вдалося (див. журнал)
+LiDAR	LiDAR
+Load the terrain heights first (Real place): the roads follow the ground as it is when they are built.	Спершу завантажте висоти рельєфу («Реальне місце»): дороги лягають на землю такою, якою вона є під час побудови.
+Objects only	Лише об'єкти
+Splines	Сплайни
+Roads and splines only	Лише дороги й сплайни
+hidden	сховано
+Show all	Показати все
+Selection sets	Добірки виділення
+Save the selection as a set	Зберегти виділення як добірку
+Kept until the map is closed: a click selects it again (Shift: adds it). Unlike a group, its things are picked one by one as before	Зберігається до закриття мапи: клац знову виділяє (Shift: додає). На відміну від групи, його речі вибираються по одній, як раніше
+Select something first	Спершу виділіть що-небудь
+Select it again (Shift: add it to the selection)	Виділити знову (Shift: додати до виділення)
+Forget this set	Забути цю добірку
+Saved as	Збережено як
+Hidden: click to show it	Сховано: клац, щоб показати
+Partly hidden: click to hide all of it	Сховано частково: клац, щоб сховати все
+Click to hide it in the view (the map files are not changed)	Клац, щоб сховати в перегляді (файли мапи не змінюються)
+Hide or show it	Сховати або показати
+Hide or show all of them	Сховати або показати всі
+Replace the selection with the chosen asset	Замінити виділення вибраним ассетом
+Custom shape: draw on the map	Довільна форма: намалювати на мапі
+Custom shape from the selected splines	Довільна форма за виділеними сплайнами
+Generate the map from OpenStreetMap…	Згенерувати мапу з OpenStreetMap…
+Import GTFS…	Імпорт GTFS…
+Cordon on / off	Кордон увімк / вимк
+Suggest types for all roads from LiDAR	Підібрати типи всіх доріг за LiDAR
+Original	Оригінал
+look:	вигляд:
+Looks — click one to put it on	Вигляди — клацніть, щоб накласти
+Put on:	Накласти на:
+all of this kind on the map	усі такі на мапі
+Every object on the map of the same file as the selected ones	Усі об'єкти на мапі того самого файлу, що й виділені
+Select the objects to put the look on first	Спершу виділіть об'єкти, на які накласти вигляд
+This object has no textures to change.	У цього об'єкта немає текстур, які можна змінити.
+Before	Перед
+After	Після
+Another picture…	Інше зображення…
+Put a picture of your own in its place (or drop one onto this window): it is made the original's size	Поставити власне зображення замість цього (або перетягніть файл на це вікно): воно підганяється під розмір оригіналу
+Own picture off	Прибрати власне
+Hue	Відтінок
+Saturation	Насиченість
+Brightness	Яскравість
+Contrast	Контрастність
+Laid over the picture, its light and dark kept: a white sign takes the colour, its black letters stay black	Накладається на зображення зі збереженням світлого й темного: біла табличка забарвлюється, чорні літери лишаються чорними
+left–right	зліва-направо
+up–down	зверху-вниз
+As the original	Як в оригіналі
+New look:	Новий вигляд:
+The pictures as changed here saved as a look of their own (the original is not touched) and put on the objects chosen above	Зображення з цими змінами зберігаються окремим виглядом (оригінал не чіпається) і накладаються на вибрані вище об'єкти
+Save as new look	Зберегти як новий вигляд
+A look of that name is there already	Вигляд із таким ім'ям уже є
+Look saved:	Вигляд збережено:
+Every object wearing this look changes with it	Змінюються всі об'єкти з цим виглядом
+Save into	Зберегти в
+Delete look	Видалити вигляд
+The objects wearing it go back to the original	Об'єкти з ним повертаються до оригіналу
+Delete its files?	Видалити його файли?
+The original stays as it is: changes are saved as a look of its own.	Оригінал лишається як є: зміни зберігаються окремим виглядом.
+Custom shapes	Довільні форми
+A surface of your own (a square, a platform, a pavement, an island): click its outline on the map, or pick roads or kerbs first and make it between them. Its vertices, texture, Flip UV and Fit To Mesh are on the right once it is made	Власна поверхня (площа, платформа, тротуар, острівець): обведіть контур клацами на мапі або спершу виділіть дороги чи бордюри й створіть її між ними. Її вершини, текстура, Flip UV і Fit To Mesh — праворуч, коли її створено
+Click the hole's vertices inside the shape, one after another round it	Клацайте вершини отвору всередині форми, одну за одною по колу
+Click the shape's vertices on the ground or a road, one after another round it	Клацайте вершини форми на землі або дорозі, одну за одною по колу
+The first vertex clicked again, or Enter, closes the outline. A right click, Esc or Backspace takes the last vertex back	Знову перша вершина або Enter замикає контур. Правий клац, Esc або Backspace забирає останню вершину
+Vertices:	Вершини:
+Close the outline (Enter)	Замкнути контур (Enter)
+Last vertex back (Esc)	Забрати останню (Esc)
+Stop drawing: no shape is made	Припинити малювання: форма не створюється
+Then: drag its vertices, Ctrl+click on an edge adds one, Tab when done. Its texture, Flip UV and Fit To Mesh are in the properties on the right	Далі: тягніть її вершини, Ctrl+клац по ребру додає вершину, Tab — готово. Текстура, Flip UV і Fit To Mesh — у властивостях праворуч
+Flip U	Віддзеркалити U
+Flip the texture left to right (mirror along U); again to put it back	Віддзеркалити текстуру зліва направо (дзеркало вздовж U); ще раз — повернути
+Flip V	Віддзеркалити V
+Flip the texture top to bottom (mirror along V); again to put it back	Віддзеркалити текстуру зверху вниз (дзеркало вздовж V); ще раз — повернути
+Place the map on the Earth first (Map > Real place)	Спершу помістіть мапу на Землю (Мапа > Реальне місце)

@@ -5509,3 +5509,467 @@ Place buildings and trees with Objects	「オブジェクト」で建物や木�
 Add a start point and bus stops with Game logic	「ゲームロジック」で開始地点とバス停を加えます
 Drive it in openOMSI with Test drive	「テスト走行」で openOMSI で走らせます
 What you build follows the ground: roads, paths and tracks take its height (off: they run level from where they start)	作成するものが地面に追従します：道路、経路、線路が地面の高さを取ります（オフ：始点から水平）
+Connect these two paths	この二つの経路を接続
+Select one path, then the other with Shift+click	経路を一つ選び、Shift+クリックでもう一つ
+A new spline is laid between a free path of each, so those paths meet. The splines themselves are not linked. This is not J	それぞれの空いている経路の間に新しいスプラインが置かれ、経路がつながります。スプライン自体は接続されません。これは J ではありません
+These two have no path	この二つには経路がありません
+UV layout of the building	建物の UV 展開
+Export the building	建物を書き出す
+Files written:	書き出したファイル:
+the selected building is now a copy of its own to paint (Textures and looks puts the painted picture on)	選択した建物は、塗るための自分の複製になりました（塗った絵は「テクスチャと外観」で載せます）
+The building could not be exported	建物を書き出せませんでした
+Select an object to change its textures	テクスチャを変えるオブジェクトを選択してください
+Look put on:	外観を載せました:
+Look deleted; back to the original:	外観を削除し、元に戻しました:
+The look could not be deleted	外観を削除できませんでした
+Export tiles	タイルを書き出す
+This object has no openMapper source	このオブジェクトには openMapper の元データがありません
+painted	塗装済み
+Hide the selection	選択を非表示
+Hide everything else (isolate the selection)	それ以外をすべて非表示（選択だけを残す）
+Show everything hidden	非表示をすべて表示
+Paste special: copies with an offset, turn and size step…	特殊貼り付け: オフセット、回転、大きさの刻みを付けた複製…
+Hide everything else	それ以外をすべて非表示
+Paste special…	特殊貼り付け…
+Randomize…	ランダム化…
+Cordon to the selection	選択にコードン
+Cordon off: the whole map	コードンを外す: 地図全体
+Paths through this junction…	この交差点を通る経路…
+Textures and looks…	テクスチャと外観…
+Export the building (OBJ)…	建物を書き出す（OBJ）…
+UV layout to paint…	塗るための UV 展開…
+Export as OBJ or .x…	OBJ または .x として書き出す…
+Back as last saved	最後に保存した状態に戻す
+Only the selection stays in sight, as Hammer's isolate; the map files are not changed	選択だけが画面に残ります。Hammer の Isolate と同じで、地図ファイルは変わりません
+Everything hidden is drawn again (and selected, when it is a handful)	非表示だったものが再び描かれます（数が少なければ選択もされます）
+Copies of the selection with an offset, a turn and a size step, or along a road; one undo step	選択の複製。オフセット、回転、大きさの刻み、または道路沿い。元に戻すのは 1 回
+Each selected object turned, tilted, grown and moved by its own random amount	選択した各オブジェクトを、それぞれランダムに回転、傾斜、拡大、移動します
+Outside a box round the selection nothing is drawn or picked; only the view, the map is saved whole	選択の周りの箱の外は描かれず、拾えません。見た目だけが変わり、地図は全体が保存されます
+The cordon box goes: everything is drawn again	コードンの箱が消えると、すべてが再び描かれます
+Its looks (texture variants) side by side; one click puts one on, or change a picture of it	その外観（テクスチャのバリエーション）を並べて表示します。クリックで一つ載せ、またはその絵を差し替えます
+The made building as a Wavefront OBJ with its textures (PNG)	作った建物を、テクスチャ（PNG）付きの Wavefront OBJ にします
+This building becomes a copy of its own with one texture; its UV layout (2048 px PNG) and that texture are written to paint on	この建物はテクスチャが 1 枚の自分の複製になり、UV 展開（2048 px の PNG）とそのテクスチャが塗るために書き出されます
+The tile's ground, roads and objects written as an OBJ or DirectX .x model	タイルの地面、道路、オブジェクトを OBJ または DirectX .x モデルとして書き出します
+This tile alone read again from the saved map: its changes since go, the other tiles keep theirs (Undo brings them back)	このタイルだけを保存済みの地図から読み直します。それ以降の変更は消え、他のタイルはそのままです（元に戻せます）
+No changes since it was saved	保存してから変更はありません
+Visibility	表示
+Hide it, hide everything else, lock it, cut the view down to it	非表示にする、それ以外を隠す、ロックする、表示をここまでに切る
+The view is cut down to the cordon; the status bar turns it off	表示はコードンまでに切られています。ステータスバーで外せます
+No road within 60 m to put the copies along	複製を沿わせる道路が 60 m 以内にありません
+No copies to make	作る複製がありません
+Paste special	特殊貼り付け
+Randomize	ランダム化
+Cordon: click one corner on the map, then the other (or drag); Esc calls it off	コードン: 地図上で一方の角をクリックし、次にもう一方（またはドラッグ）。Esc で中止
+The cordon box is too small	コードンの箱が小さすぎます
+Set	セット
+Stops placed:	置いた停留所:
+already there:	既にありました:
+no road near:	近くに道路がありません:
+off the map:	地図の外:
+trips:	便:
+found their way:	経路が見つかりました:
+tours:	運用:
+departures:	出発:
+Stops from GTFS	GTFS の停留所
+Import GTFS	GTFS を取り込む
+Lines from GTFS	GTFS の路線
+not given	指定なし
+latitude / longitude	緯度 / 経度
+not supported: placed at the view	非対応: ビューの中央に置きます
+never classified	未分類のまま
+unclassified	未分類
+low vegetation	低い植生
+medium vegetation	中くらいの植生
+high vegetation	高い植生
+building	建物
+noise	ノイズ
+rail	レール
+road surface	路面
+bridge deck	橋の路面
+high noise	強いノイズ
+class	クラス
+the cloud cannot be placed on the map	点群を地図に置けません
+the cloud is empty	点群が空です
+the cloud lies outside the map's tiles	点群が地図のタイルの外にあります
+Import LiDAR	LiDAR を取り込む
+Road type from LiDAR	LiDAR から道路種別
+street lamps	街灯
+benches	ベンチ
+bins	ごみ箱
+hydrants	消火栓
+bollards	ボラード
+post boxes	郵便箱
+bicycle stands	駐輪台
+fields	畑
+grass	草
+forest floor	林床
+sand	砂
+gravel	砂利
+Ground from LiDAR	LiDAR から地形
+No asphalt texture was found in the installation's Texture folder: roads were left out	インストールの Texture フォルダにアスファルトのテクスチャが見つかりません。道路は作りませんでした
+No track spline in the catalogue: rails and tram tracks were left out	カタログに軌道のスプラインがありません。鉄道と路面電車の軌道は作りませんでした
+Map generator: objects	地図ジェネレータ: オブジェクト
+Map generator	地図ジェネレータ
+Ground layer for the map generator	地図ジェネレータ用の地面レイヤー
+Ground by land use	土地利用で地面を塗る
+roads	道路
+divided	分離帯あり
+made	作成中
+water areas	水面
+crossings	横断
+fences and walls	柵と壁
+ground areas painted	塗った地面の区画
+Vegetation	植生
+Street lamps, furniture and street trees	街灯、街路の備品、街路樹
+Plan ready	計画ができました
+Roads:	道路:
+lamps and furniture:	街灯と備品:
+fences and walls:	柵と壁:
+tracks:	軌道:
+buildings made:	作った建物:
+ground painted by land use	土地利用で地面を塗りました
+streets	通り
+divided (two carriageways made one)	分離帯あり（二つの車道を一つの道路に）
+lanes from tags	タグから得た車線
+measured on LiDAR	LiDAR で計測
+Slip roads merging:	合流するランプ:
+[switch] but no path sets the points ([switchdir])	[switch] はあるが、進路を決める経路がありません（[switchdir]）
+[switchdir] on path	経路の [switchdir]
+that is no track	それは軌道ではありません
+only one path sets the points: the train cannot be sent the other way	進路を決める経路が一つだけです。列車をもう一方へ送れません
+every [switchdir] is	すべての [switchdir] が
+the points never change	ポイントは一度も切り替わりません
+the paths that set the points do not part at one point	進路を決める経路が一点から分かれていません
+tracks go on, no switch sets which	軌道は分かれて続くのに、どちらへ行くかを決める分岐器がありません
+Tracks ending in the open	行き止まりで終わる軌道
+Switch branches leading nowhere	行き場のない分岐器の枝
+Switches whose data cannot work	データが働かない分岐器
+Tracks parting without a switch	分岐器のない軌道の分かれ
+A track ends here joined to no other (the ends must meet within 1.5 m, running on within 40°), away from the edge of the map and from any buffer stop: a tram or train runs off its end. Join it to the track it should run on into, or put a buffer stop there.	軌道がここで終わり、他のどれともつながっていません（端は 1.5 m 以内で合い、進行は 40° 以内である必要があります）。地図の端からも車止めからも離れています。路面電車や列車が端から外れます。続くべき軌道につなぐか、そこに車止めを置いてください。
+A branch of a switch object leads on to no track: a train sent that way runs off its end. Lay a track from the branch, or draw the track off another one so that openMapper lays the switch.	分岐器オブジェクトの枝がどの軌道にも続いていません。そちらへ送られた列車は端から外れます。枝から軌道を敷くか、別の軌道から分岐させて、openMapper に分岐器を置かせてください。
+A switch object's file is not right: its paths set the points ([switchdir] after a [path]) so that the game cannot send a train both ways. It needs at least two tracks parting at its toe, each with its own [switchdir] within the [switch]'s positions. Use another switch, or put the file right.	分岐器オブジェクトのファイルが正しくありません。経路が進路を決める仕方（[path] の後の [switchdir]）では、ゲームが列車を両方へ送れません。トウから分かれる軌道が少なくとも二つ、それぞれ [switch] の位置の範囲内の [switchdir] が必要です。別の分岐器を使うか、ファイルを直してください。
+Two or more tracks go on from the end of one, and no switch object stands there to set which: trams and trains cannot be sent one way or the other. Draw the branch off the track with the Tracks tool (it lays a switch), or put a switch object there and join the tracks to it.	一つの軌道の端から二つ以上の軌道が続き、どちらへ行くかを決める分岐器オブジェクトがありません。路面電車も列車もどちらかへ送れません。軌道ツールで枝を引き出してください（分岐器を置きます）。またはそこに分岐器オブジェクトを置き、軌道をつないでください。
+Tile back as saved	保存したときのタイル
+The tile has no saved file to go back to	このタイルには戻るための保存ファイルがありません
+Tile back as saved:	保存したときのタイル:
+Tools (the left bar)	ツール（左のバー）
+Toolbox of presets…	プリセットの道具箱…
+Save the selection as a preset…	選択をプリセットとして保存…
+Editors	エディタ
+Paths through a junction object…	交差点オブジェクトを通る経路…
+The top bar	上のバー
+From the real world	現実の世界から
+Real place: satellite, terrain, OSM…	実在の場所: 衛星、地形、OSM…
+Import LiDAR…	LiDAR を取り込む…
+This map	この地図
+Check and fix	調べて直す
+Road types from LiDAR…	LiDAR から道路種別…
+Drive it	走る
+Transit	交通
+Import GTFS (stops, lines, timetable)…	GTFS を取り込む（停留所、路線、時刻表）…
+On the road	道路の上
+Draw custom shape	自由な形を描く
+Primitives and lamps	プリミティブと灯具
+Export tiles as OBJ or DirectX .x…	タイルを OBJ または DirectX .x として書き出す…
+Click a tile, Shift+click to add more. Writes the ground and every object, road and row of objects on those tiles into one OBJ for Blender, or one DirectX .x (choose the type in the file dialog).	タイルをクリックし、Shift+クリックで追加します。それらのタイルの地面と、すべてのオブジェクト、道路、オブジェクトの列を、Blender 用の一つの OBJ、または一つの DirectX .x に書き出します（種類は保存ダイアログで選びます）。
+Spray brush: paint trees or any objects	スプレーブラシ: 木や任意のオブジェクトで塗る
+Change the object's pictures or put on another look of it: one model, as many looks as you like, for one object or every one of its kind	オブジェクトの絵を変える、または別の外観を載せる: 一つのモデルに好きなだけ外観を、一つのオブジェクトにも同じ種類のすべてにも
+Export OBJ…	OBJ を書き出す…
+The building as a Wavefront OBJ with its textures (PNG)	建物をテクスチャ（PNG）付きの Wavefront OBJ にします
+UV layout…	UV 展開…
+The selected building becomes a copy of its own with one texture (its look baked in; the others of its kind stay as they are), and its UV layout is written as a 2048 px PNG with that texture beside it: paint it, then put it on in Textures and looks	選択した建物はテクスチャが 1 枚の自分の複製になります（今の見た目を焼き込み、同じ種類の他はそのまま）。UV 展開は 2048 px の PNG として、そのテクスチャと一緒に書き出されます。塗ってから「テクスチャと外観」で載せてください
+Texture offset	テクスチャのずれ
+Where along its textures the spline starts: the markings, sleepers or kerb stones slide along it (OMSI counts it on along a linked road)	スプラインがテクスチャのどこから始まるか: 標示、枕木、縁石がその方向へずれます（OMSI はつながった道路に沿って数え続けます）
+Spray it with the brush	ブラシでスプレーする
+Paint it over the map with the mouse held down, scattered and turned at random (the Objects tool's spray brush)	マウスを押したまま地図に塗ります。ばらまかれ、ランダムに回転します（オブジェクトツールのスプレーブラシ）
+Add to the spray mix	スプレーの混ぜに加える
+Shift+click more assets in the grid to spray a mix	グリッドで他のアセットを Shift+クリックすると、混ぜてスプレーします
+Play the program: the drawing and the signal heads on the map show each second of it	プログラムを再生: 図と地図上の信号灯が、その毎秒を示します
+Stop: the map shows the lights as the game runs them again	停止: 地図は、ゲームが動かすとおりの灯火を再び示します
+Drag a ball of one of them: the matching balls of the others beside it come along, and splines lying side by side stay parallel	一つの球をドラッグすると、隣にある他の対応する球も一緒に動き、並んだスプラインは平行のままです
+Custom shape between them	その間の自由な形
+A custom shape filling the space between the selected splines (two kerbs, road edges), or what they close when they join round an outline. Its vertices, texture and Flip UV are then on the right	選択したスプラインの間（二つの縁石、道路の端）を埋める自由な形、またはそれらが輪郭で閉じるときの中身です。頂点、テクスチャ、Flip UV はその後右側に出ます
+Place the map on the Earth first (Real place: satellite, terrain, OSM…)	先に地図を地球上に置いてください（実在の場所: 衛星、地形、OSM…）
+Real place: satellite, terrain, OSM	実在の場所: 衛星、地形、OSM
+Take out single-pixel spikes and pits	1 点だけの尖りと窪みを除く
+A point of the data far above or below all the points round it (a building, a bridge or a hole the satellite saw) takes their height	周りのすべての点よりずっと高い、または低いデータの一点（衛星が見た建物、橋、穴）は、周りの高さを取ります
+Lay lakes and rivers flat at their banks (OpenStreetMap)	湖と川を岸の高さで平らにする（OpenStreetMap）
+The water areas of OpenStreetMap are fetched with the heights; the ground under each is laid flat at the height of its banks	OpenStreetMap の水面を高さとともに取得し、それぞれの下の地面を岸の高さで平らにします
+Generate the map from OpenStreetMap (+ LiDAR)	OpenStreetMap（+ LiDAR）から地図を生成
+Precise placement	正確な配置
+Map point	地図の点
+The middle of what is selected in the view	ビューで選択しているものの中央
+lies at	の位置
+latitude, longitude (paste from a web map)	緯度、経度（ウェブ地図から貼り付け）
+Put it there	そこに置く
+The map moves so that this point lies at these coordinates; its turn and scale stay	この点がその座標に来るように地図が動きます。回転と縮尺はそのままです
+Keep as point 1	点 1 として覚える
+Keep as point 2	点 2 として覚える
+Fit turn and scale to the two points	二点に合わせて回転と縮尺を合わせる
+scale	縮尺
+The two points lie on one another	二点が重なっています
+Move the map by	地図を動かす量
+South	南
+West	西
+Metres on the ground to a metre of the map (1: true size)	地図の 1 m に対する地上のメートル（1: 実寸）
+True size	実寸
+tiles show imagery made for an earlier placement.	枚のタイルが、以前の配置用に作った画像を表示しています。
+Make it again	作り直す
+Bus	バス
+Trolleybus	トロリーバス
+Tram	路面電車
+Monday	月曜日
+Tuesday	火曜日
+Wednesday	水曜日
+Thursday	木曜日
+Friday	金曜日
+Saturday	土曜日
+Sunday	日曜日
+Reading the feed…	フィードを読んでいます…
+stops near the map	地図の近くの停留所
+routes through it	そこを通る路線
+Could not read the feed	フィードを読めませんでした
+A transit agency's GTFS timetable (a .zip): its stops put down at the roads of the map, its routes made lines with their trips, and its departures of a day the lines' tours. Build the roads first.	交通事業者の GTFS 時刻表（.zip）です。停留所は地図の道路の脇に置かれ、路線は便のある路線になり、ある日の出発がその路線の運用になります。先に道路を作ってください。
+The map does not lie on the Earth yet: place it in Real place (Map menu, I) first.	地図はまだ地球上にありません。先に「実在の場所」（地図メニュー、I）で置いてください。
+Open a GTFS zip…	GTFS の zip を開く…
+A folder…	フォルダ…
+A GTFS feed unpacked into a folder	フォルダに展開した GTFS
+Day	日
+The busiest weekday, every day	最も便の多い平日を、毎日に使う
+The weekday of the feed with the most trips; its tours run every day	フィードで便が最も多い平日です。その運用は毎日走ります
+Weekdays, Saturday and Sunday	平日、土曜、日曜
+The busiest of each, each with its own tours (Sunday's on holidays too)	それぞれの最も多い日。それぞれ自分の運用です（日曜のものは祝日にも）
+On a date	日付で
+No such day in the feed's calendar	フィードの暦にその日はありません
+Place stops at the nearest road	停留所を最も近い道路に置く
+Each stop at the kerb of the road beside it, on the side its buses go, as one placed by hand; a stop with no road within 25 m is left out. Off: each where the feed has it.	各停留所を隣の道路の縁石、バスが行く側に、手で置いたように置きます。25 m 以内に道路がない停留所は除きます。オフ: フィードにある場所に置きます。
+Leave out stops nearer the map's edge than	地図の端より近い停留所を除く距離
+Make lines, trips and tours	路線、便、運用を作る
+A line for each route, a trip for each way it goes through the map's stops (the way found along the roads), and the day's departures put into tours	路線ごとに一本、地図の停留所を通る向きごとに一便（道は道路に沿って見つかります）。その日の出発は運用に入ります
+Timetable from stop_times (exact)	stop_times の時刻表（正確）
+Each departure at the feed's own time, the times at the stops too	各出発はフィード自身の時刻、停留所の時刻も同様です
+By headway (first to last, evenly)	間隔で（最初から最後まで均等）
+As many departures as the feed has, spread evenly from its first to its last	フィードと同じ数の出発を、最初から最後まで均等に置きます
+Stop object	停留所オブジェクト
+none in the catalogue	カタログにありません
+Stops on the map:	地図上の停留所:
+off it	地図の外
+None of the chosen routes' stops on that day lie on the map	選んだ路線の、その日の停留所は一つも地図上にありません
+A real place? Map > Real place: find it, load the satellite and the terrain, then Generate the map from OpenStreetMap (+ LiDAR) builds its roads, buildings, trees, water and stops.	実在の場所にしますか。「地図 > 実在の場所」で探し、衛星と地形を読み込み、「OpenStreetMap（+ LiDAR）から地図を生成」が道路、建物、木、水面、停留所を作ります。
+The selection copied again and again, each copy a step on from the one before: the green ghosts show where they go	選択が何度も複製され、各複製は一つ前より一歩進みます。緑のゴーストが置き場所を示します
+From one copy to the next: east, north and up	一つの複製から次へ: 東、北、上
+Each copy turned this much more than the one before, round its own middle	各複製は一つ前よりこれだけ多く、自分の中心の周りに回転します
+Grow each	それぞれの拡大
+Each object copy this much bigger than the one before (scaled copies of its type are made, as the scale handles make them)	各オブジェクトの複製は一つ前よりこれだけ大きいです（その種類の拡大縮小した複製が、拡大のハンドルと同じように作られます）
+The copies follow a road and turn as it does: the selected road (it is not copied), else the nearest one	複製は道路に沿い、道路とともに曲がります。選択した道路（それは複製されません）、なければ最も近い道路です
+every 	毎 
+selected	選択済み
+copies, one undo step	個の複製、元に戻すのは 1 回
+Make the copies	複製を作る
+Select what is to be copied	複製するものを選択してください
+Made:	作りました:
+Each selected object turned, tilted, grown and moved by its own random amount, up to these (a wood, rocks, a car park that looks lived in)	選択した各オブジェクトを、この範囲までそれぞれランダムに回転、傾斜、拡大、移動します（林、岩、人がいるように見える駐車場）
+Tilt	傾斜
+From the smaller to the larger, 1 being as it is (scaled copies of its type are made)	小さい方から大きい方へ。1 はそのままです（その種類の拡大縮小した複製が作られます）
+One undo step; again for another throw	元に戻すのは 1 回。もう一度で別の出目です
+Select some objects	オブジェクトをいくつか選択してください
+Randomized:	ランダム化しました:
+Select what is to stay in sight first	先に、画面に残すものを選択してください
+shows it all again	すべてを再び表示します
+Choose an object in the catalogue first	先にカタログでオブジェクトを選んでください
+Copies of the selection with an offset, a turn and a size step, or along a road	選択の複製。オフセット、回転、大きさの刻み、または道路沿い
+Random turns, tilts, sizes and places for the selected objects	選択したオブジェクトのランダムな回転、傾斜、大きさ、位置
+Replace with the chosen asset	選んだアセットに置き換える
+The selected objects become the object chosen in the catalogue, where they stand and turned as they were	選択したオブジェクトは、カタログで選んだオブジェクトになります。場所と向きはそのままです
+Not drawn and not picked until shown again; the map files are not changed	再び表示するまで描かれず、拾えません。地図ファイルは変わりません
+Only the selection stays in sight (isolate it)	選択だけが画面に残ります（隔離する）
+Everything hidden is drawn again	非表示だったものが再び描かれます
+Hidden things	非表示のもの
+Cordon	コードン
+A box on the map: outside it nothing is drawn or picked. Only the view; the map is saved whole	地図上の箱です。外は描かれず、拾えません。見た目だけです。地図は全体が保存されます
+Cordon on	コードン オン
+Draw a cordon box first	先にコードンの箱を描いてください
+Draw a cordon box	コードンの箱を描く
+Click two corners on the map, or drag from one to the other	地図上で二つの角をクリックするか、一方から他方へドラッグします
+The box round what is selected, 10 m more each way	選択の周りの箱。各方向に 10 m 広くします
+Clear the cordon	コードンを消す
+The whole map in sight again	地図全体が再び見えます
+Click to show them all again	クリックですべてを再び表示
+cordon	コードン
+The view is cut down to the cordon box. Click to see the whole map (right-click: more)	表示はコードンの箱までに切られています。クリックで地図全体（右クリック: さらに）
+The cordon is off. Click to cut the view down to its box again (right-click: more)	コードンはオフです。クリックで再びその箱までに表示を切ります（右クリック: さらに）
+A point cloud (LAS, LAZ, XYZ) or an elevation GeoTIFF laid on the map as its ground	点群（LAS、LAZ、XYZ）または標高 GeoTIFF を、地図の地形として載せます
+Road types…	道路種別…
+The roads whose type does not fit what the LiDAR measured	LiDAR の計測と合わない種別の道路
+LiDAR point clouds or elevation rasters	LiDAR の点群または標高ラスタ
+Reading the files…	ファイルを読んでいます…
+By its coordinates on the map's place on the Earth	地図が地球上にある場所の座標で
+By its coordinates, moved by hand	座標で、手で動かして
+Its middle on the view's middle	点群の中央をビューの中央に
+Its coordinate system is not known: its middle goes on the view's middle	座標系が分かりません。点群の中央をビューの中央に置きます
+The map is not placed on the Earth (Real place): its middle goes on the view's middle	地図が地球上にありません（実在の場所）。点群の中央をビューの中央に置きます
+The map has no tiles	地図にタイルがありません
+no ground points fell on the map's tiles	地面の点が地図のタイルに一つも落ちませんでした
+Gathering the points…	点を集めています…
+The LiDAR import stopped	LiDAR の取り込みを中止しました
+The LiDAR could not be imported	LiDAR を取り込めませんでした
+The LiDAR surface could not be kept with the map	LiDAR の表面を地図と一緒に保存できませんでした
+The cloud covers none of the map's terrain	点群は地図の地形を覆っていません
+LiDAR laid on	LiDAR を載せた地面
+cells of ground	セル
+Road types from LiDAR	LiDAR から道路種別
+Choose files…	ファイルを選ぶ…
+Choose one or more files of one area. Classified clouds (ground = class 2) give the cleanest ground; LAZ is read as it is.	同じ地域のファイルを一つ以上選びます。分類済みの点群（地面 = クラス 2）が最もきれいな地面になります。LAZ はそのまま読みます。
+points/m²	点/m²
+Coordinates	座標
+No ground class: the lowest point of each cell is taken as the ground	地面クラスがありません。各セルの最も低い点を地面とします
+Classes	クラス
+Placement	配置
+By coordinates	座標で
+Move by	移動量
+east 	東 
+north 	北 
+Blend at the edges	端をなじませる
+Heights	高さ
+The map's (base taken off)	地図のもの（基準を引いた後）
+The height the map's fetched terrain was lowered by (or an earlier LiDAR import's) is taken off, so the ground lies near 0 m	取得した地図の地形が下げられた高さ（または以前の LiDAR 取り込みの高さ）を引くので、地面は 0 m 付近になります
+Above the sea	海抜
+Raise by	上げる量
+Detail	詳細
+Ground points only (class 2)	地面の点だけ（クラス 2）
+Roads and objects keep their heights: best done before building. The fine surface is kept with the map for the road types' fit.	道路とオブジェクトの高さはそのままです。作る前に行うのが最善です。細かい表面は道路種別の照合のため地図と一緒に残します。
+Measured:	計測:
+Few kerbs found: the edges are read from the asphalt	縁石がほとんど見つかりません。端はアスファルトから読みます
+Recommended:	推奨:
+The road's type fits	この道路の種別は合っています
+▾ other fits	▾ 他の合うもの
+ · now	 · 現在
+The map has no LiDAR yet: Terrain tool > Import LiDAR…	地図にはまだ LiDAR がありません。地形ツール > LiDAR を取り込む…
+Look at every road	すべての道路を見る
+Apply all	すべて適用
+Roads given another type:	別の種別にした道路:
+Each road read across every 3 m: kerbs, the asphalt's width and the footways, compared with the road types of the catalogue	各道路を 3 m ごとに横断して読みます。縁石、アスファルトの幅、歩道を、カタログの道路種別と比べます
+Every road the LiDAR covers has a type that fits	LiDAR が覆うすべての道路に、合う種別があります
+Measured	計測
+Recommended	推奨
+Download OSM for the map's area	地図の範囲の OSM をダウンロード
+Find the map's place above first	先に上で地図の場所を見つけてください
+Open a file (.osm, .json)…	ファイルを開く（.osm、.json）…
+areas	区域
+the map's surface is used (heights of ground, buildings and trees)	地図の表面を使います（地面、建物、木の高さ）
+LiDAR: none for this map (Map → LiDAR… imports it); OSM alone is used	LiDAR: この地図にはありません（地図 → LiDAR… で取り込みます）。OSM だけを使います
+Reading the installation's models	インストールのモデルを読んでいます
+building models	建物モデル
+tree models	木のモデル
+street furniture models	街路備品のモデル
+ground textures	地面テクスチャ
+asphalt found	アスファルトが見つかりました
+no asphalt texture	アスファルトのテクスチャがありません
+A street lamp model was found	街灯のモデルが見つかりました
+No street lamp model: openMapper's own lamp is made	街灯のモデルがありません。openMapper 自身の、夜に灯る街灯を作ります
+What to make	作るもの
+Roads and junctions	道路と交差点
+Footpaths and cycleways	歩道と自転車道
+Zebra crossings at junctions	交差点の横断歩道
+Street lamps	街灯
+Along every street at its kerb, both sides of wide and divided ones; OSM's own lamps where a street has them. Without a lamp model in the installation, openMapper's own lamp that lights up at night	すべての通りの縁石沿い、広い道と分離された道は両側。通りに OSM 自身の街灯があるところはそれに従います。インストールに街灯モデルがなければ、夜に灯る openMapper 自身の街灯を置きます
+Benches, bins, hydrants, bollards, post boxes	ベンチ、ごみ箱、消火栓、ボラード、郵便箱
+Where OSM has them, turned to the street; each with a fitting model of the installation	OSM にある場所に、通りへ向けて置きます。それぞれインストールの合うモデルを使います
+Fences and walls	柵と壁
+Where OSM draws them, with the installation's fence and wall splines; cut where they would cross a road	OSM が描いている場所に、インストールの柵と壁のスプラインで置きます。道路を横切るところは切ります
+Bus and tram stops	バスと路面電車の停留所
+Buildings from OSM footprints (with their parts)	OSM の外形から建物を作る（部分も含む）
+Make 3D buildings (heights, roof shapes)	3D の建物を作る（高さ、屋根の形）
+library models where they fit	合うところはライブラリのモデル
+0: every building made from its footprint. Higher: a model of the installation is put where its size fits the footprint this well	0: すべての建物を外形から作ります。それより大きいと、インストールのモデルが外形の大きさにこれだけ合うところへ置きます
+Woods, parks, tree rows, hedges	林、公園、並木、生垣
+trees a hectare in woods	林での 1 ヘクタールあたりの木
+Where LiDAR does not show the crowns themselves	LiDAR が樹冠そのものを示さないところ
+Trees along residential streets	住宅街の通り沿いの木
+In the verge behind the sidewalk, where there is room before the houses	歩道の後ろの植え込みで、家の前に余裕があるところ
+Paint the ground by land use	土地利用で地面を塗る
+Grass in parks and lawns, forest floor in woods, fields, sand, gravel by railways: with the installation's ground textures, each on its own layer	公園と芝生の草、林の林床、畑、線路脇の砂と砂利。インストールの地面テクスチャを、それぞれ自分のレイヤーに
+The map has no LiDAR surface (Map → LiDAR…)	地図に LiDAR の表面がありません（地図 → LiDAR…）
+Left-hand traffic	左側通行
+Variation 	バリエーション 
+The same variation gives the same map every time; another one picks other models and turns	同じバリエーションは毎回同じ地図になります。別のものは別のモデルと回転を選びます
+Plan, then generate	計画してから生成
+Work out the plan	計画を作る
+How it was read	読み取った結果
+Generate (one undo step)	生成（元に戻すのは 1 回）
+Import roads by hand instead (types per road class, bus lines)…	代わりに道路を手で取り込む（道路等級ごとの種別、バス路線）…
+Download failed:	ダウンロードに失敗しました:
+The plan could not be made (see the log)	計画を作れませんでした（ログを見てください）
+LiDAR	LiDAR
+Load the terrain heights first (Real place): the roads follow the ground as it is when they are built.	先に地形の高さを読み込んでください（実在の場所）。道路は、作られるときの地面に沿います。
+Objects only	オブジェクトだけ
+Splines	スプライン
+Roads and splines only	道路とスプラインだけ
+hidden	非表示
+Show all	すべて表示
+Selection sets	選択セット
+Save the selection as a set	選択をセットとして保存
+Kept until the map is closed: a click selects it again (Shift: adds it). Unlike a group, its things are picked one by one as before	地図を閉じるまで残ります。クリックで再び選択します（Shift: 追加）。グループと違い、中のものは以前どおり一つずつ拾えます
+Select something first	先に何かを選択してください
+Select it again (Shift: add it to the selection)	再び選択（Shift: 選択に加える）
+Forget this set	このセットを忘れる
+Saved as	保存名
+Hidden: click to show it	非表示: クリックで表示
+Partly hidden: click to hide all of it	一部非表示: クリックですべて非表示
+Click to hide it in the view (the map files are not changed)	クリックでビューから隠します（地図ファイルは変わりません）
+Hide or show it	表示または非表示
+Hide or show all of them	すべて表示または非表示
+Replace the selection with the chosen asset	選択を選んだアセットに置き換える
+Custom shape: draw on the map	自由な形: 地図に描く
+Custom shape from the selected splines	選択したスプラインから自由な形
+Generate the map from OpenStreetMap…	OpenStreetMap から地図を生成…
+Import GTFS…	GTFS を取り込む…
+Cordon on / off	コードン オン / オフ
+Suggest types for all roads from LiDAR	LiDAR からすべての道路の種別を提案
+Original	オリジナル
+look:	外観:
+Looks — click one to put it on	外観 — クリックで載せる
+Put on:	載せる対象:
+all of this kind on the map	地図上のこの種類のすべて
+Every object on the map of the same file as the selected ones	選択したものと同じファイルの、地図上のすべてのオブジェクト
+Select the objects to put the look on first	先に外観を載せるオブジェクトを選択してください
+This object has no textures to change.	このオブジェクトには変えるテクスチャがありません。
+Before	前
+After	後
+Another picture…	別の絵…
+Put a picture of your own in its place (or drop one onto this window): it is made the original's size	自分の絵をその場所に置く（またはこのウィンドウへドロップ）: 元の大きさに合わせます
+Own picture off	自分の絵を外す
+Hue	色相
+Saturation	彩度
+Brightness	明るさ
+Contrast	コントラスト
+Laid over the picture, its light and dark kept: a white sign takes the colour, its black letters stay black	絵の上に載せ、明暗は残します。白い標識は色を取り、黒い文字は黒のままです
+left–right	左右
+up–down	上下
+As the original	オリジナルと同じ
+New look:	新しい外観:
+The pictures as changed here saved as a look of their own (the original is not touched) and put on the objects chosen above	ここで変えた絵を、自分の外観として保存し（オリジナルは触りません）、上で選んだオブジェクトに載せます
+Save as new look	新しい外観として保存
+A look of that name is there already	その名前の外観は既にあります
+Look saved:	外観を保存しました:
+Every object wearing this look changes with it	この外観を着けているすべてのオブジェクトが一緒に変わります
+Save into	保存先
+Delete look	外観を削除
+The objects wearing it go back to the original	それを着けているオブジェクトはオリジナルに戻ります
+Delete its files?	そのファイルを削除しますか？
+The original stays as it is: changes are saved as a look of its own.	オリジナルはそのままです。変更は自分の外観として保存されます。
+Custom shapes	自由な形
+A surface of your own (a square, a platform, a pavement, an island): click its outline on the map, or pick roads or kerbs first and make it between them. Its vertices, texture, Flip UV and Fit To Mesh are on the right once it is made	自分の面（広場、ホーム、歩道、島）です。地図上で輪郭をクリックするか、先に道路や縁石を選んでその間に作ります。できたら、頂点、テクスチャ、Flip UV、メッシュへのフィットは右側に出ます
+Click the hole's vertices inside the shape, one after another round it	形の内側で、穴の頂点を順に一周クリックします
+Click the shape's vertices on the ground or a road, one after another round it	地面または道路の上で、形の頂点を順に一周クリックします
+The first vertex clicked again, or Enter, closes the outline. A right click, Esc or Backspace takes the last vertex back	最初の頂点をもう一度クリックするか Enter で輪郭を閉じます。右クリック、Esc、Backspace で最後の頂点を戻します
+Vertices:	頂点:
+Close the outline (Enter)	輪郭を閉じる（Enter）
+Last vertex back (Esc)	最後の頂点を戻す（Esc）
+Stop drawing: no shape is made	描くのをやめる: 形は作られません
+Then: drag its vertices, Ctrl+click on an edge adds one, Tab when done. Its texture, Flip UV and Fit To Mesh are in the properties on the right	その後: 頂点をドラッグし、辺を Ctrl+クリックで一つ加え、終わったら Tab。テクスチャ、Flip UV、メッシュへのフィットは右のプロパティにあります
+Flip U	U を反転
+Flip the texture left to right (mirror along U); again to put it back	テクスチャを左右に反転します（U に沿って鏡映）。もう一度で戻します
+Flip V	V を反転
+Flip the texture top to bottom (mirror along V); again to put it back	テクスチャを上下に反転します（V に沿って鏡映）。もう一度で戻します
+Place the map on the Earth first (Map > Real place)	先に地図を地球上に置いてください（地図 > 実在の場所）

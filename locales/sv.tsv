@@ -5509,3 +5509,467 @@ Place buildings and trees with Objects	Placera byggnader och träd med Objekt
 Add a start point and bus stops with Game logic	Lägg till en startpunkt och hållplatser med Spellogik
 Drive it in openOMSI with Test drive	Kör den i openOMSI med Provkör
 What you build follows the ground: roads, paths and tracks take its height (off: they run level from where they start)	Det du bygger följer marken: vägar, stigar och spår tar dess höjd (av: de löper plant från startpunkten)
+Connect these two paths	Koppla ihop de här två vägarna
+Select one path, then the other with Shift+click	Välj en väg och sedan den andra med Skift+klick
+A new spline is laid between a free path of each, so those paths meet. The splines themselves are not linked. This is not J	En ny spline läggs mellan en fri väg på varje, så att vägarna möts. Själva splinesen kopplas inte ihop. Det här är inte J
+These two have no path	De här två har ingen väg
+UV layout of the building	UV-layout för byggnaden
+Export the building	Exportera byggnaden
+Files written:	Filer skrivna:
+the selected building is now a copy of its own to paint (Textures and looks puts the painted picture on)	den markerade byggnaden är nu en egen kopia att måla (Texturer och utseenden sätter på den målade bilden)
+The building could not be exported	Byggnaden kunde inte exporteras
+Select an object to change its textures	Markera ett objekt för att ändra dess texturer
+Look put on:	Utseende påsatt:
+Look deleted; back to the original:	Utseende borttaget; tillbaka till originalet:
+The look could not be deleted	Utseendet kunde inte tas bort
+Export tiles	Exportera kartrutor
+This object has no openMapper source	Det här objektet har ingen openMapper-källa
+painted	målad
+Hide the selection	Dölj markeringen
+Hide everything else (isolate the selection)	Dölj allt annat (isolera markeringen)
+Show everything hidden	Visa allt dolt
+Paste special: copies with an offset, turn and size step…	Klistra in special: kopior med förskjutning, vridning och storlekssteg…
+Hide everything else	Dölj allt annat
+Paste special…	Klistra in special…
+Randomize…	Slumpa…
+Cordon to the selection	Avgränsning till markeringen
+Cordon off: the whole map	Avgränsning av: hela kartan
+Paths through this junction…	Banor genom den här korsningen…
+Textures and looks…	Texturer och utseenden…
+Export the building (OBJ)…	Exportera byggnaden (OBJ)…
+UV layout to paint…	UV-layout att måla…
+Export as OBJ or .x…	Exportera som OBJ eller .x…
+Back as last saved	Tillbaka som senast sparat
+Only the selection stays in sight, as Hammer's isolate; the map files are not changed	Bara markeringen syns, som isolate i Hammer; kartfilerna ändras inte
+Everything hidden is drawn again (and selected, when it is a handful)	Allt dolt ritas igen (och markeras, när det är få)
+Copies of the selection with an offset, a turn and a size step, or along a road; one undo step	Kopior av markeringen med förskjutning, vridning och storlekssteg, eller längs en väg; ett steg för att ångra
+Each selected object turned, tilted, grown and moved by its own random amount	Varje markerat objekt vridet, lutat, förstorat och flyttat med ett eget slumpmått
+Outside a box round the selection nothing is drawn or picked; only the view, the map is saved whole	Utanför en ruta runt markeringen ritas eller väljs inget; bara vyn, kartan sparas hel
+The cordon box goes: everything is drawn again	Avgränsningsrutan försvinner: allt ritas igen
+Its looks (texture variants) side by side; one click puts one on, or change a picture of it	Dess utseenden (texturvarianter) sida vid sida; ett klick sätter på ett, eller ändra en bild av det
+The made building as a Wavefront OBJ with its textures (PNG)	Den skapade byggnaden som Wavefront OBJ med sina texturer (PNG)
+This building becomes a copy of its own with one texture; its UV layout (2048 px PNG) and that texture are written to paint on	Den här byggnaden blir en egen kopia med en textur; dess UV-layout (PNG 2048 px) och den texturen skrivs att måla på
+The tile's ground, roads and objects written as an OBJ or DirectX .x model	Kartrutans mark, vägar och objekt skrivna som en modell OBJ eller DirectX .x
+This tile alone read again from the saved map: its changes since go, the other tiles keep theirs (Undo brings them back)	Bara den här kartrutan läses om från den sparade kartan: dess ändringar sedan dess försvinner, de andra kartrutorna behåller sina (Ångra tar tillbaka dem)
+No changes since it was saved	Inga ändringar sedan den sparades
+Visibility	Synlighet
+Hide it, hide everything else, lock it, cut the view down to it	Dölj det, dölj allt annat, lås det, skär ner vyn till det
+The view is cut down to the cordon; the status bar turns it off	Vyn är nedskuren till avgränsningen; statusfältet stänger av den
+No road within 60 m to put the copies along	Ingen väg inom 60 m att lägga kopiorna längs
+No copies to make	Inga kopior att göra
+Paste special	Klistra in special
+Randomize	Slumpa
+Cordon: click one corner on the map, then the other (or drag); Esc calls it off	Avgränsning: klicka ett hörn på kartan, sedan det andra (eller dra); Esc avbryter
+The cordon box is too small	Avgränsningsrutan är för liten
+Set	Uppsättning
+Stops placed:	Hållplatser placerade:
+already there:	fanns redan:
+no road near:	ingen väg i närheten:
+off the map:	utanför kartan:
+trips:	turer:
+found their way:	fann sin väg:
+tours:	omlopp:
+departures:	avgångar:
+Stops from GTFS	Hållplatser från GTFS
+Import GTFS	Importera GTFS
+Lines from GTFS	Linjer från GTFS
+not given	inte angiven
+latitude / longitude	latitud / longitud
+not supported: placed at the view	stöds inte: placeras i vyn
+never classified	aldrig klassificerat
+unclassified	oklassificerat
+low vegetation	låg vegetation
+medium vegetation	medelhög vegetation
+high vegetation	hög vegetation
+building	byggnad
+noise	brus
+rail	räls
+road surface	vägyta
+bridge deck	brobana
+high noise	starkt brus
+class	klass
+the cloud cannot be placed on the map	molnet kan inte placeras på kartan
+the cloud is empty	molnet är tomt
+the cloud lies outside the map's tiles	molnet ligger utanför kartans kartrutor
+Import LiDAR	Importera LiDAR
+Road type from LiDAR	Vägtyp från LiDAR
+street lamps	gatlyktor
+benches	bänkar
+bins	papperskorgar
+hydrants	brandposter
+bollards	pollare
+post boxes	brevlådor
+bicycle stands	cykelställ
+fields	åkrar
+grass	gräs
+forest floor	skogsbotten
+sand	sand
+gravel	grus
+Ground from LiDAR	Mark från LiDAR
+No asphalt texture was found in the installation's Texture folder: roads were left out	Ingen asfalttextur hittades i installationens mapp Texture: vägarna utelämnades
+No track spline in the catalogue: rails and tram tracks were left out	Ingen spårspline i katalogen: räls och spårvägar utelämnades
+Map generator: objects	Kartgenerator: objekt
+Map generator	Kartgenerator
+Ground layer for the map generator	Marklager för kartgeneratorn
+Ground by land use	Mark efter markanvändning
+roads	vägar
+divided	separerade
+made	byggs
+water areas	vattenytor
+crossings	övergångsställen
+fences and walls	staket och murar
+ground areas painted	markytor målade
+Vegetation	Vegetation
+Street lamps, furniture and street trees	Gatlyktor, gatumöbler och gatuträd
+Plan ready	Planen klar
+Roads:	Vägar:
+lamps and furniture:	lyktor och möbler:
+fences and walls:	staket och murar:
+tracks:	spår:
+buildings made:	byggnader skapade:
+ground painted by land use	mark målad efter markanvändning
+streets	gator
+divided (two carriageways made one)	separerade (två körbanor gjorda till en väg)
+lanes from tags	körfält från taggar
+measured on LiDAR	mätta på LiDAR
+Slip roads merging:	Påfarter som flätas in:
+[switch] but no path sets the points ([switchdir])	[switch], men ingen bana ställer växelläget ([switchdir])
+[switchdir] on path	[switchdir] på en bana
+that is no track	som inte är ett spår
+only one path sets the points: the train cannot be sent the other way	bara en bana ställer växelläget: tåget kan inte skickas åt andra hållet
+every [switchdir] is	varje [switchdir] är
+the points never change	växelläget ändras aldrig
+the paths that set the points do not part at one point	banorna som ställer växelläget skiljs inte åt i en punkt
+tracks go on, no switch sets which	spåren fortsätter, ingen växel väljer vilket
+Tracks ending in the open	Spår som slutar i det öppna
+Switch branches leading nowhere	Växelgrenar som inte leder någonstans
+Switches whose data cannot work	Växlar vars data inte kan fungera
+Tracks parting without a switch	Spår som delar sig utan växel
+A track ends here joined to no other (the ends must meet within 1.5 m, running on within 40°), away from the edge of the map and from any buffer stop: a tram or train runs off its end. Join it to the track it should run on into, or put a buffer stop there.	Ett spår slutar här utan att mötas med något annat (ändarna måste mötas inom 1,5 m och fortsätta inom 40°), långt från kartans kant och från en stoppbock: en spårvagn eller ett tåg kör av slutet. Foga det till spåret det ska köra in på, eller sätt en stoppbock där.
+A branch of a switch object leads on to no track: a train sent that way runs off its end. Lay a track from the branch, or draw the track off another one so that openMapper lays the switch.	En gren av ett växelobjekt leder inte vidare till något spår: ett tåg som skickas dit kör av slutet. Lägg ett spår från grenen, eller dra av spåret från ett annat så att openMapper lägger växeln.
+A switch object's file is not right: its paths set the points ([switchdir] after a [path]) so that the game cannot send a train both ways. It needs at least two tracks parting at its toe, each with its own [switchdir] within the [switch]'s positions. Use another switch, or put the file right.	Ett växelobjekts fil stämmer inte: dess banor ställer växelläget ([switchdir] efter en [path]) så att spelet inte kan skicka ett tåg åt båda hållen. Det behövs minst två spår som delar sig vid tungorna, vart och ett med eget [switchdir] inom [switch]s lägen. Använd en annan växel, eller rätta filen.
+Two or more tracks go on from the end of one, and no switch object stands there to set which: trams and trains cannot be sent one way or the other. Draw the branch off the track with the Tracks tool (it lays a switch), or put a switch object there and join the tracks to it.	Två eller fler spår går vidare från slutet av ett, och inget växelobjekt står där och väljer vilket: spårvagnar och tåg kan inte skickas åt det ena eller det andra hållet. Dra av grenen med verktyget Spår (det lägger en växel), eller sätt ett växelobjekt där och foga spåren till det.
+Tile back as saved	Kartruta tillbaka som sparad
+The tile has no saved file to go back to	Kartrutan har ingen sparad fil att gå tillbaka till
+Tile back as saved:	Kartruta tillbaka som sparad:
+Tools (the left bar)	Verktyg (den vänstra raden)
+Toolbox of presets…	Verktygslåda med förval…
+Save the selection as a preset…	Spara markeringen som ett förval…
+Editors	Redigerare
+Paths through a junction object…	Banor genom ett korsningsobjekt…
+The top bar	Den övre raden
+From the real world	Från den verkliga världen
+Real place: satellite, terrain, OSM…	Verklig plats: satellit, terräng, OSM…
+Import LiDAR…	Importera LiDAR…
+This map	Den här kartan
+Check and fix	Kontrollera och rätta
+Road types from LiDAR…	Vägtyper från LiDAR…
+Drive it	Kör den
+Transit	Kollektivtrafik
+Import GTFS (stops, lines, timetable)…	Importera GTFS (hållplatser, linjer, tidtabell)…
+On the road	På vägen
+Draw custom shape	Rita egen form
+Primitives and lamps	Primitiver och lampor
+Export tiles as OBJ or DirectX .x…	Exportera kartrutor som OBJ eller DirectX .x…
+Click a tile, Shift+click to add more. Writes the ground and every object, road and row of objects on those tiles into one OBJ for Blender, or one DirectX .x (choose the type in the file dialog).	Klicka en kartruta, Shift+klick lägger till fler. Skriver marken och varje objekt, väg och rad av objekt på de kartrutorna till en OBJ för Blender, eller en DirectX .x (välj typen i fildialogrutan).
+Spray brush: paint trees or any objects	Spraypensel: måla träd eller vilka objekt som helst
+Change the object's pictures or put on another look of it: one model, as many looks as you like, for one object or every one of its kind	Ändra objektets bilder eller sätt på ett annat utseende: en modell, så många utseenden du vill, för ett objekt eller för alla av samma slag
+Export OBJ…	Exportera OBJ…
+The building as a Wavefront OBJ with its textures (PNG)	Byggnaden som Wavefront OBJ med sina texturer (PNG)
+UV layout…	UV-layout…
+The selected building becomes a copy of its own with one texture (its look baked in; the others of its kind stay as they are), and its UV layout is written as a 2048 px PNG with that texture beside it: paint it, then put it on in Textures and looks	Den markerade byggnaden blir en egen kopia med en textur (dess utseende inbakat; de andra av samma slag förblir som de är), och dess UV-layout skrivs som en PNG på 2048 px med den texturen bredvid: måla den och sätt på den i Texturer och utseenden
+Texture offset	Texturförskjutning
+Where along its textures the spline starts: the markings, sleepers or kerb stones slide along it (OMSI counts it on along a linked road)	Var längs texturerna splinen börjar: markeringarna, sliprarna eller kantstenarna glider längs den (OMSI räknar vidare längs en länkad väg)
+Spray it with the brush	Spraya med penseln
+Paint it over the map with the mouse held down, scattered and turned at random (the Objects tool's spray brush)	Måla det över kartan med musknappen nedtryckt, utspritt och vridet på måfå (verktyget Objekts spraypensel)
+Add to the spray mix	Lägg till i sprayblandningen
+Shift+click more assets in the grid to spray a mix	Shift+klick fler tillgångar i rutnätet för att spraya en blandning
+Play the program: the drawing and the signal heads on the map show each second of it	Spela programmet: ritningen och signalljusen på kartan visar varje sekund av det
+Stop: the map shows the lights as the game runs them again	Stopp: kartan visar ljusen igen som spelet kör dem
+Drag a ball of one of them: the matching balls of the others beside it come along, and splines lying side by side stay parallel	Dra en kula på en av dem: de matchande kulorna på de andra bredvid följer med, och splines som ligger sida vid sida förblir parallella
+Custom shape between them	Egen form mellan dem
+A custom shape filling the space between the selected splines (two kerbs, road edges), or what they close when they join round an outline. Its vertices, texture and Flip UV are then on the right	En egen form som fyller utrymmet mellan de markerade splinesen (två trottoarkanter, vägkanter), eller det de sluter när de går ihop runt en kontur. Dess hörn, textur och Flip UV finns sedan till höger
+Place the map on the Earth first (Real place: satellite, terrain, OSM…)	Placera kartan på jorden först (Verklig plats: satellit, terräng, OSM…)
+Real place: satellite, terrain, OSM	Verklig plats: satellit, terräng, OSM
+Take out single-pixel spikes and pits	Ta bort enpixelspikar och gropar
+A point of the data far above or below all the points round it (a building, a bridge or a hole the satellite saw) takes their height	En datapunkt långt över eller under alla punkter runt den (en byggnad, en bro eller ett hål som satelliten såg) får deras höjd
+Lay lakes and rivers flat at their banks (OpenStreetMap)	Lägga sjöar och floder plana vid strandhöjden (OpenStreetMap)
+The water areas of OpenStreetMap are fetched with the heights; the ground under each is laid flat at the height of its banks	OpenStreetMaps vattenytor hämtas med höjderna; marken under var och en läggs plan på strandhöjden
+Generate the map from OpenStreetMap (+ LiDAR)	Generera kartan från OpenStreetMap (+ LiDAR)
+Precise placement	Exakt placering
+Map point	Kartpunkt
+The middle of what is selected in the view	Mitten av det som är markerat i vyn
+lies at	ligger vid
+latitude, longitude (paste from a web map)	latitud, longitud (klistra in från en webbkarta)
+Put it there	Lägg det där
+The map moves so that this point lies at these coordinates; its turn and scale stay	Kartan flyttas så att den här punkten ligger på de här koordinaterna; vridningen och skalan består
+Keep as point 1	Behåll som punkt 1
+Keep as point 2	Behåll som punkt 2
+Fit turn and scale to the two points	Anpassa vridning och skala till de två punkterna
+scale	skala
+The two points lie on one another	De två punkterna ligger på varandra
+Move the map by	Flytta kartan med
+South	Syd
+West	Väst
+Metres on the ground to a metre of the map (1: true size)	Meter på marken per meter av kartan (1: verklig storlek)
+True size	Verklig storlek
+tiles show imagery made for an earlier placement.	kartrutor visar bilder gjorda för en tidigare placering.
+Make it again	Gör om
+Bus	Buss
+Trolleybus	Trådbuss
+Tram	Spårvagn
+Monday	Måndag
+Tuesday	Tisdag
+Wednesday	Onsdag
+Thursday	Torsdag
+Friday	Fredag
+Saturday	Lördag
+Sunday	Söndag
+Reading the feed…	Läser dataflödet…
+stops near the map	hållplatser nära kartan
+routes through it	linjer genom den
+Could not read the feed	Dataflödet kunde inte läsas
+A transit agency's GTFS timetable (a .zip): its stops put down at the roads of the map, its routes made lines with their trips, and its departures of a day the lines' tours. Build the roads first.	En trafikmyndighets GTFS-tidtabell (en .zip): hållplatserna sätts vid kartans vägar, linjerna blir linjer med sina turer, och dagens avgångar blir linjernas omlopp. Bygg vägarna först.
+The map does not lie on the Earth yet: place it in Real place (Map menu, I) first.	Kartan ligger inte på jorden ännu: placera den i Verklig plats (menyn Karta, I) först.
+Open a GTFS zip…	Öppna en GTFS-zip…
+A folder…	En mapp…
+A GTFS feed unpacked into a folder	Ett GTFS-dataflöde uppackat i en mapp
+Day	Dag
+The busiest weekday, every day	Den mest trafikerade vardagen, varje dag
+The weekday of the feed with the most trips; its tours run every day	Dataflödets vardag med flest turer; dess omlopp körs varje dag
+Weekdays, Saturday and Sunday	Vardagar, lördag och söndag
+The busiest of each, each with its own tours (Sunday's on holidays too)	Den mest trafikerade av varje, var och en med egna omlopp (söndagens även på helgdagar)
+On a date	På ett datum
+No such day in the feed's calendar	Ingen sådan dag i dataflödets kalender
+Place stops at the nearest road	Placera hållplatser vid närmaste väg
+Each stop at the kerb of the road beside it, on the side its buses go, as one placed by hand; a stop with no road within 25 m is left out. Off: each where the feed has it.	Varje hållplats vid trottoarkanten på vägen intill, på den sida dess bussar kör, som en satt för hand; en hållplats utan väg inom 25 m utelämnas. Av: var och en där dataflödet har den.
+Leave out stops nearer the map's edge than	Utelämna hållplatser närmare kartans kant än
+Make lines, trips and tours	Skapa linjer, turer och omlopp
+A line for each route, a trip for each way it goes through the map's stops (the way found along the roads), and the day's departures put into tours	En linje för varje rutt, en tur för varje väg den går genom kartans hållplatser (vägen hittas längs vägarna), och dagens avgångar läggs i omlopp
+Timetable from stop_times (exact)	Tidtabell från stop_times (exakt)
+Each departure at the feed's own time, the times at the stops too	Varje avgång på dataflödets egen tid, tiderna vid hållplatserna också
+By headway (first to last, evenly)	Efter turtäthet (från första till sista, jämnt)
+As many departures as the feed has, spread evenly from its first to its last	Lika många avgångar som dataflödet har, jämnt fördelade från den första till den sista
+Stop object	Hållplatsobjekt
+none in the catalogue	ingen i katalogen
+Stops on the map:	Hållplatser på kartan:
+off it	utanför den
+None of the chosen routes' stops on that day lie on the map	Ingen av de valda rutternas hållplatser den dagen ligger på kartan
+A real place? Map > Real place: find it, load the satellite and the terrain, then Generate the map from OpenStreetMap (+ LiDAR) builds its roads, buildings, trees, water and stops.	En verklig plats? Karta > Verklig plats: hitta den, ladda satelliten och terrängen, sedan bygger Generera kartan från OpenStreetMap (+ LiDAR) vägar, byggnader, träd, vatten och hållplatser.
+The selection copied again and again, each copy a step on from the one before: the green ghosts show where they go	Markeringen kopieras om och om igen, varje kopia ett steg vidare från den förra: de gröna spökena visar vart de hamnar
+From one copy to the next: east, north and up	Från en kopia till nästa: öst, nord och upp
+Each copy turned this much more than the one before, round its own middle	Varje kopia vriden så mycket mer än den förra, runt sin egen mitt
+Grow each	Låt varje växa
+Each object copy this much bigger than the one before (scaled copies of its type are made, as the scale handles make them)	Varje objektkopia så mycket större än den förra (skalade kopior av dess typ görs, som skalhandtagen gör dem)
+The copies follow a road and turn as it does: the selected road (it is not copied), else the nearest one	Kopiorna följer en väg och vrider sig med den: den markerade vägen (den kopieras inte), annars den närmaste
+every 	var 
+selected	markerat
+copies, one undo step	kopior, ett steg för att ångra
+Make the copies	Gör kopiorna
+Select what is to be copied	Markera det som ska kopieras
+Made:	Gjort:
+Each selected object turned, tilted, grown and moved by its own random amount, up to these (a wood, rocks, a car park that looks lived in)	Varje markerat objekt vridet, lutat, förstorat och flyttat med ett eget slumpmått, upp till dessa (en skog, stenar, en parkering som ser bebodd ut)
+Tilt	Lutning
+From the smaller to the larger, 1 being as it is (scaled copies of its type are made)	Från den mindre till den större, 1 är som det är (skalade kopior av dess typ görs)
+One undo step; again for another throw	Ett steg för att ångra; igen för ett annat kast
+Select some objects	Markera några objekt
+Randomized:	Slumpat:
+Select what is to stay in sight first	Markera först det som ska stanna kvar i sikte
+shows it all again	visar allt igen
+Choose an object in the catalogue first	Välj ett objekt i katalogen först
+Copies of the selection with an offset, a turn and a size step, or along a road	Kopior av markeringen med förskjutning, vridning och storlekssteg, eller längs en väg
+Random turns, tilts, sizes and places for the selected objects	Slumpmässiga vridningar, lutningar, storlekar och platser för de markerade objekten
+Replace with the chosen asset	Ersätt med den valda tillgången
+The selected objects become the object chosen in the catalogue, where they stand and turned as they were	De markerade objekten blir objektet som valts i katalogen, där de står och vridna som de var
+Not drawn and not picked until shown again; the map files are not changed	Ritas inte och väljs inte förrän det visas igen; kartfilerna ändras inte
+Only the selection stays in sight (isolate it)	Bara markeringen syns (isolera den)
+Everything hidden is drawn again	Allt dolt ritas igen
+Hidden things	Dolda saker
+Cordon	Avgränsning
+A box on the map: outside it nothing is drawn or picked. Only the view; the map is saved whole	En ruta på kartan: utanför den ritas eller väljs inget. Bara vyn; kartan sparas hel
+Cordon on	Avgränsning på
+Draw a cordon box first	Rita en avgränsningsruta först
+Draw a cordon box	Rita en avgränsningsruta
+Click two corners on the map, or drag from one to the other	Klicka två hörn på kartan, eller dra från det ena till det andra
+The box round what is selected, 10 m more each way	Rutan runt det som är markerat, 10 m mer åt varje håll
+Clear the cordon	Rensa avgränsningen
+The whole map in sight again	Hela kartan i sikte igen
+Click to show them all again	Klicka för att visa dem alla igen
+cordon	avgränsning
+The view is cut down to the cordon box. Click to see the whole map (right-click: more)	Vyn är nedskuren till avgränsningsrutan. Klicka för att se hela kartan (högerklick: mer)
+The cordon is off. Click to cut the view down to its box again (right-click: more)	Avgränsningen är av. Klicka för att skära ner vyn till rutan igen (högerklick: mer)
+A point cloud (LAS, LAZ, XYZ) or an elevation GeoTIFF laid on the map as its ground	Ett punktmoln (LAS, LAZ, XYZ) eller en höjd-GeoTIFF lagd på kartan som dess mark
+Road types…	Vägtyper…
+The roads whose type does not fit what the LiDAR measured	Vägarna vars typ inte stämmer med det LiDAR mätte
+LiDAR point clouds or elevation rasters	LiDAR-punktmoln eller höjdraster
+Reading the files…	Läser filerna…
+By its coordinates on the map's place on the Earth	Efter dess koordinater på kartans plats på jorden
+By its coordinates, moved by hand	Efter dess koordinater, flyttat för hand
+Its middle on the view's middle	Dess mitt på vyn mitt
+Its coordinate system is not known: its middle goes on the view's middle	Dess koordinatsystem är inte känt: dess mitt hamnar på vyn mitt
+The map is not placed on the Earth (Real place): its middle goes on the view's middle	Kartan är inte placerad på jorden (Verklig plats): dess mitt hamnar på vyn mitt
+The map has no tiles	Kartan har inga kartrutor
+no ground points fell on the map's tiles	inga markpunkter föll på kartans kartrutor
+Gathering the points…	Samlar punkterna…
+The LiDAR import stopped	LiDAR-importen stoppade
+The LiDAR could not be imported	LiDAR kunde inte importeras
+The LiDAR surface could not be kept with the map	LiDAR-ytan kunde inte sparas med kartan
+The cloud covers none of the map's terrain	Molnet täcker ingen av kartans terräng
+LiDAR laid on	LiDAR lagd på
+cells of ground	markceller
+Road types from LiDAR	Vägtyper från LiDAR
+Choose files…	Välj filer…
+Choose one or more files of one area. Classified clouds (ground = class 2) give the cleanest ground; LAZ is read as it is.	Välj en eller flera filer av ett område. Klassificerade moln (mark = klass 2) ger den renaste marken; LAZ läses som den är.
+points/m²	punkter/m²
+Coordinates	Koordinater
+No ground class: the lowest point of each cell is taken as the ground	Ingen markklass: den lägsta punkten i varje cell tas som mark
+Classes	Klasser
+Placement	Placering
+By coordinates	Efter koordinater
+Move by	Flytta med
+east 	öst 
+north 	nord 
+Blend at the edges	Blanda vid kanterna
+Heights	Höjder
+The map's (base taken off)	Kartans (basen avdragen)
+The height the map's fetched terrain was lowered by (or an earlier LiDAR import's) is taken off, so the ground lies near 0 m	Höjden som kartans hämtade terräng sänktes med (eller en tidigare LiDAR-imports) dras av, så marken ligger nära 0 m
+Above the sea	Över havet
+Raise by	Höj med
+Detail	Detalj
+Ground points only (class 2)	Bara markpunkter (klass 2)
+Roads and objects keep their heights: best done before building. The fine surface is kept with the map for the road types' fit.	Vägar och objekt behåller sina höjder: bäst gjort före byggandet. Den fina ytan sparas med kartan för vägtypernas passform.
+Measured:	Mätt:
+Few kerbs found: the edges are read from the asphalt	Få trottoarkanter hittade: kanterna läses från asfalten
+Recommended:	Rekommenderas:
+The road's type fits	Vägtypen passar
+▾ other fits	▾ andra passningar
+ · now	 · nu
+The map has no LiDAR yet: Terrain tool > Import LiDAR…	Kartan har ingen LiDAR ännu: verktyget Terräng > Importera LiDAR…
+Look at every road	Titta på varje väg
+Apply all	Verkställ alla
+Roads given another type:	Vägar som fick en annan typ:
+Each road read across every 3 m: kerbs, the asphalt's width and the footways, compared with the road types of the catalogue	Varje väg läst var 3:e m: trottoarkanter, asfaltens bredd och gångbanorna, jämförda med katalogens vägtyper
+Every road the LiDAR covers has a type that fits	Varje väg som LiDAR täcker har en typ som passar
+Measured	Mätt
+Recommended	Rekommenderas
+Download OSM for the map's area	Ladda ner OSM för kartans område
+Find the map's place above first	Hitta kartans plats ovan först
+Open a file (.osm, .json)…	Öppna en fil (.osm, .json)…
+areas	områden
+the map's surface is used (heights of ground, buildings and trees)	kartans yta används (höjder för mark, byggnader och träd)
+LiDAR: none for this map (Map → LiDAR… imports it); OSM alone is used	LiDAR: ingen för den här kartan (Karta → LiDAR… importerar den); bara OSM används
+Reading the installation's models	Läser installationens modeller
+building models	byggnadsmodeller
+tree models	trädmodeller
+street furniture models	modeller för gatumöbler
+ground textures	marktexturer
+asphalt found	asfalt hittad
+no asphalt texture	ingen asfalttextur
+A street lamp model was found	En gatlyktsmodell hittades
+No street lamp model: openMapper's own lamp is made	Ingen gatlyktsmodell: openMappers egen lampa görs
+What to make	Vad som ska göras
+Roads and junctions	Vägar och korsningar
+Footpaths and cycleways	Gångbanor och cykelbanor
+Zebra crossings at junctions	Övergångsställen vid korsningar
+Street lamps	Gatlyktor
+Along every street at its kerb, both sides of wide and divided ones; OSM's own lamps where a street has them. Without a lamp model in the installation, openMapper's own lamp that lights up at night	Längs varje gata vid trottoarkanten, på båda sidor av breda och separerade; OSM:s egna lyktor där en gata har dem. Utan en lampmodell i installationen görs openMappers egen lampa, som lyser på natten
+Benches, bins, hydrants, bollards, post boxes	Bänkar, papperskorgar, brandposter, pollare, brevlådor
+Where OSM has them, turned to the street; each with a fitting model of the installation	Där OSM har dem, vända mot gatan; var och en med en passande modell från installationen
+Fences and walls	Staket och murar
+Where OSM draws them, with the installation's fence and wall splines; cut where they would cross a road	Där OSM ritar dem, med installationens staket- och mursplines; kapade där de skulle korsa en väg
+Bus and tram stops	Buss- och spårvagnshållplatser
+Buildings from OSM footprints (with their parts)	Byggnader från OSM-fotavtryck (med sina delar)
+Make 3D buildings (heights, roof shapes)	Gör 3D-byggnader (höjder, takformer)
+library models where they fit	biblioteksmodeller där de passar
+0: every building made from its footprint. Higher: a model of the installation is put where its size fits the footprint this well	0: varje byggnad gjord från sitt fotavtryck. Högre: en modell från installationen sätts där dess storlek passar fotavtrycket så här väl
+Woods, parks, tree rows, hedges	Skogar, parker, trädrader, häckar
+trees a hectare in woods	träd per hektar i skogen
+Where LiDAR does not show the crowns themselves	Där LiDAR inte visar kronorna själva
+Trees along residential streets	Träd längs bostadsgator
+In the verge behind the sidewalk, where there is room before the houses	I grönremsan bakom gångbanan, där det finns plats före husen
+Paint the ground by land use	Måla marken efter markanvändning
+Grass in parks and lawns, forest floor in woods, fields, sand, gravel by railways: with the installation's ground textures, each on its own layer	Gräs i parker och gräsmattor, skogsbotten i skogar, åkrar, sand, grus vid spår: med installationens marktexturer, var och en på sitt eget lager
+The map has no LiDAR surface (Map → LiDAR…)	Kartan har ingen LiDAR-yta (Karta → LiDAR…)
+Left-hand traffic	Vänstertrafik
+Variation 	Variant 
+The same variation gives the same map every time; another one picks other models and turns	Samma variant ger samma karta varje gång; en annan väljer andra modeller och vridningar
+Plan, then generate	Planera, sedan generera
+Work out the plan	Räkna ut planen
+How it was read	Hur det lästes
+Generate (one undo step)	Generera (ett steg för att ångra)
+Import roads by hand instead (types per road class, bus lines)…	Importera vägar för hand i stället (typer per vägklass, busslinjer)…
+Download failed:	Hämtningen misslyckades:
+The plan could not be made (see the log)	Planen kunde inte göras (se loggen)
+LiDAR	LiDAR
+Load the terrain heights first (Real place): the roads follow the ground as it is when they are built.	Ladda terränghöjderna först (Verklig plats): vägarna följer marken som den är när de byggs.
+Objects only	Bara objekt
+Splines	Splines
+Roads and splines only	Bara vägar och splines
+hidden	dolt
+Show all	Visa alla
+Selection sets	Markeringsuppsättningar
+Save the selection as a set	Spara markeringen som en uppsättning
+Kept until the map is closed: a click selects it again (Shift: adds it). Unlike a group, its things are picked one by one as before	Sparad tills kartan stängs: ett klick markerar den igen (Shift: lägger till den). Till skillnad från en grupp väljs dess saker en och en som förut
+Select something first	Markera något först
+Select it again (Shift: add it to the selection)	Markera den igen (Shift: lägg till i markeringen)
+Forget this set	Glöm den här uppsättningen
+Saved as	Sparad som
+Hidden: click to show it	Dolt: klicka för att visa
+Partly hidden: click to hide all of it	Delvis dolt: klicka för att dölja allt
+Click to hide it in the view (the map files are not changed)	Klicka för att dölja det i vyn (kartfilerna ändras inte)
+Hide or show it	Dölj eller visa
+Hide or show all of them	Dölj eller visa alla
+Replace the selection with the chosen asset	Ersätt markeringen med den valda tillgången
+Custom shape: draw on the map	Egen form: rita på kartan
+Custom shape from the selected splines	Egen form från de markerade splinesen
+Generate the map from OpenStreetMap…	Generera kartan från OpenStreetMap…
+Import GTFS…	Importera GTFS…
+Cordon on / off	Avgränsning på / av
+Suggest types for all roads from LiDAR	Föreslå typer för alla vägar från LiDAR
+Original	Original
+look:	utseende:
+Looks — click one to put it on	Utseenden — klicka på ett för att sätta på det
+Put on:	Sätt på:
+all of this kind on the map	alla av det här slaget på kartan
+Every object on the map of the same file as the selected ones	Varje objekt på kartan av samma fil som de markerade
+Select the objects to put the look on first	Markera först objekten som utseendet ska sättas på
+This object has no textures to change.	Det här objektet har inga texturer att ändra.
+Before	Före
+After	Efter
+Another picture…	En annan bild…
+Put a picture of your own in its place (or drop one onto this window): it is made the original's size	Sätt en egen bild i dess ställe (eller släpp en på det här fönstret): den görs i originalets storlek
+Own picture off	Egen bild av
+Hue	Nyans
+Saturation	Mättnad
+Brightness	Ljusstyrka
+Contrast	Kontrast
+Laid over the picture, its light and dark kept: a white sign takes the colour, its black letters stay black	Lagt över bilden, dess ljusa och mörka behålls: en vit skylt tar färgen, dess svarta bokstäver förblir svarta
+left–right	vänster–höger
+up–down	upp–ner
+As the original	Som originalet
+New look:	Nytt utseende:
+The pictures as changed here saved as a look of their own (the original is not touched) and put on the objects chosen above	Bilderna som ändrats här sparade som ett eget utseende (originalet rörs inte) och satta på objekten valda ovan
+Save as new look	Spara som nytt utseende
+A look of that name is there already	Ett utseende med det namnet finns redan
+Look saved:	Utseende sparat:
+Every object wearing this look changes with it	Varje objekt som bär det här utseendet ändras med det
+Save into	Spara i
+Delete look	Ta bort utseende
+The objects wearing it go back to the original	Objekten som bär det går tillbaka till originalet
+Delete its files?	Ta bort dess filer?
+The original stays as it is: changes are saved as a look of its own.	Originalet förblir som det är: ändringar sparas som ett eget utseende.
+Custom shapes	Egna former
+A surface of your own (a square, a platform, a pavement, an island): click its outline on the map, or pick roads or kerbs first and make it between them. Its vertices, texture, Flip UV and Fit To Mesh are on the right once it is made	En egen yta (ett torg, en plattform, en beläggning, en refug): klicka dess kontur på kartan, eller välj vägar eller trottoarkanter först och gör den mellan dem. Dess hörn, textur, Flip UV och Fit To Mesh finns till höger när den är gjord
+Click the hole's vertices inside the shape, one after another round it	Klicka hålets hörn inne i formen, ett efter ett runt det
+Click the shape's vertices on the ground or a road, one after another round it	Klicka formens hörn på marken eller en väg, ett efter ett runt den
+The first vertex clicked again, or Enter, closes the outline. A right click, Esc or Backspace takes the last vertex back	Första hörnet klickat igen, eller Enter, sluter konturen. Ett högerklick, Esc eller Backspace tar tillbaka det sista hörnet
+Vertices:	Hörn:
+Close the outline (Enter)	Slut konturen (Enter)
+Last vertex back (Esc)	Sista hörnet tillbaka (Esc)
+Stop drawing: no shape is made	Sluta rita: ingen form görs
+Then: drag its vertices, Ctrl+click on an edge adds one, Tab when done. Its texture, Flip UV and Fit To Mesh are in the properties on the right	Sedan: dra dess hörn, Ctrl+klick på en kant lägger till ett, Tab när du är klar. Dess textur, Flip UV och Fit To Mesh finns i egenskaperna till höger
+Flip U	Flip U
+Flip the texture left to right (mirror along U); again to put it back	Spegla texturen vänster till höger (spegel längs U); igen för att lägga tillbaka den
+Flip V	Flip V
+Flip the texture top to bottom (mirror along V); again to put it back	Spegla texturen uppifrån och ner (spegel längs V); igen för att lägga tillbaka den
+Place the map on the Earth first (Map > Real place)	Placera kartan på jorden först (Karta > Verklig plats)

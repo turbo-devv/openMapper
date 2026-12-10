@@ -5509,3 +5509,467 @@ Place buildings and trees with Objects	วางอาคารและต้�
 Add a start point and bus stops with Game logic	เพิ่มจุดเริ่มต้นและป้ายรถเมล์ด้วย ตรรกะเกม
 Drive it in openOMSI with Test drive	ขับในแผนที่ใน openOMSI ด้วย ทดลองขับ
 What you build follows the ground: roads, paths and tracks take its height (off: they run level from where they start)	สิ่งที่สร้างตามพื้นดิน: ถนน ทางเดิน และรางใช้ความสูงของพื้น (ปิด: วิ่งระดับเดียวจากจุดเริ่ม)
+Connect these two paths	ต่อสองเส้นนี้เข้าด้วยกัน
+Select one path, then the other with Shift+click	เลือกเส้นทางหนึ่ง แล้ว Shift+คลิกอีกเส้น
+A new spline is laid between a free path of each, so those paths meet. The splines themselves are not linked. This is not J	Spline ใหม่ถูกวางระหว่างเส้นทางที่ว่างของแต่ละเส้น เพื่อให้เส้นทางมาบรรจบกัน ตัว Spline ไม่ได้ถูกเชื่อม นี่ไม่ใช่ J
+These two have no path	สองเส้นนี้ไม่มีเส้นทาง
+UV layout of the building	ผัง UV ของอาคาร
+Export the building	ส่งออกอาคาร
+Files written:	ไฟล์ที่เขียนแล้ว:
+the selected building is now a copy of its own to paint (Textures and looks puts the painted picture on)	อาคารที่เลือกตอนนี้เป็นสำเนาของตัวเองสำหรับระบาย (พื้นผิวและรูปลักษณ์จะนำภาพที่ระบายไปสวม)
+The building could not be exported	ส่งออกอาคารไม่ได้
+Select an object to change its textures	เลือกวัตถุเพื่อเปลี่ยนพื้นผิว
+Look put on:	สวมรูปลักษณ์แล้ว:
+Look deleted; back to the original:	ลบรูปลักษณ์แล้ว กลับเป็นต้นฉบับ:
+The look could not be deleted	ลบรูปลักษณ์ไม่ได้
+Export tiles	ส่งออกไทล์
+This object has no openMapper source	วัตถุนี้ไม่มีต้นทาง openMapper
+painted	ระบายแล้ว
+Hide the selection	ซ่อนสิ่งที่เลือก
+Hide everything else (isolate the selection)	ซ่อนอย่างอื่นทั้งหมด (เหลือแต่สิ่งที่เลือก)
+Show everything hidden	แสดงทุกอย่างที่ซ่อน
+Paste special: copies with an offset, turn and size step…	วางแบบพิเศษ: สำเนาที่มีระยะเลื่อน การหมุน และขั้นขนาด…
+Hide everything else	ซ่อนอย่างอื่นทั้งหมด
+Paste special…	วางแบบพิเศษ…
+Randomize…	สุ่ม…
+Cordon to the selection	คอร์ดอนตามสิ่งที่เลือก
+Cordon off: the whole map	ปิดคอร์ดอน: ทั้งแผนที่
+Paths through this junction…	เส้นทางผ่านทางแยกนี้…
+Textures and looks…	พื้นผิวและรูปลักษณ์…
+Export the building (OBJ)…	ส่งออกอาคาร (OBJ)…
+UV layout to paint…	ผัง UV สำหรับระบาย…
+Export as OBJ or .x…	ส่งออกเป็น OBJ หรือ .x…
+Back as last saved	กลับเป็นตอนที่บันทึครั้งล่าสุด
+Only the selection stays in sight, as Hammer's isolate; the map files are not changed	เหลือแต่สิ่งที่เลือกในสายตา เหมือน Isolate ของ Hammer ไฟล์แผนที่ไม่เปลี่ยน
+Everything hidden is drawn again (and selected, when it is a handful)	สิ่งที่ซ่อนถูกวาดอีกครั้ง (และถูกเลือก ถ้ามีไม่มาก)
+Copies of the selection with an offset, a turn and a size step, or along a road; one undo step	สำเนาของสิ่งที่เลือก พร้อมระยะเลื่อน การหมุน และขั้นขนาด หรือตามแนวถนน เลิกทำได้ขั้นเดียว
+Each selected object turned, tilted, grown and moved by its own random amount	วัตถุที่เลือกแต่ละชิ้นถูกหมุน เอียง ขยาย และเลื่อนด้วยค่าสุ่มของตัวเอง
+Outside a box round the selection nothing is drawn or picked; only the view, the map is saved whole	นอกกรอบรอบสิ่งที่เลือก จะไม่มีการวาดหรือเลือก มีแต่มุมมอง แผนที่ถูกบันทึกทั้งผืน
+The cordon box goes: everything is drawn again	กรอบคอร์ดอนหายไป: ทุกอย่างถูกวาดอีกครั้ง
+Its looks (texture variants) side by side; one click puts one on, or change a picture of it	รูปลักษณ์ (รูปแบบพื้นผิว) วางเรียงกัน คลิกครั้งเดียวสวมหนึ่งแบบ หรือเปลี่ยนภาพของมัน
+The made building as a Wavefront OBJ with its textures (PNG)	อาคารที่สร้าง เป็น Wavefront OBJ พร้อมพื้นผิว (PNG)
+This building becomes a copy of its own with one texture; its UV layout (2048 px PNG) and that texture are written to paint on	อาคารนี้กลายเป็นสำเนาของตัวเองที่มีพื้นผิวเดียว ผัง UV (PNG 2048 px) และพื้นผิวนั้นถูกเขียนไว้ให้ระบาย
+The tile's ground, roads and objects written as an OBJ or DirectX .x model	พื้นดิน ถนน และวัตถุของไทล์ถูกเขียนเป็นโมเดล OBJ หรือ DirectX .x
+This tile alone read again from the saved map: its changes since go, the other tiles keep theirs (Undo brings them back)	อ่านไทล์นี้ใหม่จากแผนที่ที่บันทึกไว้เท่านั้น การเปลี่ยนแปลงหลังจากนั้นหายไป ไทล์อื่นคงของตัวเอง (เลิกทำจะนำกลับมา)
+No changes since it was saved	ไม่มีการเปลี่ยนแปลงตั้งแต่บันทึก
+Visibility	การมองเห็น
+Hide it, hide everything else, lock it, cut the view down to it	ซ่อนมัน ซ่อนอย่างอื่นทั้งหมด ล็อกมัน ตัดมุมมองให้เหลือมัน
+The view is cut down to the cordon; the status bar turns it off	มุมมองถูกตัดเหลือคอร์ดอน แถบสถานะปิดได้
+No road within 60 m to put the copies along	ไม่มีถนนในระยะ 60 ม. ให้วางสำเนาตามแนว
+No copies to make	ไม่มีสำเนาให้สร้าง
+Paste special	วางแบบพิเศษ
+Randomize	สุ่ม
+Cordon: click one corner on the map, then the other (or drag); Esc calls it off	คอร์ดอน: คลิกมุมหนึ่งบนแผนที่ แล้วคลิกอีกมุม (หรือลาก) Esc ยกเลิก
+The cordon box is too small	กรอบคอร์ดอนเล็กเกินไป
+Set	ชุด
+Stops placed:	ป้ายที่วางแล้ว:
+already there:	มีอยู่แล้ว:
+no road near:	ไม่มีถนนใกล้ ๆ:
+off the map:	นอกแผนที่:
+trips:	เที่ยว:
+found their way:	หาทางได้:
+tours:	รอบเดินรถ:
+departures:	การออกเดินทาง:
+Stops from GTFS	ป้ายจาก GTFS
+Import GTFS	นำเข้า GTFS
+Lines from GTFS	เส้นทางจาก GTFS
+not given	ไม่ได้ระบุ
+latitude / longitude	ละติจูด / ลองจิจูด
+not supported: placed at the view	ไม่รองรับ: วางที่กลางมุมมอง
+never classified	ไม่เคยจำแนก
+unclassified	ไม่จำแนก
+low vegetation	พืชเตี้ย
+medium vegetation	พืชปานกลาง
+high vegetation	พืชสูง
+building	อาคาร
+noise	สัญญาณรบกวน
+rail	ราง
+road surface	ผิวถนน
+bridge deck	พื้นสะพาน
+high noise	สัญญาณรบกวนแรง
+class	คลาส
+the cloud cannot be placed on the map	วางกลุ่มจุดบนแผนที่ไม่ได้
+the cloud is empty	กลุ่มจุดว่าง
+the cloud lies outside the map's tiles	กลุ่มจุดอยู่นอกไทล์ของแผนที่
+Import LiDAR	นำเข้า LiDAR
+Road type from LiDAR	ประเภทถนนจาก LiDAR
+street lamps	โคมไฟถนน
+benches	ม้านั่ง
+bins	ถังขยะ
+hydrants	หัวดับเพลิง
+bollards	หลักกั้น
+post boxes	ตู้ไปรษณีย์
+bicycle stands	ที่จอดจักรยาน
+fields	ทุ่ง
+grass	หญ้า
+forest floor	พื้นป่า
+sand	ทราย
+gravel	กรวด
+Ground from LiDAR	พื้นดินจาก LiDAR
+No asphalt texture was found in the installation's Texture folder: roads were left out	ไม่พบพื้นผิวแอสฟัลต์ในโฟลเดอร์ Texture ของชุดติดตั้ง: ไม่ได้สร้างถนน
+No track spline in the catalogue: rails and tram tracks were left out	ไม่มีสไปลน์รางในแค็ตตาล็อก: ไม่ได้สร้างรางรถไฟและรางรถราง
+Map generator: objects	ตัวสร้างแผนที่: วัตถุ
+Map generator	ตัวสร้างแผนที่
+Ground layer for the map generator	ชั้นพื้นดินสำหรับตัวสร้างแผนที่
+Ground by land use	พื้นดินตามการใช้ที่ดิน
+roads	ถนน
+divided	มีเกาะกลาง
+made	กำลังสร้าง
+water areas	แหล่งน้ำ
+crossings	ทางข้าม
+fences and walls	รั้วและกำแพง
+ground areas painted	พื้นที่ดินที่ระบายแล้ว
+Vegetation	พืชพรรณ
+Street lamps, furniture and street trees	โคมไฟถนน เฟอร์นิเจอร์ถนน และต้นไม้ริมถนน
+Plan ready	แผนพร้อมแล้ว
+Roads:	ถนน:
+lamps and furniture:	โคมไฟและเฟอร์นิเจอร์:
+fences and walls:	รั้วและกำแพง:
+tracks:	ราง:
+buildings made:	อาคารที่สร้างแล้ว:
+ground painted by land use	พื้นดินที่ระบายตามการใช้ที่ดิน
+streets	ถนนในเมือง
+divided (two carriageways made one)	มีเกาะกลาง (สองช่องทางรถรวมเป็นถนนเดียว)
+lanes from tags	ช่องจราจรจากแท็ก
+measured on LiDAR	วัดจาก LiDAR
+Slip roads merging:	ทางเชื่อมที่บรรจบ:
+[switch] but no path sets the points ([switchdir])	มี [switch] แต่ไม่มีเส้นทางใดกำหนดตำแหน่งประแจ ([switchdir])
+[switchdir] on path	[switchdir] บนเส้นทาง
+that is no track	ไม่ใช่ราง
+only one path sets the points: the train cannot be sent the other way	มีเส้นทางเดียวที่กำหนดตำแหน่งประแจ: ส่งรถไฟไปอีกทางไม่ได้
+every [switchdir] is	[switchdir] ทุกตัวเท่ากัน
+the points never change	ประแจไม่เคยเปลี่ยน
+the paths that set the points do not part at one point	เส้นทางที่กำหนดตำแหน่งประแจไม่ได้แยกจากจุดเดียว
+tracks go on, no switch sets which	รางวิ่งต่อไป ไม่มีประแจกำหนดว่าไปทางไหน
+Tracks ending in the open	รางที่สิ้นสุดลอย ๆ
+Switch branches leading nowhere	แขนงประแจที่ไม่ไปไหน
+Switches whose data cannot work	ประแจที่ข้อมูลใช้การไม่ได้
+Tracks parting without a switch	รางที่แยกโดยไม่มีประแจ
+A track ends here joined to no other (the ends must meet within 1.5 m, running on within 40°), away from the edge of the map and from any buffer stop: a tram or train runs off its end. Join it to the track it should run on into, or put a buffer stop there.	รางสิ้นสุดตรงนี้โดยไม่ต่อกับรางอื่น (ปลายต้องบรรจบกันภายใน 1.5 ม. และทิศทางวิ่งภายใน 40°) ห่างจากขอบแผนที่และจากตัวหยุดท้ายราง: รถรางหรือรถไฟจะวิ่งหลุดปลาย ต่อเข้ากับรางที่ควรวิ่งต่อไป หรือวางตัวหยุดท้ายรางไว้ที่นั่น
+A branch of a switch object leads on to no track: a train sent that way runs off its end. Lay a track from the branch, or draw the track off another one so that openMapper lays the switch.	แขนงหนึ่งของวัตถุประแจไม่ต่อไปยังรางใด: รถไฟที่ส่งไปทางนั้นจะวิ่งหลุดปลาย วางรางจากแขนง หรือวาดรางแยกจากอีกรางหนึ่งเพื่อให้ openMapper วางประแจ
+A switch object's file is not right: its paths set the points ([switchdir] after a [path]) so that the game cannot send a train both ways. It needs at least two tracks parting at its toe, each with its own [switchdir] within the [switch]'s positions. Use another switch, or put the file right.	ไฟล์ของวัตถุประแจไม่ถูกต้อง: เส้นทางกำหนดตำแหน่งประแจ ([switchdir] หลัง [path]) จนเกมส่งรถไฟได้ไม่ครบสองทาง ต้องมีรางอย่างน้อยสองเส้นที่แยกจากปลายประแจ แต่ละเส้นมี [switchdir] ของตัวเองภายในตำแหน่งของ [switch] ใช้ประแจอื่น หรือแก้ไฟล์
+Two or more tracks go on from the end of one, and no switch object stands there to set which: trams and trains cannot be sent one way or the other. Draw the branch off the track with the Tracks tool (it lays a switch), or put a switch object there and join the tracks to it.	รางสองเส้นขึ้นไปวิ่งต่อจากปลายรางหนึ่ง และไม่มีวัตถุประแจยืนอยู่เพื่อกำหนดทาง: ส่งรถรางและรถไฟไปทางใดทางหนึ่งไม่ได้ วาดแขนงแยกจากรางด้วยเครื่องมือราง (มันจะวางประแจ) หรือวางวัตถุประแจไว้ที่นั่นแล้วต่อรางเข้ากับมัน
+Tile back as saved	ไทล์กลับเป็นตอนที่บันทึก
+The tile has no saved file to go back to	ไทล์ไม่มีไฟล์ที่บันทึกไว้ให้ย้อนกลับ
+Tile back as saved:	ไทล์กลับเป็นตอนที่บันทึก:
+Tools (the left bar)	เครื่องมือ (แถบซ้าย)
+Toolbox of presets…	กล่องเครื่องมือพรีเซ็ต…
+Save the selection as a preset…	บันทึกสิ่งที่เลือกเป็นพรีเซ็ต…
+Editors	ตัวแก้ไข
+Paths through a junction object…	เส้นทางผ่านวัตถุทางแยก…
+The top bar	แถบบน
+From the real world	จากโลกจริง
+Real place: satellite, terrain, OSM…	สถานที่จริง: ดาวเทียม ภูมิประเทศ OSM…
+Import LiDAR…	นำเข้า LiDAR…
+This map	แผนที่นี้
+Check and fix	ตรวจและแก้
+Road types from LiDAR…	ประเภทถนนจาก LiDAR…
+Drive it	ขับดู
+Transit	ขนส่งสาธารณะ
+Import GTFS (stops, lines, timetable)…	นำเข้า GTFS (ป้าย เส้นทาง ตารางเวลา)…
+On the road	บนถนน
+Draw custom shape	วาดรูปทรงกำหนดเอง
+Primitives and lamps	รูปพื้นฐานและโคมไฟ
+Export tiles as OBJ or DirectX .x…	ส่งออกไทล์เป็น OBJ หรือ DirectX .x…
+Click a tile, Shift+click to add more. Writes the ground and every object, road and row of objects on those tiles into one OBJ for Blender, or one DirectX .x (choose the type in the file dialog).	คลิกไทล์ Shift+คลิกเพื่อเพิ่ม พื้นดินและวัตถุ ถนน และแถววัตถุบนไทล์เหล่านั้นถูกเขียนเป็น OBJ เดียวสำหรับ Blender หรือ DirectX .x เดียว (เลือกชนิดในกล่องโต้ตอบไฟล์)
+Spray brush: paint trees or any objects	แปรงพ่น: ระบายต้นไม้หรือวัตถุใดก็ได้
+Change the object's pictures or put on another look of it: one model, as many looks as you like, for one object or every one of its kind	เปลี่ยนภาพของวัตถุหรือสวมรูปลักษณ์อื่น: โมเดลเดียว กี่รูปลักษณ์ก็ได้ สำหรับวัตถุชิ้นเดียวหรือทุกชิ้นชนิดเดียวกัน
+Export OBJ…	ส่งออก OBJ…
+The building as a Wavefront OBJ with its textures (PNG)	อาคารเป็น Wavefront OBJ พร้อมพื้นผิว (PNG)
+UV layout…	ผัง UV…
+The selected building becomes a copy of its own with one texture (its look baked in; the others of its kind stay as they are), and its UV layout is written as a 2048 px PNG with that texture beside it: paint it, then put it on in Textures and looks	อาคารที่เลือกกลายเป็นสำเนาของตัวเองที่มีพื้นผิวเดียว (รูปลักษณ์ปัจจุบันถูกอบไว้ ชิ้นชนิดเดียวกันที่เหลือไม่เปลี่ยน) และผัง UV ถูกเขียนเป็น PNG 2048 px คู่กับพื้นผิวนั้น: ระบาย แล้วสวมในพื้นผิวและรูปลักษณ์
+Texture offset	ออฟเซตพื้นผิว
+Where along its textures the spline starts: the markings, sleepers or kerb stones slide along it (OMSI counts it on along a linked road)	จุดบนพื้นผิวที่สไปลน์เริ่ม: เส้นตีเส้น หมอนราง หรือหินขอบทางเลื่อนไปตามมัน (OMSI นับต่อไปตามถนนที่เชื่อม)
+Spray it with the brush	พ่นด้วยแปรง
+Paint it over the map with the mouse held down, scattered and turned at random (the Objects tool's spray brush)	ระบายลงบนแผนที่ขณะกดเมาส์ค้าง กระจายและหมุนแบบสุ่ม (แปรงพ่นของเครื่องมือวัตถุ)
+Add to the spray mix	เพิ่มในส่วนผสมที่พ่น
+Shift+click more assets in the grid to spray a mix	Shift+คลิกแอสเซ็ตอื่นในตารางเพื่อพ่นส่วนผสม
+Play the program: the drawing and the signal heads on the map show each second of it	เล่นโปรแกรม: ภาพวาดและหัวสัญญาณบนแผนที่แสดงทุกวินาที
+Stop: the map shows the lights as the game runs them again	หยุด: แผนที่แสดงไฟอีกครั้งตามที่เกมเดิน
+Drag a ball of one of them: the matching balls of the others beside it come along, and splines lying side by side stay parallel	ลากลูกกลมของอันหนึ่ง: ลูกกลมที่ตรงกันของอันที่อยู่ข้าง ๆ ตามมา และสไปลน์ที่วางคู่กันยังขนานกัน
+Custom shape between them	รูปทรงกำหนดเองระหว่างพวกมัน
+A custom shape filling the space between the selected splines (two kerbs, road edges), or what they close when they join round an outline. Its vertices, texture and Flip UV are then on the right	รูปทรงกำหนดเองที่เติมช่องระหว่างสไปลน์ที่เลือก (ขอบทางสองเส้น ขอบถนน) หรือส่วนที่ปิดเมื่อมันบรรจบเป็นเส้นรอบ แล้วจุดยอด พื้นผิว และ Flip UV จะอยู่ทางขวา
+Place the map on the Earth first (Real place: satellite, terrain, OSM…)	วางแผนที่บนโลกก่อน (สถานที่จริง: ดาวเทียม ภูมิประเทศ OSM…)
+Real place: satellite, terrain, OSM	สถานที่จริง: ดาวเทียม ภูมิประเทศ OSM
+Take out single-pixel spikes and pits	ตัดยอดแหลมและหลุมที่กว้างจุดเดียว
+A point of the data far above or below all the points round it (a building, a bridge or a hole the satellite saw) takes their height	จุดข้อมูลที่สูงหรือต่ำกว่าจุดรอบข้างมาก (อาคาร สะพาน หรือหลุมที่ดาวเทียมเห็น) จะได้ความสูงของจุดเหล่านั้น
+Lay lakes and rivers flat at their banks (OpenStreetMap)	วางทะเลสาบและแม่น้ำให้ราบตามตลิ่ง (OpenStreetMap)
+The water areas of OpenStreetMap are fetched with the heights; the ground under each is laid flat at the height of its banks	พื้นที่น้ำของ OpenStreetMap ถูกดึงมาพร้อมความสูง พื้นดินใต้น้ำแต่ละแห่งถูกวางราบที่ความสูงของตลิ่ง
+Generate the map from OpenStreetMap (+ LiDAR)	สร้างแผนที่จาก OpenStreetMap (+ LiDAR)
+Precise placement	วางตำแหน่งแม่นยำ
+Map point	จุดบนแผนที่
+The middle of what is selected in the view	กึ่งกลางของสิ่งที่เลือกในมุมมอง
+lies at	อยู่ที่
+latitude, longitude (paste from a web map)	ละติจูด ลองจิจูด (วางจากแผนที่เว็บ)
+Put it there	วางไว้ที่นั่น
+The map moves so that this point lies at these coordinates; its turn and scale stay	แผนที่เลื่อนให้จุดนี้อยู่ที่พิกัดเหล่านี้ การหมุนและมาตราส่วนคงเดิม
+Keep as point 1	จดจำเป็นจุดที่ 1
+Keep as point 2	จดจำเป็นจุดที่ 2
+Fit turn and scale to the two points	ปรับการหมุนและมาตราส่วนให้เข้ากับสองจุด
+scale	มาตราส่วน
+The two points lie on one another	สองจุดทับกัน
+Move the map by	เลื่อนแผนที่ไป
+South	ทิศใต้
+West	ทิศตะวันตก
+Metres on the ground to a metre of the map (1: true size)	เมตรบนพื้นดินต่อหนึ่งเมตรของแผนที่ (1: ขนาดจริง)
+True size	ขนาดจริง
+tiles show imagery made for an earlier placement.	ไทล์แสดงภาพที่ทำไว้สำหรับตำแหน่งเดิม.
+Make it again	ทำให้ใหม่
+Bus	รถบัส
+Trolleybus	รถรางไฟฟ้า
+Tram	รถราง
+Monday	วันจันทร์
+Tuesday	วันอังคาร
+Wednesday	วันพุธ
+Thursday	วันพฤหัสบดี
+Friday	วันศุกร์
+Saturday	วันเสาร์
+Sunday	วันอาทิตย์
+Reading the feed…	กำลังอ่านฟีด…
+stops near the map	ป้ายใกล้แผนที่
+routes through it	เส้นทางที่ผ่าน
+Could not read the feed	อ่านฟีดไม่ได้
+A transit agency's GTFS timetable (a .zip): its stops put down at the roads of the map, its routes made lines with their trips, and its departures of a day the lines' tours. Build the roads first.	ตารางเวลา GTFS ของหน่วยงานขนส่ง (ไฟล์ .zip): ป้ายถูกวางที่ถนนของแผนที่ เส้นทางกลายเป็นสายพร้อมเที่ยว และการออกเดินทางของวันหนึ่งเป็นรอบเดินรถของสาย สร้างถนนก่อน
+The map does not lie on the Earth yet: place it in Real place (Map menu, I) first.	แผนที่ยังไม่ได้อยู่บนโลก: วางในสถานที่จริง (เมนูแผนที่, I) ก่อน
+Open a GTFS zip…	เปิด zip ของ GTFS…
+A folder…	โฟลเดอร์…
+A GTFS feed unpacked into a folder	ฟีด GTFS ที่แตกใส่โฟลเดอร์แล้ว
+Day	วัน
+The busiest weekday, every day	วันธรรมดาที่หนาแน่นที่สุด ทุกวัน
+The weekday of the feed with the most trips; its tours run every day	วันธรรมดาของฟีดที่มีเที่ยวมากที่สุด รอบเดินรถของมันวิ่งทุกวัน
+Weekdays, Saturday and Sunday	วันธรรมดา วันเสาร์ และวันอาทิตย์
+The busiest of each, each with its own tours (Sunday's on holidays too)	วันที่หนาแน่นที่สุดของแต่ละชนิด แต่ละชนิดมีรอบเดินรถของตัวเอง (ของวันอาทิตย์ใช้ในวันหยุดด้วย)
+On a date	ในวันที่
+No such day in the feed's calendar	ไม่มีวันนั้นในปฏิทินของฟีด
+Place stops at the nearest road	วางป้ายที่ถนนที่ใกล้ที่สุด
+Each stop at the kerb of the road beside it, on the side its buses go, as one placed by hand; a stop with no road within 25 m is left out. Off: each where the feed has it.	แต่ละป้ายอยู่ที่ขอบทางของถนนข้าง ๆ ฝั่งที่รถบัสไป เหมือนวางด้วยมือ ป้ายที่ไม่มีถนนใน 25 ม. จะถูกข้าม ปิด: แต่ละป้ายอยู่ตรงที่ฟีดระบุ
+Leave out stops nearer the map's edge than	ข้ามป้ายที่ใกล้ขอบแผนที่กว่า
+Make lines, trips and tours	สร้างสาย เที่ยว และรอบเดินรถ
+A line for each route, a trip for each way it goes through the map's stops (the way found along the roads), and the day's departures put into tours	หนึ่งสายต่อหนึ่งเส้นทาง หนึ่งเที่ยวต่อหนึ่งทิศทางที่ผ่านป้ายของแผนที่ (หาทางตามถนนให้) และการออกเดินทางของวันถูกจัดเข้ารอบเดินรถ
+Timetable from stop_times (exact)	ตารางเวลาจาก stop_times (ตรงเวลา)
+Each departure at the feed's own time, the times at the stops too	แต่ละการออกเดินทางตรงเวลาของฟีด เวลาที่ป้ายก็เช่นกัน
+By headway (first to last, evenly)	ตามช่วงห่าง (จากคันแรกถึงคันสุดท้าย สม่ำเสมอ)
+As many departures as the feed has, spread evenly from its first to its last	จำนวนการออกเดินทางเท่ากับฟีด กระจายสม่ำเสมอจากคันแรกถึงคันสุดท้าย
+Stop object	วัตถุป้าย
+none in the catalogue	ไม่มีในแค็ตตาล็อก
+Stops on the map:	ป้ายบนแผนที่:
+off it	นอกแผนที่
+None of the chosen routes' stops on that day lie on the map	ไม่มีป้ายของเส้นทางที่เลือกในวันนั้นอยู่บนแผนที่
+A real place? Map > Real place: find it, load the satellite and the terrain, then Generate the map from OpenStreetMap (+ LiDAR) builds its roads, buildings, trees, water and stops.	สถานที่จริงหรือไม่ แผนที่ > สถานที่จริง: ค้นหา โหลดดาวเทียมและภูมิประเทศ แล้วสร้างแผนที่จาก OpenStreetMap (+ LiDAR) จะสร้างถนน อาคาร ต้นไม้ น้ำ และป้าย
+The selection copied again and again, each copy a step on from the one before: the green ghosts show where they go	สิ่งที่เลือกถูกคัดลอกซ้ำ ๆ แต่ละสำเนาเดินต่อจากอันก่อนหนึ่งขั้น เงาสีเขียวแสดงว่าจะไปอยู่ที่ไหน
+From one copy to the next: east, north and up	จากสำเนาหนึ่งถึงสำเนาถัดไป: ตะวันออก เหนือ และขึ้น
+Each copy turned this much more than the one before, round its own middle	แต่ละสำเนาหมุนเพิ่มจากอันก่อนเท่านี้ รอบกึ่งกลางของตัวเอง
+Grow each	ขยายแต่ละชิ้น
+Each object copy this much bigger than the one before (scaled copies of its type are made, as the scale handles make them)	สำเนาของวัตถุแต่ละชิ้นใหญ่กว่าอันก่อนเท่านี้ (สร้างสำเนาที่ปรับขนาดของชนิดนั้น เหมือนที่มือจับขนาดทำให้)
+The copies follow a road and turn as it does: the selected road (it is not copied), else the nearest one	สำเนาไปตามถนนและหมุนตามถนน: ถนนที่เลือก (ถนนนั้นไม่ถูกคัดลอก) ไม่เช่นนั้นใช้ถนนที่ใกล้ที่สุด
+every 	ทุก 
+selected	ที่เลือก
+copies, one undo step	สำเนา เลิกทำขั้นเดียว
+Make the copies	สร้างสำเนา
+Select what is to be copied	เลือกสิ่งที่จะคัดลอก
+Made:	สร้างแล้ว:
+Each selected object turned, tilted, grown and moved by its own random amount, up to these (a wood, rocks, a car park that looks lived in)	วัตถุที่เลือกแต่ละชิ้นถูกหมุน เอียง ขยาย และเลื่อนด้วยค่าสุ่มของตัวเอง ไม่เกินค่าเหล่านี้ (ป่า หิน ที่จอดรถที่ดูมีคนใช้)
+Tilt	เอียง
+From the smaller to the larger, 1 being as it is (scaled copies of its type are made)	จากเล็กกว่าไปใหญ่กว่า 1 คือคงเดิม (สร้างสำเนาที่ปรับขนาดของชนิดนั้น)
+One undo step; again for another throw	เลิกทำขั้นเดียว ทำอีกครั้งเพื่อสุ่มใหม่
+Select some objects	เลือกวัตถุบางชิ้น
+Randomized:	สุ่มแล้ว:
+Select what is to stay in sight first	เลือกสิ่งที่จะเหลือในสายตาก่อน
+shows it all again	แสดงทั้งหมดอีกครั้ง
+Choose an object in the catalogue first	เลือกวัตถุในแค็ตตาล็อกก่อน
+Copies of the selection with an offset, a turn and a size step, or along a road	สำเนาของสิ่งที่เลือก พร้อมระยะเลื่อน การหมุน และขั้นขนาด หรือตามแนวถนน
+Random turns, tilts, sizes and places for the selected objects	การหมุน การเอียง ขนาด และตำแหน่งแบบสุ่มของวัตถุที่เลือก
+Replace with the chosen asset	แทนที่ด้วยแอสเซ็ตที่เลือก
+The selected objects become the object chosen in the catalogue, where they stand and turned as they were	วัตถุที่เลือกกลายเป็นวัตถุที่เลือกในแค็ตตาล็อก อยู่ที่เดิมและหมุนเหมือนเดิม
+Not drawn and not picked until shown again; the map files are not changed	ไม่ถูกวาดและเลือกไม่ได้จนกว่าจะแสดงอีก ไฟล์แผนที่ไม่เปลี่ยน
+Only the selection stays in sight (isolate it)	เหลือแต่สิ่งที่เลือกในสายตา (แยกออกมา)
+Everything hidden is drawn again	สิ่งที่ซ่อนถูกวาดอีกครั้ง
+Hidden things	สิ่งที่ซ่อน
+Cordon	คอร์ดอน
+A box on the map: outside it nothing is drawn or picked. Only the view; the map is saved whole	กรอบบนแผนที่: นอกกรอบไม่มีการวาดหรือเลือก มีแต่มุมมอง แผนที่ถูกบันทึกทั้งผืน
+Cordon on	คอร์ดอนเปิด
+Draw a cordon box first	วาดกรอบคอร์ดอนก่อน
+Draw a cordon box	วาดกรอบคอร์ดอน
+Click two corners on the map, or drag from one to the other	คลิกสองมุมบนแผนที่ หรือลากจากมุมหนึ่งไปอีกมุม
+The box round what is selected, 10 m more each way	กรอบรอบสิ่งที่เลือก เพิ่มด้านละ 10 ม.
+Clear the cordon	ล้างคอร์ดอน
+The whole map in sight again	เห็นทั้งแผนที่อีกครั้ง
+Click to show them all again	คลิกเพื่อแสดงทั้งหมดอีกครั้ง
+cordon	คอร์ดอน
+The view is cut down to the cordon box. Click to see the whole map (right-click: more)	มุมมองถูกตัดเหลือกรอบคอร์ดอน คลิกเพื่อดูทั้งแผนที่ (คลิกขวา: เพิ่มเติม)
+The cordon is off. Click to cut the view down to its box again (right-click: more)	คอร์ดอนปิดอยู่ คลิกเพื่อตัดมุมมองเหลือกรอบอีกครั้ง (คลิกขวา: เพิ่มเติม)
+A point cloud (LAS, LAZ, XYZ) or an elevation GeoTIFF laid on the map as its ground	กลุ่มจุด (LAS, LAZ, XYZ) หรือ GeoTIFF ความสูง วางบนแผนที่เป็นพื้นดิน
+Road types…	ประเภทถนน…
+The roads whose type does not fit what the LiDAR measured	ถนนที่ประเภทไม่ตรงกับที่ LiDAR วัด
+LiDAR point clouds or elevation rasters	กลุ่มจุด LiDAR หรือแรสเตอร์ความสูง
+Reading the files…	กำลังอ่านไฟล์…
+By its coordinates on the map's place on the Earth	ตามพิกัดบนตำแหน่งของแผนที่บนโลก
+By its coordinates, moved by hand	ตามพิกัด เลื่อนด้วยมือ
+Its middle on the view's middle	กึ่งกลางของมันอยู่ที่กึ่งกลางมุมมอง
+Its coordinate system is not known: its middle goes on the view's middle	ไม่ทราบระบบพิกัด: กึ่งกลางไปอยู่ที่กึ่งกลางมุมมอง
+The map is not placed on the Earth (Real place): its middle goes on the view's middle	แผนที่ไม่ได้วางบนโลก (สถานที่จริง): กึ่งกลางไปอยู่ที่กึ่งกลางมุมมอง
+The map has no tiles	แผนที่ไม่มีไทล์
+no ground points fell on the map's tiles	ไม่มีจุดพื้นดินตกลงบนไทล์ของแผนที่
+Gathering the points…	กำลังรวบรวมจุด…
+The LiDAR import stopped	การนำเข้า LiDAR หยุดแล้ว
+The LiDAR could not be imported	นำเข้า LiDAR ไม่ได้
+The LiDAR surface could not be kept with the map	เก็บผิว LiDAR ไว้กับแผนที่ไม่ได้
+The cloud covers none of the map's terrain	กลุ่มจุดไม่คลุมภูมิประเทศของแผนที่เลย
+LiDAR laid on	วาง LiDAR บน
+cells of ground	ช่องพื้นดิน
+Road types from LiDAR	ประเภทถนนจาก LiDAR
+Choose files…	เลือกไฟล์…
+Choose one or more files of one area. Classified clouds (ground = class 2) give the cleanest ground; LAZ is read as it is.	เลือกไฟล์หนึ่งไฟล์ขึ้นไปของพื้นที่เดียวกัน กลุ่มจุดที่จำแนกแล้ว (พื้นดิน = คลาส 2) ให้พื้นดินสะอาดที่สุด LAZ อ่านตามที่เป็น
+points/m²	จุด/ม²
+Coordinates	พิกัด
+No ground class: the lowest point of each cell is taken as the ground	ไม่มีคลาสพื้นดิน: จุดต่ำสุดของแต่ละช่องถือเป็นพื้นดิน
+Classes	คลาส
+Placement	การวาง
+By coordinates	ตามพิกัด
+Move by	เลื่อนไป
+east 	ตะวันออก 
+north 	เหนือ 
+Blend at the edges	เกลี่ยที่ขอบ
+Heights	ความสูง
+The map's (base taken off)	ของแผนที่ (หักฐานแล้ว)
+The height the map's fetched terrain was lowered by (or an earlier LiDAR import's) is taken off, so the ground lies near 0 m	ความสูงที่ภูมิประเทศที่ดึงมาของแผนที่ถูกกดลง (หรือของการนำเข้า LiDAR ครั้งก่อน) ถูกหักออก จึงทำให้พื้นดินอยู่ใกล้ 0 ม.
+Above the sea	เหนือระดับน้ำทะเล
+Raise by	ยกขึ้น
+Detail	รายละเอียด
+Ground points only (class 2)	เฉพาะจุดพื้นดิน (คลาส 2)
+Roads and objects keep their heights: best done before building. The fine surface is kept with the map for the road types' fit.	ถนนและวัตถุคงความสูงของตัวเอง ควรทำก่อนสร้าง ผิวละเอียดถูกเก็บไว้กับแผนที่เพื่อจับคู่ประเภทถนน
+Measured:	วัดได้:
+Few kerbs found: the edges are read from the asphalt	พบขอบทางน้อย: อ่านขอบจากแอสฟัลต์
+Recommended:	แนะนำ:
+The road's type fits	ประเภทถนนเข้ากัน
+▾ other fits	▾ ตัวเลือกอื่นที่เข้ากัน
+ · now	 · ตอนนี้
+The map has no LiDAR yet: Terrain tool > Import LiDAR…	แผนที่ยังไม่มี LiDAR: เครื่องมือภูมิประเทศ > นำเข้า LiDAR…
+Look at every road	ดูถนนทุกสาย
+Apply all	ใช้ทั้งหมด
+Roads given another type:	ถนนที่ได้ประเภทอื่น:
+Each road read across every 3 m: kerbs, the asphalt's width and the footways, compared with the road types of the catalogue	อ่านถนนแต่ละสายทุก ๆ 3 ม.: ขอบทาง ความกว้างแอสฟัลต์ และทางเท้า เทียบกับประเภทถนนในแค็ตตาล็อก
+Every road the LiDAR covers has a type that fits	ถนนทุกสายที่ LiDAR คลุมมีประเภทที่เข้ากัน
+Measured	วัดได้
+Recommended	แนะนำ
+Download OSM for the map's area	ดาวน์โหลด OSM สำหรับพื้นที่ของแผนที่
+Find the map's place above first	หาตำแหน่งของแผนที่ด้านบนก่อน
+Open a file (.osm, .json)…	เปิดไฟล์ (.osm, .json)…
+areas	พื้นที่
+the map's surface is used (heights of ground, buildings and trees)	ใช้ผิวของแผนที่ (ความสูงของพื้นดิน อาคาร และต้นไม้)
+LiDAR: none for this map (Map → LiDAR… imports it); OSM alone is used	LiDAR: แผนที่นี้ไม่มี (แผนที่ → LiDAR… นำเข้าได้) ใช้เฉพาะ OSM
+Reading the installation's models	กำลังอ่านโมเดลของชุดติดตั้ง
+building models	โมเดลอาคาร
+tree models	โมเดลต้นไม้
+street furniture models	โมเดลเฟอร์นิเจอร์ถนน
+ground textures	พื้นผิวพื้นดิน
+asphalt found	พบแอสฟัลต์
+no asphalt texture	ไม่มีพื้นผิวแอสฟัลต์
+A street lamp model was found	พบโมเดลโคมไฟถนน
+No street lamp model: openMapper's own lamp is made	ไม่มีโมเดลโคมไฟถนน: สร้างโคมไฟของ openMapper เอง
+What to make	สิ่งที่จะสร้าง
+Roads and junctions	ถนนและทางแยก
+Footpaths and cycleways	ทางเดินและทางจักรยาน
+Zebra crossings at junctions	ทางม้าลายที่ทางแยก
+Street lamps	โคมไฟถนน
+Along every street at its kerb, both sides of wide and divided ones; OSM's own lamps where a street has them. Without a lamp model in the installation, openMapper's own lamp that lights up at night	ตามขอบทางของทุกถนน ทั้งสองฝั่งถนนที่กว้างและมีเกาะกลาง ที่ OSM มีโคมไฟของตัวเองก็ใช้ตามนั้น ถ้าชุดติดตั้งไม่มีโมเดลโคมไฟ จะวางโคมไฟของ openMapper ที่สว่างตอนกลางคืน
+Benches, bins, hydrants, bollards, post boxes	ม้านั่ง ถังขยะ หัวดับเพลิง หลักกั้น ตู้ไปรษณีย์
+Where OSM has them, turned to the street; each with a fitting model of the installation	ตรงที่ OSM มี หันเข้าหาถนน แต่ละอย่างใช้โมเดลที่เหมาะของชุดติดตั้ง
+Fences and walls	รั้วและกำแพง
+Where OSM draws them, with the installation's fence and wall splines; cut where they would cross a road	ตรงที่ OSM วาด ด้วยสไปลน์รั้วและกำแพงของชุดติดตั้ง ตัดตรงที่จะข้ามถนน
+Bus and tram stops	ป้ายรถบัสและรถราง
+Buildings from OSM footprints (with their parts)	อาคารจากเส้นขอบ OSM (พร้อมส่วนประกอบ)
+Make 3D buildings (heights, roof shapes)	สร้างอาคาร 3 มิติ (ความสูง รูปหลังคา)
+library models where they fit	โมเดลคลังที่ขนาดพอดี
+0: every building made from its footprint. Higher: a model of the installation is put where its size fits the footprint this well	0: ทุกอาคารสร้างจากเส้นขอบ สูงกว่านั้น: วางโมเดลของชุดติดตั้งตรงที่ขนาดพอดีกับเส้นขอบถึงระดับนี้
+Woods, parks, tree rows, hedges	ป่า สวนสาธารณะ แถวต้นไม้ พุ่มไม้
+trees a hectare in woods	ต้นไม้ต่อเฮกตาร์ในป่า
+Where LiDAR does not show the crowns themselves	ตรงที่ LiDAR ไม่แสดงเรือนยอดเอง
+Trees along residential streets	ต้นไม้ตามถนนที่อยู่อาศัย
+In the verge behind the sidewalk, where there is room before the houses	บนไหล่ทางหลังทางเท้า ตรงที่ยังมีที่ว่างก่อนถึงบ้าน
+Paint the ground by land use	ระบายพื้นดินตามการใช้ที่ดิน
+Grass in parks and lawns, forest floor in woods, fields, sand, gravel by railways: with the installation's ground textures, each on its own layer	หญ้าในสวนและสนามหญ้า พื้นป่าในป่า ทุ่ง ทราย กรวดข้างราง ด้วยพื้นผิวพื้นดินของชุดติดตั้ง แต่ละอย่างคนละชั้น
+The map has no LiDAR surface (Map → LiDAR…)	แผนที่ไม่มีผิว LiDAR (แผนที่ → LiDAR…)
+Left-hand traffic	รถชิดซ้าย
+Variation 	รูปแบบ 
+The same variation gives the same map every time; another one picks other models and turns	รูปแบบเดียวกันให้แผนที่เดิมทุกครั้ง อีกรูปแบบหนึ่งเลือกโมเดลและการหมุนอื่น
+Plan, then generate	วางแผนก่อน แล้วจึงสร้าง
+Work out the plan	จัดทำแผน
+How it was read	อ่านมาอย่างไร
+Generate (one undo step)	สร้าง (เลิกทำขั้นเดียว)
+Import roads by hand instead (types per road class, bus lines)…	นำเข้าถนนด้วยมือแทน (ประเภทตามชั้นถนน สายรถบัส)…
+Download failed:	ดาวน์โหลดไม่สำเร็จ:
+The plan could not be made (see the log)	จัดทำแผนไม่ได้ (ดูบันทึก)
+LiDAR	LiDAR
+Load the terrain heights first (Real place): the roads follow the ground as it is when they are built.	โหลดความสูงภูมิประเทศก่อน (สถานที่จริง): ถนนจะตามพื้นดินอย่างที่เป็นตอนสร้าง
+Objects only	เฉพาะวัตถุ
+Splines	สไปลน์
+Roads and splines only	เฉพาะถนนและสไปลน์
+hidden	ซ่อนอยู่
+Show all	แสดงทั้งหมด
+Selection sets	ชุดการเลือก
+Save the selection as a set	บันทึกสิ่งที่เลือกเป็นชุด
+Kept until the map is closed: a click selects it again (Shift: adds it). Unlike a group, its things are picked one by one as before	เก็บไว้จนกว่าจะปิดแผนที่: คลิกเพื่อเลือกอีกครั้ง (Shift: เพิ่ม) ไม่เหมือนกลุ่ม สิ่งในชุดยังถูกเลือกทีละชิ้นเหมือนเดิม
+Select something first	เลือกอะไรสักอย่างก่อน
+Select it again (Shift: add it to the selection)	เลือกอีกครั้ง (Shift: เพิ่มเข้าการเลือก)
+Forget this set	ลืมชุดนี้
+Saved as	บันทึกในชื่อ
+Hidden: click to show it	ซ่อนอยู่: คลิกเพื่อแสดง
+Partly hidden: click to hide all of it	ซ่อนบางส่วน: คลิกเพื่อซ่อนทั้งหมด
+Click to hide it in the view (the map files are not changed)	คลิกเพื่อซ่อนในมุมมอง (ไฟล์แผนที่ไม่เปลี่ยน)
+Hide or show it	ซ่อนหรือแสดง
+Hide or show all of them	ซ่อนหรือแสดงทั้งหมด
+Replace the selection with the chosen asset	แทนที่สิ่งที่เลือกด้วยแอสเซ็ตที่เลือก
+Custom shape: draw on the map	รูปทรงกำหนดเอง: วาดบนแผนที่
+Custom shape from the selected splines	รูปทรงกำหนดเองจากสไปลน์ที่เลือก
+Generate the map from OpenStreetMap…	สร้างแผนที่จาก OpenStreetMap…
+Import GTFS…	นำเข้า GTFS…
+Cordon on / off	คอร์ดอน เปิด / ปิด
+Suggest types for all roads from LiDAR	เสนอประเภทถนนทั้งหมดจาก LiDAR
+Original	ต้นฉบับ
+look:	รูปลักษณ์:
+Looks — click one to put it on	รูปลักษณ์ — คลิกหนึ่งแบบเพื่อสวม
+Put on:	สวมให้:
+all of this kind on the map	ทุกชิ้นชนิดนี้บนแผนที่
+Every object on the map of the same file as the selected ones	วัตถุทุกชิ้นบนแผนที่ที่เป็นไฟล์เดียวกับชิ้นที่เลือก
+Select the objects to put the look on first	เลือกวัตถุที่จะสวมรูปลักษณ์ก่อน
+This object has no textures to change.	วัตถุนี้ไม่มีพื้นผิวให้เปลี่ยน
+Before	ก่อน
+After	หลัง
+Another picture…	ภาพอื่น…
+Put a picture of your own in its place (or drop one onto this window): it is made the original's size	ใส่ภาพของคุณแทน (หรือวางไฟล์ลงบนหน้าต่างนี้): จะถูกทำให้มีขนาดเท่าต้นฉบับ
+Own picture off	ปิดภาพของตัวเอง
+Hue	โทนสี
+Saturation	ความอิ่มตัว
+Brightness	ความสว่าง
+Contrast	ความต่าง
+Laid over the picture, its light and dark kept: a white sign takes the colour, its black letters stay black	วางทับภาพ โดยคงส่วนสว่างและมืด: ป้ายขาวรับสี ตัวอักษรดำยังดำ
+left–right	ซ้าย–ขวา
+up–down	บน–ล่าง
+As the original	เหมือนต้นฉบับ
+New look:	รูปลักษณ์ใหม่:
+The pictures as changed here saved as a look of their own (the original is not touched) and put on the objects chosen above	ภาพที่เปลี่ยนตรงนี้ถูกบันทึกเป็นรูปลักษณ์ของตัวเอง (ต้นฉบับไม่ถูกแตะ) และสวมบนวัตถุที่เลือกไว้ด้านบน
+Save as new look	บันทึกเป็นรูปลักษณ์ใหม่
+A look of that name is there already	มีรูปลักษณ์ชื่อนี้อยู่แล้ว
+Look saved:	บันทึกรูปลักษณ์แล้ว:
+Every object wearing this look changes with it	วัตถุทุกชิ้นที่สวมรูปลักษณ์นี้เปลี่ยนตาม
+Save into	บันทึกลงใน
+Delete look	ลบรูปลักษณ์
+The objects wearing it go back to the original	วัตถุที่สวมมันกลับเป็นต้นฉบับ
+Delete its files?	ลบไฟล์ของมันหรือไม่
+The original stays as it is: changes are saved as a look of its own.	ต้นฉบับคงเดิม: การเปลี่ยนแปลงถูกบันทึกเป็นรูปลักษณ์ของตัวเอง
+Custom shapes	รูปทรงกำหนดเอง
+A surface of your own (a square, a platform, a pavement, an island): click its outline on the map, or pick roads or kerbs first and make it between them. Its vertices, texture, Flip UV and Fit To Mesh are on the right once it is made	พื้นผิวของคุณเอง (ลาน ชานชาลา ทางเท้า เกาะ): คลิกเส้นรอบบนแผนที่ หรือเลือกถนนหรือขอบทางก่อนแล้วสร้างระหว่างพวกมัน เมื่อสร้างแล้ว จุดยอด พื้นผิว Flip UV และ Fit To Mesh อยู่ทางขวา
+Click the hole's vertices inside the shape, one after another round it	คลิกจุดยอดของรูภายในรูปทรง ทีละจุดวนรอบ
+Click the shape's vertices on the ground or a road, one after another round it	คลิกจุดยอดของรูปทรงบนพื้นดินหรือถนน ทีละจุดวนรอบ
+The first vertex clicked again, or Enter, closes the outline. A right click, Esc or Backspace takes the last vertex back	คลิกจุดยอดแรกอีกครั้ง หรือ Enter จะปิดเส้นรอบ คลิกขวา Esc หรือ Backspace ย้อนจุดยอดสุดท้าย
+Vertices:	จุดยอด:
+Close the outline (Enter)	ปิดเส้นรอบ (Enter)
+Last vertex back (Esc)	ย้อนจุดยอดสุดท้าย (Esc)
+Stop drawing: no shape is made	หยุดวาด: ไม่สร้างรูปทรง
+Then: drag its vertices, Ctrl+click on an edge adds one, Tab when done. Its texture, Flip UV and Fit To Mesh are in the properties on the right	จากนั้น: ลากจุดยอด Ctrl+คลิกบนขอบเพื่อเพิ่มจุด Tab เมื่อเสร็จ พื้นผิว Flip UV และ Fit To Mesh อยู่ในคุณสมบัติทางขวา
+Flip U	Flip U
+Flip the texture left to right (mirror along U); again to put it back	พลิกพื้นผิวซ้ายไปขวา (สะท้อนตาม U) ทำอีกครั้งเพื่อคืน
+Flip V	Flip V
+Flip the texture top to bottom (mirror along V); again to put it back	พลิกพื้นผิวบนลงล่าง (สะท้อนตาม V) ทำอีกครั้งเพื่อคืน
+Place the map on the Earth first (Map > Real place)	วางแผนที่บนโลกก่อน (แผนที่ > สถานที่จริง)
