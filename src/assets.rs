@@ -1,6 +1,7 @@
 //! Loading what the map shows, off the main thread: scenery objects (their model.cfg and
 //! meshes), spline types and textures (with their PBR maps, found as openOMSI finds them).
 
+use std::borrow::Cow;
 use std::collections::HashMap;
 use std::path::{Path, PathBuf};
 use std::sync::{mpsc, Arc, Mutex};
@@ -93,6 +94,9 @@ pub struct ObjectModel {
     /// What its labels mean (`[stringvarnamelist]`; empty names where only a text texture
     /// says a label is read). Empty: it reads no labels.
     pub labels: Vec<String>,
+    /// Its `[script]`s compiled, with the `{init}` block openOMSI and Omsi.exe run before a
+    /// `[matl_freetex]` name is read (a sign that builds its picture's path there).
+    pub program: Option<Arc<omsi_script::Program>>,
     /// The lights of its traffic light program (`[traffic_light]`, each with its phases): a
     /// crossing whose signal heads take their state from it (`[varparent]`).
     pub lights: Vec<omsi_scenery::TrafficLight>,
@@ -114,6 +118,33 @@ impl ObjectModel {
     /// The names of its program's lights, in the order the crossing counts them.
     pub fn light_names(&self) -> Vec<String> {
         self.lights.iter().map(|l| l.name.clone()).collect()
+    }
+
+    /// The labels as the object's own script leaves them after `{init}` - what openOMSI and
+    /// Omsi.exe read a `[matl_freetex]` name from: `{init}` runs once for the placement, on
+    /// the map's labels, before the picture's name is taken (a sign may build the path there,
+    /// e.g. `"..\..\CDLX\KMB\texture\" (L.$.BusStopName) $+ (S.$.BusStopName)`). `{frame}`
+    /// comes too late for a picture: it runs after the name was read.
+    ///
+    /// The map's labels go in in the order the object declares them (positional, as
+    /// `SceneryInstance::new` fills them), and labels beyond the program's string variables
+    /// keep their own value.
+    pub fn labels_after_init<'a>(&self, labels: &'a [String]) -> Cow<'a, [String]> {
+        let Some(program) = self.program.as_ref().filter(|p| !p.init.is_empty()) else {
+            return Cow::Borrowed(labels);
+        };
+        let mut state = omsi_script::State::new(program);
+        let n = state.str_vars.len().min(labels.len());
+        for (v, s) in state.str_vars.iter_mut().zip(labels.iter().take(n)) {
+            v.clone_from(s);
+        }
+        let mut vm = omsi_script::Vm::new();
+        vm.run_init(program, &mut state, &mut omsi_script::NullHost);
+        let mut out = labels.to_vec();
+        for (i, v) in state.str_vars.iter().enumerate().take(n) {
+            out[i].clone_from(v);
+        }
+        Cow::Owned(out)
     }
 }
 
@@ -805,6 +836,26 @@ fn freetex_label(names: &[String], var: &str, order: usize) -> Option<usize> {
     (order < names.len()).then_some(order)
 }
 
+/// The builtin variables of a scenery object's scripts (`program/varlist_scenobj.txt`), as
+/// openOMSI reads them - a script that says `(L.Switch)` needs the name declared. (Read once
+/// per process: every object type asks for it.)
+fn scenery_builtin_vars(omsi: &Path) -> Vec<String> {
+    static ONCE: std::sync::OnceLock<Vec<String>> = std::sync::OnceLock::new();
+    ONCE.get_or_init(|| {
+        let mut v: Vec<String> = match omsi_cfg::CfgFile::read(omsi.join("program/varlist_scenobj.txt")) {
+            Ok(f) => f.lines.iter().map(|l| l.trim().to_string()).filter(|l| !l.is_empty()).collect(),
+            Err(_) => ["NightlightA", "InUse", "TrafficLightPhase", "TrafficLightApproach", "Colorscheme", "Signal", "NextSignal", "Refresh_Strings", "Switch"].iter().map(|s| s.to_string()).collect(),
+        };
+        for n in ["NightlightA", "TrafficLightPhase", "Switch"] {
+            if !v.iter().any(|x| x.eq_ignore_ascii_case(n)) {
+                v.push(n.to_string());
+            }
+        }
+        v
+    })
+    .clone()
+}
+
 pub(crate) fn load_object(path: &Path, omsi: &Path, content: &Path) -> Option<ObjectModel> {
     let mut sco = SceneryObject::load(path).map_err(|e| log::debug!("{}: {e}", path.display())).ok()?;
     let sco_dir = path.parent()?.to_path_buf();
@@ -827,6 +878,19 @@ pub(crate) fn load_object(path: &Path, omsi: &Path, content: &Path) -> Option<Ob
     let mesh_defs: Vec<&omsi_model::MeshDef> = if model.lods.is_empty() { model.meshes.iter().collect() } else { model.lod_meshes(0).iter().collect() };
     // (the names of the object's labels: a `[matl_freetex]` variable is one of them)
     let label_names = crate::texts::label_names(&sco.scripts.stringvarlists, &model.text_textures);
+    // Its scripts, compiled as openOMSI compiles them for a scenery object: the `{init}`
+    // block runs before a `[matl_freetex]` name is read (`labels_after_init`). (an object
+    // with no `[script]` has no `{init}` either: nothing to compile)
+    let program = (!sco.scripts.scripts.is_empty()).then(|| {
+        Arc::new(omsi_script::compile(&omsi_script::CompileInput {
+            builtin_vars: scenery_builtin_vars(omsi),
+            varlists: sco.scripts.varlists.clone(),
+            stringvarlists: sco.scripts.stringvarlists.clone(),
+            constfiles: sco.scripts.constfiles.clone(),
+            scripts: sco.scripts.scripts.clone(),
+            ..Default::default()
+        }))
+    });
     let mut parts = Vec::new();
     let mut lo = Vec3::splat(f32::MAX);
     let mut hi = Vec3::splat(f32::MIN);
@@ -971,7 +1035,7 @@ pub(crate) fn load_object(path: &Path, omsi: &Path, content: &Path) -> Option<Ob
             && sco.spline_helpers.is_empty()
             && !sco.is_traffic_light
             && is_tree_object(path, &sco.friendly_name, &sco.groups));
-    Some(ObjectModel { parts, lo, hi, abs_height: sco.absolute_height(), tree, is_tree, helpers, attachments, surface, holes, technical, editor_parts: sco.only_editor, paths: sco.paths.clone(), deform: deform.map(Arc::new), texts: model.text_textures.clone(), labels: label_names.clone(), lights: sco.traffic_lights.clone(), cycle: sco.traffic_lights_group, light_head: sco.is_traffic_light && sco.traffic_lights.is_empty() && !crate::texts::first_label_is_own(&label_names) })
+    Some(ObjectModel { parts, lo, hi, abs_height: sco.absolute_height(), tree, is_tree, helpers, attachments, surface, holes, technical, editor_parts: sco.only_editor, paths: sco.paths.clone(), deform: deform.map(Arc::new), texts: model.text_textures.clone(), labels: label_names.clone(), program, lights: sco.traffic_lights.clone(), cycle: sco.traffic_lights_group, light_head: sco.is_traffic_light && sco.traffic_lights.is_empty() && !crate::texts::first_label_is_own(&label_names) })
 }
 
 impl Assets {
@@ -1248,6 +1312,86 @@ mod tests {
         assert_eq!(freetex_label(&[], "Texture", 0), None);
         // (fewer labels than slots: the later slots keep theirs)
         assert_eq!(freetex_label(&names, "nothing", 2), None);
+    }
+
+    /// A sign's `[matl_freetex]` name may be built by its own script's `{init}` block (the
+    /// Hong Kong content's bus stops: `"..\..\CDLX\KMB\texture\" (L.$.BusStopName) $+ (...)`)
+    /// - openOMSI and Omsi.exe run that block once for the placement, before the name is
+    /// read, so the editor must too (a `{frame}` block comes too late: the picture is chosen
+    /// when the object is placed).
+    #[test]
+    fn init_writes_the_freetex_name_the_labels_then_show() {
+        let dir = std::env::temp_dir().join(format!("openmapper-init-freetex-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(&dir).unwrap();
+        let vars = dir.join("strings.txt");
+        let script = dir.join("sign.osc");
+        std::fs::write(&vars, "BusStopName\nRoutes\n").unwrap();
+        // (the content's script: a name that is no path is given the CDLX folder's)
+        std::fs::write(
+            &script,
+            "{init}\n(L.$.BusStopName) $length 1 >\n(L.$.BusStopName) 1 $SetLengthL \".\" $= ! &&\n{if}\n\"..\\..\\CDLX\\KMB\\texture\\\" (L.$.BusStopName) $+ (S.$.BusStopName)\n{endif}\n{end}\n{frame}\n{end}\n",
+        )
+        .unwrap();
+        let program = Arc::new(omsi_script::compile(&omsi_script::CompileInput {
+            stringvarlists: vec![vars],
+            scripts: vec![script],
+            ..Default::default()
+        }));
+        assert!(program.errors.is_empty(), "{:?}", program.errors);
+        let m = ObjectModel { labels: vec!["BusStopName".into(), "Routes".into()], program: Some(program), ..Default::default() };
+
+        let map = ["NT\\KW04.png".to_string(), "57M".to_string()];
+        let after = m.labels_after_init(&map);
+        assert_eq!(
+            after.as_ref(),
+            ["..\\..\\CDLX\\KMB\\texture\\NT\\KW04.png".to_string(), "57M".to_string()],
+            "the name the map gives gains the folder; the other label is left alone"
+        );
+        // (a name that already starts with a dot is left as it is, as the script says)
+        let dotted_in = [".\\own\\x.png".to_string(), String::new()];
+        let dotted = m.labels_after_init(&dotted_in);
+        assert_eq!(dotted[0], ".\\own\\x.png");
+        // (no script: the labels stand as the map wrote them)
+        let plain = ObjectModel { labels: vec!["BusStopName".into()], ..Default::default() };
+        let one = ["x.png".to_string()];
+        assert_eq!(plain.labels_after_init(&one)[0], "x.png");
+        std::fs::remove_dir_all(&dir).ok();
+    }
+
+    /// The Hong Kong content's bus stop: its `{init}` builds the `CDLX` folder in front of
+    /// the map's label, so a `NT\...` name the map gives finds the picture there - and the
+    /// editor resolves it just as openOMSI does. (The real content's script, not a copy.)
+    #[test]
+    fn a_bus_stop_reads_the_cdlx_picture_its_label_names() {
+        let Some(omsi) = crate::install::find_omsi_root(&crate::install::Prefs::default()) else {
+            eprintln!("no OMSI 2 installation: skipped");
+            return;
+        };
+        let content = std::env::temp_dir().join("openmapper-freetex-cdlx");
+        let sco = omsi_cfg::resolve_path(&omsi, "Sceneryobjects/HKBTS/KMB/NewLollipop2026_3x3_NoBase.sco");
+        let wanted = omsi_cfg::resolve_path(&omsi, "Sceneryobjects/CDLX/KMB/texture/NT/KW04-N-1150-0_KWAI_HING_ESTATE_KWAI_HING_ROAD.png");
+        if !sco.is_file() || !wanted.is_file() {
+            eprintln!("no HKBTS KMB bus stop or its CDLX picture: skipped");
+            return;
+        }
+        let m = load_object(&sco, &omsi, &content).expect("the bus stop reads");
+        let Some(bus_stop) = m.labels.iter().position(|l| l.eq_ignore_ascii_case("BusStopName")) else {
+            eprintln!("this bus stop has no BusStopName label: skipped");
+            return;
+        };
+        let mut map = vec![String::new(); m.labels.len()];
+        map[bus_stop] = "NT\\KW04-N-1150-0_KWAI_HING_ESTATE_KWAI_HING_ROAD.png".to_string();
+        let after = m.labels_after_init(&map);
+        assert!(
+            after[bus_stop].ends_with("KW04-N-1150-0_KWAI_HING_ESTATE_KWAI_HING_ROAD.png") && after[bus_stop].contains("CDLX"),
+            "the script put the CDLX folder in front: {:?}",
+            after[bus_stop]
+        );
+        // (and the picture is then found where the object's own textures are looked for)
+        let assets = Assets::new(omsi.clone(), content);
+        let found = assets.freetex_texture("Sceneryobjects/HKBTS/KMB/NewLollipop2026_3x3_NoBase.sco", &after[bus_stop]);
+        assert_eq!(found.as_deref(), Some(wanted.as_path()), "the CDLX picture the label names");
     }
 
     /// The Hong Kong content's gantry: its two slots are painted with a picture the object does

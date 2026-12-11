@@ -174,6 +174,10 @@ impl Renderer {
     /// copy of its own per text, the text drawn into those slots, and one whose label picks a
     /// picture (`[matl_freetex]`) gets the picture it names. Returns the model's key.
     pub(super) fn model_with_labels(&mut self, device: &wgpu::Device, key: &str, m: &Arc<ObjectModel>, labels: &[String], assets: &Assets) -> String {
+        // (a `[matl_freetex]` name a script writes in `{init}`, as openOMSI and Omsi.exe take
+        // it: the block runs once for the placement, before the picture's name is read)
+        let after_init = (!m.parts.iter().all(|p| p.freetex.is_empty())).then(|| m.labels_after_init(labels));
+        let labels: &[String] = after_init.as_deref().unwrap_or(labels);
         if m.texts.is_empty() || m.parts.iter().all(|p| p.texts.is_empty()) {
             // (no text: a picture picked by a label is still a model of its own per picture)
             if m.parts.iter().all(|p| p.freetex.is_empty()) {
