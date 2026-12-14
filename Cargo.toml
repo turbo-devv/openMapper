@@ -59,7 +59,7 @@ image = { version = "0.25", default-features = false, features = ["png", "jpeg",
 # LiDAR import (src/lidar): GeoTIFF elevation rasters read with their geo tags (the same
 # tiff reader the image crate uses), and LAZ point clouds decompressed in pure Rust
 tiff = { version = "0.11", default-features = false }
-laz = { version = "0.9", default-features = false }
+laz = { version = "0.14", default-features = false }
 # model import: glTF / GLB, FBX (ufbx: a small C library, built with the crate)
 gltf = "1.4"
 ufbx = "0.11"
