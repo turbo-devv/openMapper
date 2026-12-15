@@ -214,7 +214,7 @@ impl Importer {
         self.preview.clear();
         self.writing = Some(Job::spawn(move |progress| {
             let rel = super::target_rel(&content, &opts.folder, &name);
-            let mut out = vec![super::write(&built, &content, &rel, &name, &opts, progress)];
+            let mut out = vec![crate::import::capture_import(&cur.path).and_then(|source| super::write(&source, &built, &content, &rel, &name, &opts, progress))];
             for (i, (p, o)) in rest.iter().zip(&rest_opts).enumerate() {
                 progress.set(&format!("{} {} / {}", tr("Importing", "Импорт"), i + 2, rest.len() + 1), (i + 1) as f32 / (rest.len() + 1) as f32);
                 out.push(super::import_file(p, &content, o).map_err(|e| anyhow::anyhow!("{}: {e}", p.display())));

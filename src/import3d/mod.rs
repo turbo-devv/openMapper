@@ -115,7 +115,7 @@ pub fn target_rel(content: &Path, folder: &str, name: &str) -> String {
 }
 
 /// Write a built object: its textures, then its meshes and `.sco` (`editable::save`).
-pub fn write(built: &build::Built, content: &Path, rel: &str, name: &str, o: &options::Options, progress: &Progress) -> anyhow::Result<Report> {
+pub fn write(source: &crate::provenance::Source, built: &build::Built, content: &Path, rel: &str, name: &str, o: &options::Options, progress: &Progress) -> anyhow::Result<Report> {
     if built.model.parts.iter().all(|p| p.mesh.is_empty()) {
         anyhow::bail!("{}", tr("The model has no triangles", "В модели нет треугольников"));
     }
@@ -127,6 +127,7 @@ pub fn write(built: &build::Built, content: &Path, rel: &str, name: &str, o: &op
     let mut src = crate::editable::Source { name: name.to_string(), model: built.model.clone(), collision: o.collision, ..Default::default() };
     crate::editable::merge_materials(&mut src.model);
     crate::editable::save(&roots, rel, &src)?;
+    source.record(content, &dir)?;
     progress.set(tr("Done", "Готово"), 1.0);
     Ok(Report { copied: copied + src.model.parts.len(), objects: vec![rel.to_string()], message: format!("{} {name}", tr("Imported:", "Импортировано:")) })
 }
@@ -135,11 +136,12 @@ pub fn write(built: &build::Built, content: &Path, rel: &str, name: &str, o: &op
 /// the command line.
 pub fn import_file(path: &Path, content: &Path, o: &options::Options) -> anyhow::Result<Report> {
     let progress = Progress::default();
+    let source = crate::import::capture_import(path)?;
     let scene = load(path, &progress)?;
     let built = build::build(&scene, o, &[]);
     let stem = path.file_stem().map(|s| s.to_string_lossy().to_string()).unwrap_or_else(|| "model".into());
     let rel = target_rel(content, &o.folder, &stem);
-    write(&built, content, &rel, &stem, o, &progress)
+    write(&source, &built, content, &rel, &stem, o, &progress)
 }
 
 /// [`import_file`] with the options last used for its kind of file.
