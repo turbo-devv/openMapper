@@ -173,3 +173,45 @@ fn a_read_only_street_check_fixes_nothing() {
     assert!(call(&mut s, "street_check", json!({})).is_ok());
     assert!(call(&mut s, "street_check", json!({ "fix": true })).is_err());
 }
+
+#[test]
+fn osm_tools_are_offered_and_check_their_box() {
+    // read-only: the download is offered (it changes nothing on the map), the import is not
+    let mut s = server(false);
+    let names: Vec<String> = s.tools().iter().filter_map(|t| t["name"].as_str().map(str::to_string)).collect();
+    assert!(names.iter().any(|n| n == "osm_download"));
+    assert!(!names.iter().any(|n| n == "osm_import"), "no import when read-only");
+    assert!(call(&mut s, "osm_import", json!({})).unwrap_err().contains("read-only"));
+    // a map not placed on the Earth, no box: said plainly, nothing fetched
+    let e = call(&mut s, "osm_download", json!({})).unwrap_err();
+    assert!(e.contains("bbox"), "{e}");
+    // a box the wrong way round, or too big without `big`
+    assert!(call(&mut s, "osm_download", json!({ "bbox": [52.0, 13.0, 51.0, 14.0] })).unwrap_err().contains("south < north"));
+    assert!(call(&mut s, "osm_download", json!({ "bbox": [52.0, 13.0, 53.0, 14.0] })).unwrap_err().contains("km²"));
+    let s = server(true);
+    assert!(s.tools().iter().any(|t| t["name"] == "osm_import"));
+}
+
+#[test]
+fn osm_box_area_and_summary() {
+    // a box of 0.01° at the equator is about 1.24 km²
+    let a = super::osm::km2([0.0, 0.0, 0.01, 0.01]);
+    assert!((a - 1.239).abs() < 0.01, "{a}");
+    assert!(super::osm::bbox_of(&json!([1, 2, 3])).is_err());
+    assert_eq!(super::osm::bbox_of(&json!([-23.56, -46.66, -23.55, -46.65])).unwrap(), [-23.56, -46.66, -23.55, -46.65]);
+    let body = r#"{"elements":[
+        {"type":"node","id":1,"lat":-23.551,"lon":-46.651,"tags":{"highway":"bus_stop","name":"Praça da Sé"}},
+        {"type":"node","id":2,"lat":-23.552,"lon":-46.652,"tags":{"natural":"tree"}},
+        {"type":"way","id":10,"nodes":[1,2],"tags":{"highway":"residential"},"geometry":[{"lat":-23.551,"lon":-46.651},{"lat":-23.552,"lon":-46.652}]},
+        {"type":"way","id":11,"nodes":[3,4,5,3],"tags":{"building":"yes"},"geometry":[{"lat":-23.5501,"lon":-46.6501},{"lat":-23.5502,"lon":-46.6501},{"lat":-23.5502,"lon":-46.6502},{"lat":-23.5501,"lon":-46.6501}]},
+        {"type":"relation","id":20,"tags":{"type":"route","route":"bus","ref":"875A"},"members":[{"type":"way","ref":10,"role":""}]}
+    ]}"#;
+    let o = crate::mapgen::osm::parse_json(body).unwrap();
+    let v = super::osm::summary(&o);
+    assert_eq!(v["highways"]["residential"], 1);
+    assert_eq!(v["buildings"], 1);
+    assert_eq!(v["stops"], 1);
+    assert_eq!(v["stop_names"], json!(["Praça da Sé"]));
+    assert_eq!(v["trees"], 1);
+    assert_eq!(v["bus_lines"], json!(["875A"]));
+}

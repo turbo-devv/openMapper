@@ -6,7 +6,7 @@ use super::Server;
 
 /// The tools that change the map or write files (refused when the server is read-only).
 pub const EDITS: &[&str] = &["road_type", "plate", "lay_spline", "complex_junction", 
-    "new_map", "set_editor", "click", "stroke", "command", "undo", "redo", "draw_road", "roundabout", "bus_pocket", "place_objects", "bus_stop", "start_point", "ai_path", "terrain_brush", "ramp", "water", "paint", "paint_area", "track_beds", "ground_under", "form_ground", "plant", "edit_object", "edit_spline", "build_streets", "generate", "auto_junctions", "delete", "tiles", "ground_textures", "make_line", "fix", "sample", "save", "export",
+    "new_map", "set_editor", "click", "stroke", "command", "undo", "redo", "draw_road", "roundabout", "bus_pocket", "place_objects", "bus_stop", "start_point", "ai_path", "terrain_brush", "ramp", "water", "paint", "paint_area", "track_beds", "ground_under", "form_ground", "plant", "edit_object", "edit_spline", "build_streets", "generate", "osm_import", "auto_junctions", "delete", "tiles", "ground_textures", "make_line", "fix", "sample", "save", "export",
 ];
 
 fn point() -> Value {
@@ -113,6 +113,11 @@ impl Server {
                 "file": { "type": "string" }, "text": { "type": "string" }, "delete": { "type": "boolean" }, "on": { "type": "boolean" },
                 "new": { "type": "object", "properties": { "kind": { "type": "string", "enum": ["script", "module"] }, "name": { "type": "string" }, "template": { "type": "string" }, "text": { "type": "string" } } },
                 "run": { "type": "object", "properties": { "seconds": { "type": "number" }, "speed": { "type": "number" }, "clock": { "type": "number" }, "events": { "type": "array", "items": { "type": "object", "properties": { "at": { "type": "number" }, "name": { "type": "string" }, "args": { "type": "array" } } } } } }
+            }), &[], true),
+            tool("osm_download", "OpenStreetMap for the map's tiles (or `bbox`, or `center` + `radius`): the same Overpass download the Real place window makes, cached a week, saved as a file (into the map's openMapper folder when edits are allowed, else a temporary one). Changes nothing on the map. Answers with the file and what is in it: highway and railway kinds, buildings, water, woods, trees, stops with names, bus lines. Build it with `generate` {file} or use `osm_import`.", json!({
+                "bbox": { "type": "array", "items": { "type": "number" }, "minItems": 4, "maxItems": 4, "description": "[south, west, north, east] in degrees (no map needed). Without it: `center` + `radius`, or the map's tiles." },
+                "center": p, "radius": { "type": "number", "description": "Metres from `center` to the box's edge (500 by default)." },
+                "big": { "type": "boolean", "description": "Ask for a box over 50 km² anyway." }
             }), &[], true),
             tool("reload", "Read the map from disk again (after another program changed it). Unsaved edits are dropped.", json!({}), &[], false),
             tool("open_map", "Open a map by its global.cfg (see list_maps). The open one is dropped (save it first).", json!({ "path": { "type": "string" } }), &["path"], false),
@@ -227,6 +232,15 @@ impl Server {
                 "roads": { "type": "boolean" }, "paths": { "type": "boolean" }, "buildings": { "type": "boolean" }, "vegetation": { "type": "boolean" }, "water": { "type": "boolean" }, "stops": { "type": "boolean" }, "terrain": { "type": "boolean" }, "make_buildings": { "type": "boolean" },
                 "crossings": { "type": "boolean" }, "lamps": { "type": "boolean" }, "street_trees": { "type": "boolean" }, "furniture": { "type": "boolean" }, "barriers": { "type": "boolean" }, "ground": { "type": "boolean" }
             }), &["file"], false),
+            tool("osm_import", "A real place in one call: `lat` / `lon` place tile 0,0 on the Earth (when the map is not placed yet), OpenStreetMap is downloaded for the map's tiles (or `bbox` / `center` + `radius`) and built by the map generator with `generate`'s switches (main_roads, residential, buildings, vegetation, water, stops, tracks, bus_routes + bus_lines, ...), one undo step. Answers with what was found and what was laid.", json!({
+                "lat": { "type": "number" }, "lon": { "type": "number" },
+                "bbox": { "type": "array", "items": { "type": "number" }, "minItems": 4, "maxItems": 4, "description": "[south, west, north, east] in degrees (no map needed). Without it: `center` + `radius`, or the map's tiles." },
+                "center": p, "radius": { "type": "number", "description": "Metres from `center` to the box's edge (500 by default)." },
+                "big": { "type": "boolean", "description": "Ask for a box over 50 km² anyway." },
+                "main_roads": { "type": "boolean" }, "minor_roads": { "type": "boolean" }, "residential": { "type": "boolean" }, "service_roads": { "type": "boolean" }, "bus_routes": { "type": "boolean" }, "bus_lines": { "type": "array", "items": { "type": "string" } }, "tracks": { "type": "boolean" }, "junction_templates": { "type": "boolean" },
+                "roads": { "type": "boolean" }, "paths": { "type": "boolean" }, "buildings": { "type": "boolean" }, "vegetation": { "type": "boolean" }, "water": { "type": "boolean" }, "stops": { "type": "boolean" }, "terrain": { "type": "boolean" }, "make_buildings": { "type": "boolean" },
+                "crossings": { "type": "boolean" }, "lamps": { "type": "boolean" }, "street_trees": { "type": "boolean" }, "furniture": { "type": "boolean" }, "barriers": { "type": "boolean" }, "ground": { "type": "boolean" }
+            }), &[], false),
             tool("build_streets", "Build streets from OpenStreetMap the right way (docs/street-model.md): the ways read as evidence into a street model (streets chained through their nodes, divided streets from pairs of one-way ways, sidewalk lines absorbed into their street, footways cut at the street's edge, crossings found), each axis fitted as tangent-continuous straights and arcs, junction plates at the model's nodes with their arms named, paths laid. `file`: an Overpass JSON answer (`out geom`) with highway ways; `types`: {main: [two-way, one-way], street: [...], service: [...], path} spline files. Gives back counts and the crossings (point, street heading) for zebras. `model_only`: nothing built, the street model given back instead (nodes with degree, streets, merges).", json!({
                 "file": { "type": "string" }, "types": { "type": "object" }, "model_only": { "type": "boolean" },
                 "heights": { "type": "string", "description": "a JSON file of designed heights where roads leave the ground: [[[x, y, z], ...], ...], one line of points per way; streets are laid at them (pieces of 15 m there) and their plates made for them" }
