@@ -18,6 +18,7 @@
 mod author;
 mod edit;
 mod generate;
+mod osm;
 mod overlay;
 mod raster;
 mod shot;
@@ -50,6 +51,7 @@ const KNOWN: [&str; 3] = ["2024-11-05", "2025-03-26", "2025-06-18"];
 const INSTRUCTIONS: &str = "openMapper: an editor of openOMSI / OMSI 2 maps, driven as a person drives it.\n\
 Positions are world metres (x east, y north): give a point as [x, y], {x, y}, {lat, lon} or {tile: [tx, ty], local: [x, y]}. Headings are degrees clockwise from north.\n\
 Start with `map_info`, look with `render` (a picture from above) and `query`; find files to build with in `catalogue` (roads, objects, trees, stops...).\n\
+A real place: `osm_download` shows what OpenStreetMap has there, `osm_import` downloads it and builds it with the map generator in one call.\n\
 Build with the one-call tools (`draw_road`, `roundabout`, `place_objects`, `bus_stop`, `make_line`, `terrain_brush`, `paint`, `plant`, `water`...) or drive the editor's tools like a person (`set_editor`, `click`, `stroke`, `command`, `select`).\n\
 Every edit answers with what it added and removed and the editor's own messages; `undo` / `redo` step back and forth; `batch` runs many calls in one go as one undo step. Nothing is written until `save`. Check the map with `check` and put things right with `fix`.";
 
@@ -272,6 +274,8 @@ impl Server {
             "new_map" => return self.new_map(a),
             "catalogue" => return self.catalogue(a),
             "list_maps" => return self.list_maps(),
+            // (a box of degrees needs no map; the map's tiles or a centre do, and say so)
+            "osm_download" => return self.osm_download(a).map(Out::from),
             _ => {}
         }
         self.doc()?;
@@ -309,6 +313,7 @@ impl Server {
             "draw_road" => self.edit(|s| s.draw_road(a)),
             "build_streets" => self.edit(|s| s.build_streets(a)),
             "generate" => self.edit(|s| s.generate(a)),
+            "osm_import" => self.edit(|s| s.osm_import(a)),
             "auto_junctions" => self.edit(|s| s.auto_junctions(a)),
             "roundabout" => self.edit(|s| s.roundabout(a)),
             "bus_pocket" => self.edit(|s| s.bus_pocket(a)),

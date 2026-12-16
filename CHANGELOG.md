@@ -6,6 +6,14 @@ version from this file.
 
 ## Unreleased
 
+### Added
+- **OpenStreetMap through the MCP server**: an agent can now fetch a real place itself.
+  `osm_download` (also on a read-only server) downloads OpenStreetMap for the map's tiles,
+  a `bbox` or a `center` + `radius`, saves it and reports what is there: road kinds,
+  buildings, water, woods, trees, stops with names and bus lines. `osm_import` places the map
+  on the Earth with `lat` / `lon` if needed, downloads and builds it with the map generator
+  in one call, as one undo step. Boxes over 50 km² need `big: true`.
+
 ## 0.3.14 - 2026-12-13
 
 ### Added
