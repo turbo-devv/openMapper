@@ -155,6 +155,8 @@ pub enum Action {
     SetCamTune(crate::camera::Tuning),
     SetGraphicsApi(crate::gpu::Api),
     SetOmsiControls(bool),
+    /// OMSI 2's alternate view: right button turns the view, Shift + right button zooms.
+    SetAltView(bool),
     /// The set of keys to start from (openMapper's, OMSI 2's editor's or Blender's).
     SetKeySet(crate::controls::Preset),
     SetTileStreaming(bool),

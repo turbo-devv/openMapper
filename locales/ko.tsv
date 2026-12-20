@@ -6043,3 +6043,7 @@ The pictures are loaded, the terrain heights are not:	이미지는 불러왔지�
 junctions	교차로
 roundabouts	회전교차로
 Design check:	설계 검사:
+OMSI 2: alternate view control	OMSI 2: 다른 시점 조작
+The right button is as chosen under Camera	오른쪽 버튼은 카메라에서 고른 대로
+Right button held and moved turns the view. Shift and the right button held and moved zooms. Off: the right button is as chosen under Camera	오른쪽 버튼을 누른 채 움직이면 시점이 돌아갑니다. Shift와 오른쪽 버튼을 누른 채 움직이면 확대/축소합니다. 끔: 오른쪽 버튼은 카메라에서 고른 대로
+Alternate view: right button turns the view, Shift + right button zooms	다른 시점: 오른쪽 버튼으로 시점을 돌리고, Shift + 오른쪽 버튼으로 확대/축소

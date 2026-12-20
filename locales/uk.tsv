@@ -6041,3 +6041,7 @@ The pictures are loaded, the terrain heights are not:	Знімки завант�
 junctions	перехрестя
 roundabouts	кільця
 Design check:	Перевірка проєкту:
+OMSI 2: alternate view control	OMSI 2: інше керування виглядом
+The right button is as chosen under Camera	Права кнопка як вибрано в «Камера»
+Right button held and moved turns the view. Shift and the right button held and moved zooms. Off: the right button is as chosen under Camera	Права кнопка, затиснута й зрушена, повертає вигляд. Shift і права кнопка, затиснута й зрушена, наближають. Вимкнено: права кнопка як вибрано в «Камера»
+Alternate view: right button turns the view, Shift + right button zooms	Інший вигляд: права кнопка повертає вигляд, Shift + права наближає

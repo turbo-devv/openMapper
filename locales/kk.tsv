@@ -6043,3 +6043,7 @@ The pictures are loaded, the terrain heights are not:	Суреттер жүкт�
 junctions	қиылыстар
 roundabouts	айналма жолдар
 Design check:	Жобаны тексеру:
+OMSI 2: alternate view control	OMSI 2: басқа көрініс басқаруы
+The right button is as chosen under Camera	Оң түйме Камерада таңдалғандай
+Right button held and moved turns the view. Shift and the right button held and moved zooms. Off: the right button is as chosen under Camera	Оң түйме басылып жылжытылса көрініс бұрылады. Shift және оң түйме басылып жылжытылса жақындатады. Өшірулі: оң түйме Камерада таңдалғандай
+Alternate view: right button turns the view, Shift + right button zooms	Басқа көрініс: оң түйме көріністі бұрады, Shift + оң түйме жақындатады

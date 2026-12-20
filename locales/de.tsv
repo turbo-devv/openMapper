@@ -6041,3 +6041,7 @@ The pictures are loaded, the terrain heights are not:	Die Bilder sind geladen, d
 junctions	Kreuzungen
 roundabouts	Kreisverkehre
 Design check:	Entwurfsprüfung:
+OMSI 2: alternate view control	OMSI 2: andere Ansichtssteuerung
+The right button is as chosen under Camera	Die rechte Taste wie unter Kamera gewählt
+Right button held and moved turns the view. Shift and the right button held and moved zooms. Off: the right button is as chosen under Camera	Rechte Taste gehalten und bewegt dreht die Ansicht. Umschalt und rechte Taste gehalten und bewegt zoomt. Aus: die rechte Taste wie unter Kamera gewählt
+Alternate view: right button turns the view, Shift + right button zooms	Andere Ansicht: rechte Taste dreht die Ansicht, Umschalt + rechte Taste zoomt

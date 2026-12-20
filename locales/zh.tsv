@@ -6039,3 +6039,7 @@ The pictures are loaded, the terrain heights are not:	图片已加载，地形�
 junctions	路口
 roundabouts	环岛
 Design check:	设计检查：
+OMSI 2: alternate view control	OMSI 2：另一种视角控制
+The right button is as chosen under Camera	右键跟「相机」所选的一样
+Right button held and moved turns the view. Shift and the right button held and moved zooms. Off: the right button is as chosen under Camera	右键按住拖动会转向视角。Shift 加右键按住拖动会缩放。关闭时，右键跟「相机」所选的一样
+Alternate view: right button turns the view, Shift + right button zooms	另一种视角：右键转向，Shift + 右键缩放

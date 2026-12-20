@@ -74,6 +74,10 @@ pub struct Prefs {
     /// the ground goes there, the arrows move.
     #[serde(default)]
     pub omsi_controls: bool,
+    /// OMSI 2's "Alt. View Control": the right button held and moved turns the view, Shift
+    /// and the right button held and moved zooms. Off: the right button is as Camera says.
+    #[serde(default)]
+    pub alt_view: bool,
     /// Which keys the editor starts from: "" (as `omsi_controls` says, the default),
     /// "mapper", "omsi" or "blender" (`crate::controls::Preset`).
     #[serde(default)]

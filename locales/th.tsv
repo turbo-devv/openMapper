@@ -6043,3 +6043,7 @@ The pictures are loaded, the terrain heights are not:	โหลดภาพแ�
 junctions	ทางแยก
 roundabouts	วงเวียน
 Design check:	ตรวจสอบการออกแบบ:
+OMSI 2: alternate view control	OMSI 2: การควบคุมมุมมองแบบอื่น
+The right button is as chosen under Camera	ปุ่มขวาตามที่เลือกในกล้อง
+Right button held and moved turns the view. Shift and the right button held and moved zooms. Off: the right button is as chosen under Camera	กดปุ่มขวาค้างแล้วเลื่อนเพื่อหมุนมุมมอง กด Shift กับปุ่มขวาค้างแล้วเลื่อนเพื่อซูม ปิด: ปุ่มขวาตามที่เลือกในกล้อง
+Alternate view: right button turns the view, Shift + right button zooms	มุมมองแบบอื่น: ปุ่มขวาหมุนมุมมอง Shift + ปุ่มขวาซูม

@@ -6043,3 +6043,7 @@ The pictures are loaded, the terrain heights are not:	画像は読み込まれ�
 junctions	交差点
 roundabouts	ラウンドアバウト
 Design check:	設計チェック:
+OMSI 2: alternate view control	OMSI 2: 別の視点操作
+The right button is as chosen under Camera	右ボタンはカメラで選んだとおり
+Right button held and moved turns the view. Shift and the right button held and moved zooms. Off: the right button is as chosen under Camera	右ボタンを押したまま動かすと視点が回ります。Shift と右ボタンを押したまま動かすと拡大縮小します。オフ: 右ボタンはカメラで選んだとおり
+Alternate view: right button turns the view, Shift + right button zooms	別の視点: 右ボタンで視点を回す、Shift + 右ボタンで拡大縮小

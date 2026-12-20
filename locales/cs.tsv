@@ -6043,3 +6043,7 @@ The pictures are loaded, the terrain heights are not:	Snímky jsou načteny, vý
 junctions	křižovatky
 roundabouts	kruhové objezdy
 Design check:	Kontrola návrhu:
+OMSI 2: alternate view control	OMSI 2: jiné ovládání pohledu
+The right button is as chosen under Camera	Pravé tlačítko je jako zvoleno v Kamera
+Right button held and moved turns the view. Shift and the right button held and moved zooms. Off: the right button is as chosen under Camera	Pravé tlačítko podržené a posunuté otáčí pohled. Shift a pravé tlačítko podržené a posunuté přibližuje. Vypnuto: pravé tlačítko je jako zvoleno v Kamera
+Alternate view: right button turns the view, Shift + right button zooms	Jiný pohled: pravé tlačítko otáčí pohled, Shift + pravé přibližuje

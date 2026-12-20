@@ -6041,3 +6041,7 @@ The pictures are loaded, the terrain heights are not:	Les images sont chargées,
 junctions	carrefours
 roundabouts	ronds-points
 Design check:	Vérification du tracé :
+OMSI 2: alternate view control	OMSI 2 : autre commande de vue
+The right button is as chosen under Camera	Le bouton droit est celui choisi sous Caméra
+Right button held and moved turns the view. Shift and the right button held and moved zooms. Off: the right button is as chosen under Camera	Le bouton droit maintenu et déplacé tourne la vue. Maj et le bouton droit maintenu et déplacé zooment. Désactivé : le bouton droit est celui choisi sous Caméra
+Alternate view: right button turns the view, Shift + right button zooms	Autre vue : le bouton droit tourne la vue, Maj + bouton droit zoome

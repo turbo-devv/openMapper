@@ -6044,3 +6044,7 @@ The pictures are loaded, the terrain heights are not:	De afbeeldingen zijn gelad
 junctions	kruispunten
 roundabouts	rotondes
 Design check:	Ontwerpcontrole:
+OMSI 2: alternate view control	OMSI 2: andere beeldbediening
+The right button is as chosen under Camera	De rechterknop zoals gekozen onder Camera
+Right button held and moved turns the view. Shift and the right button held and moved zooms. Off: the right button is as chosen under Camera	Rechterknop ingedrukt en bewogen draait het beeld. Shift en rechterknop ingedrukt en bewogen zoomt. Uit: de rechterknop zoals gekozen onder Camera
+Alternate view: right button turns the view, Shift + right button zooms	Andere weergave: rechterknop draait het beeld, Shift + rechterknop zoomt

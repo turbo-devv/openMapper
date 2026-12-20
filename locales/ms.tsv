@@ -6043,3 +6043,7 @@ The pictures are loaded, the terrain heights are not:	Gambar telah dimuatkan, ke
 junctions	persimpangan
 roundabouts	bulatan
 Design check:	Semakan reka bentuk:
+OMSI 2: alternate view control	OMSI 2: kawalan pandangan alternatif
+The right button is as chosen under Camera	Butang kanan seperti dipilih di Kamera
+Right button held and moved turns the view. Shift and the right button held and moved zooms. Off: the right button is as chosen under Camera	Butang kanan ditahan dan digerakkan memusing pandangan. Shift dan butang kanan ditahan dan digerakkan mengezum. Mati: butang kanan seperti dipilih di Kamera
+Alternate view: right button turns the view, Shift + right button zooms	Pandangan alternatif: butang kanan memusing pandangan, Shift + butang kanan mengezum

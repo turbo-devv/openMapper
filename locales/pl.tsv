@@ -6043,3 +6043,7 @@ The pictures are loaded, the terrain heights are not:	Zdjęcia są wczytane, wys
 junctions	skrzyżowania
 roundabouts	ronda
 Design check:	Sprawdzenie projektu:
+OMSI 2: alternate view control	OMSI 2: inne sterowanie widokiem
+The right button is as chosen under Camera	Prawy przycisk jak wybrano w Kamera
+Right button held and moved turns the view. Shift and the right button held and moved zooms. Off: the right button is as chosen under Camera	Prawy przycisk przytrzymany i przesunięty obraca widok. Shift i prawy przycisk przytrzymany i przesunięty przybliża. Wyłączone: prawy przycisk jak wybrano w Kamera
+Alternate view: right button turns the view, Shift + right button zooms	Inny widok: prawy przycisk obraca widok, Shift + prawy przycisk przybliża

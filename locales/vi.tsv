@@ -6043,3 +6043,7 @@ The pictures are loaded, the terrain heights are not:	Đã tải ảnh, chưa t�
 junctions	giao lộ
 roundabouts	bùng binh
 Design check:	Kiểm tra thiết kế:
+OMSI 2: alternate view control	OMSI 2: điều khiển góc nhìn khác
+The right button is as chosen under Camera	Nút phải như đã chọn trong Camera
+Right button held and moved turns the view. Shift and the right button held and moved zooms. Off: the right button is as chosen under Camera	Giữ nút phải và kéo để xoay góc nhìn. Giữ Shift và nút phải rồi kéo để phóng to. Tắt: nút phải như đã chọn trong Camera
+Alternate view: right button turns the view, Shift + right button zooms	Góc nhìn khác: nút phải xoay góc nhìn, Shift + nút phải phóng to

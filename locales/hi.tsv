@@ -6043,3 +6043,7 @@ The pictures are loaded, the terrain heights are not:	तस्वीरें �
 junctions	चौराहे
 roundabouts	गोल चक्कर
 Design check:	डिज़ाइन जाँच:
+OMSI 2: alternate view control	OMSI 2: दूसरा दृश्य नियंत्रण
+The right button is as chosen under Camera	दायाँ बटन कैमरा में चुने अनुसार
+Right button held and moved turns the view. Shift and the right button held and moved zooms. Off: the right button is as chosen under Camera	दायाँ बटन दबाकर हिलाने से दृश्य घूमता है। Shift और दायाँ बटन दबाकर हिलाने से ज़ूम होता है। बंद: दायाँ बटन कैमरा में चुने अनुसार
+Alternate view: right button turns the view, Shift + right button zooms	दूसरा दृश्य: दायाँ बटन दृश्य घुमाता है, Shift + दायाँ बटन ज़ूम करता है

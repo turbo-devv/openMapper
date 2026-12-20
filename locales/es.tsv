@@ -6043,3 +6043,7 @@ The pictures are loaded, the terrain heights are not:	Las imágenes están carga
 junctions	cruces
 roundabouts	rotondas
 Design check:	Comprobación del diseño:
+OMSI 2: alternate view control	OMSI 2: control de vista alternativo
+The right button is as chosen under Camera	El botón derecho es el elegido en Cámara
+Right button held and moved turns the view. Shift and the right button held and moved zooms. Off: the right button is as chosen under Camera	El botón derecho pulsado y movido gira la vista. Mayús y el botón derecho pulsado y movido hace zoom. Desactivado: el botón derecho es el elegido en Cámara
+Alternate view: right button turns the view, Shift + right button zooms	Vista alternativa: el botón derecho gira la vista, Mayús + botón derecho hace zoom

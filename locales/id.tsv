@@ -6043,3 +6043,7 @@ The pictures are loaded, the terrain heights are not:	Gambar sudah dimuat, ketin
 junctions	persimpangan
 roundabouts	bundaran
 Design check:	Pemeriksaan desain:
+OMSI 2: alternate view control	OMSI 2: kontrol tampilan alternatif
+The right button is as chosen under Camera	Tombol kanan seperti dipilih di Kamera
+Right button held and moved turns the view. Shift and the right button held and moved zooms. Off: the right button is as chosen under Camera	Tombol kanan ditahan dan digerakkan memutar tampilan. Shift dan tombol kanan ditahan dan digerakkan memperbesar. Mati: tombol kanan seperti dipilih di Kamera
+Alternate view: right button turns the view, Shift + right button zooms	Tampilan alternatif: tombol kanan memutar tampilan, Shift + tombol kanan memperbesar

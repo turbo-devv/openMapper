@@ -6043,3 +6043,7 @@ The pictures are loaded, the terrain heights are not:	A képek betöltődtek, a 
 junctions	kereszteződések
 roundabouts	körforgalmak
 Design check:	Terv ellenőrzése:
+OMSI 2: alternate view control	OMSI 2: másik nézetvezérlés
+The right button is as chosen under Camera	A jobb gomb a Kamera alatt választott
+Right button held and moved turns the view. Shift and the right button held and moved zooms. Off: the right button is as chosen under Camera	A jobb gomb nyomva tartva és mozgatva forgatja a nézetet. A Shift és a jobb gomb nyomva tartva és mozgatva nagyít. Ki: a jobb gomb a Kamera alatt választott
+Alternate view: right button turns the view, Shift + right button zooms	Másik nézet: a jobb gomb forgatja a nézetet, Shift + jobb gomb nagyít

@@ -6043,3 +6043,7 @@ The pictures are loaded, the terrain heights are not:	Na-load ang mga larawan, a
 junctions	mga junction
 roundabouts	mga rotonda
 Design check:	Pagsusuri ng disenyo:
+OMSI 2: alternate view control	OMSI 2: ibang kontrol ng tanaw
+The right button is as chosen under Camera	Ang kanang pindutan ay ayon sa napili sa Camera
+Right button held and moved turns the view. Shift and the right button held and moved zooms. Off: the right button is as chosen under Camera	Ang kanang pindutan na pinipindot at ginagalaw ay umiikot ng tanaw. Ang Shift at kanang pindutan na pinipindot at ginagalaw ay nagzu-zoom. Naka-off: ang kanang pindutan ay ayon sa napili sa Camera
+Alternate view: right button turns the view, Shift + right button zooms	Ibang tanaw: ang kanang pindutan ay umiikot ng tanaw, Shift + kanang pindutan ay nagzu-zoom

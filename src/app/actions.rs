@@ -1810,6 +1810,15 @@ impl App {
                 self.stream_set = None;
                 self.ed.toast(if on { tr("Only the tiles round the camera are loaded; more load as you go there", "Загружены только тайлы вокруг камеры; остальные подгружаются, когда вы туда доходите") } else { tr("All tiles are loaded", "Загружены все тайлы") }.to_string());
             }
+            Action::SetAltView(on) => {
+                self.prefs.alt_view = on;
+                self.prefs.save();
+                self.ed.toast(if on {
+                    tr("Alternate view: right button turns the view, Shift + right button zooms", "Другой вид: правая кнопка поворачивает вид, Shift + правая приближает").to_string()
+                } else {
+                    tr("The right button is as chosen under Camera", "Правая кнопка как выбрано в «Камера»").to_string()
+                });
+            }
             Action::SetOmsiControls(on) => {
                 self.prefs.omsi_controls = on;
                 self.prefs.keys_set = if on { "omsi" } else { "mapper" }.into();

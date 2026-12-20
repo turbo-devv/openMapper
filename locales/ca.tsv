@@ -6043,3 +6043,7 @@ The pictures are loaded, the terrain heights are not:	Les imatges s'han carregat
 junctions	cruïlles
 roundabouts	rotondes
 Design check:	Comprovació del disseny:
+OMSI 2: alternate view control	OMSI 2: control de vista alternatiu
+The right button is as chosen under Camera	El botó dret és el triat a Càmera
+Right button held and moved turns the view. Shift and the right button held and moved zooms. Off: the right button is as chosen under Camera	El botó dret premut i mogut gira la vista. Maj i el botó dret premut i mogut fan zoom. Desactivat: el botó dret és el triat a Càmera
+Alternate view: right button turns the view, Shift + right button zooms	Vista alternativa: el botó dret gira la vista, Maj + botó dret fa zoom

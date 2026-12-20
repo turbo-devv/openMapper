@@ -6043,3 +6043,7 @@ The pictures are loaded, the terrain heights are not:	Здымкі загруж�
 junctions	скрыжаванні
 roundabouts	кальцы
 Design check:	Праверка праекта:
+OMSI 2: alternate view control	OMSI 2: іншае кіраванне выглядам
+The right button is as chosen under Camera	Правая кнопка як выбрана ў «Камера»
+Right button held and moved turns the view. Shift and the right button held and moved zooms. Off: the right button is as chosen under Camera	Правая кнопка з рухам паварочвае выгляд. Shift і правая кнопка з рухам набліжаюць. Выключана: правая кнопка як выбрана ў «Камера»
+Alternate view: right button turns the view, Shift + right button zooms	Іншы выгляд: правая кнопка паварочвае выгляд, Shift + правая набліжае

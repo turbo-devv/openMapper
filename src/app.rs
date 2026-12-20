@@ -629,6 +629,14 @@ impl ApplicationHandler for App {
                     // turns round the point the button went down on, the map following the hand)
                     if self.ui.view_2d {
                         self.cam.pan_screen(dx, dy, h);
+                    } else if self.prefs.alt_view {
+                        // (OMSI 2's game option "Alt. View Control": right button turns the
+                        // view, Shift + right button zooms, down zooms in)
+                        if self.keys.shift {
+                            self.cam.zoom(dy * 0.04, self.ed.cursor);
+                        } else {
+                            self.cam.look_pixels(dx, dy);
+                        }
                     } else if self.prefs.omsi_controls {
                         // (OMSI 2's editor: held and moved down zooms in, up zooms out)
                         self.cam.zoom(dy * 0.04, self.ed.cursor);
@@ -798,7 +806,7 @@ impl ApplicationHandler for App {
                             self.mouse.right = true;
                             self.mouse.right_moved = 0.0;
                             self.mouse.look_acc = (0.0, 0.0);
-                            if !self.ui.view_2d && !self.keys.alt && !self.prefs.omsi_controls {
+                            if !self.ui.view_2d && !self.keys.alt && !self.prefs.omsi_controls && !self.prefs.alt_view {
                                 let ok = g.window.set_cursor_grab(winit::window::CursorGrabMode::Locked).or_else(|_| g.window.set_cursor_grab(winit::window::CursorGrabMode::Confined)).is_ok();
                                 if ok {
                                     g.window.set_cursor_visible(false);

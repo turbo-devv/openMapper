@@ -6043,3 +6043,7 @@ The pictures are loaded, the terrain heights are not:	Bilderna är inlästa, ter
 junctions	korsningar
 roundabouts	cirkulationsplatser
 Design check:	Designkontroll:
+OMSI 2: alternate view control	OMSI 2: annan vystyrning
+The right button is as chosen under Camera	Höger knapp som valt under Kamera
+Right button held and moved turns the view. Shift and the right button held and moved zooms. Off: the right button is as chosen under Camera	Höger knapp nedtryckt och flyttad vrider vyn. Skift och höger knapp nedtryckt och flyttad zoomar. Av: höger knapp som valt under Kamera
+Alternate view: right button turns the view, Shift + right button zooms	Annan vy: höger knapp vrider vyn, Skift + höger knapp zoomar

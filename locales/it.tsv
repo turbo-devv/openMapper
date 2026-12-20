@@ -6043,3 +6043,7 @@ The pictures are loaded, the terrain heights are not:	Le immagini sono caricate,
 junctions	incroci
 roundabouts	rotatorie
 Design check:	Verifica del progetto:
+OMSI 2: alternate view control	OMSI 2: controllo vista alternativo
+The right button is as chosen under Camera	Il tasto destro è quello scelto in Camera
+Right button held and moved turns the view. Shift and the right button held and moved zooms. Off: the right button is as chosen under Camera	Il tasto destro tenuto e mosso ruota la vista. Maiusc e il tasto destro tenuto e mosso ingrandisce. Spento: il tasto destro è quello scelto in Camera
+Alternate view: right button turns the view, Shift + right button zooms	Vista alternativa: il tasto destro ruota la vista, Maiusc + tasto destro ingrandisce
