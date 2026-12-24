@@ -240,6 +240,7 @@ fn import_model(path: &Path, content: &Path) -> anyhow::Result<Report> {
     if !matches!(ext.as_str(), "x" | "o3d") {
         return crate::import3d::import_remembered(path, content);
     }
+    let mut provenance = crate::provenance::Source::capture(path)?;
     let stem = path.file_stem().map(|s| s.to_string_lossy().to_string()).unwrap_or_else(|| "model".into());
     let safe = crate::editable::safe_name(&stem);
     let roots = crate::install::Roots { omsi: PathBuf::new(), content: content.to_path_buf() };
@@ -252,7 +253,7 @@ fn import_model(path: &Path, content: &Path) -> anyhow::Result<Report> {
     let mut copied = 1;
     let m = omsi_o3d::load_mesh(path)?;
     let tex: Vec<String> = m.materials.iter().map(|m| m.texture.clone()).filter(|t| !t.is_empty()).collect();
-    copy_textures(&tex, src_dir, &tex_dir, &mut copied)?;
+    copy_textures(&tex, src_dir, &tex_dir, &mut copied, &mut provenance)?;
     src.model.materials = m
         .materials
         .iter()
@@ -271,6 +272,7 @@ fn import_model(path: &Path, content: &Path) -> anyhow::Result<Report> {
     stand_on_ground(&mut src.model);
     crate::editable::merge_materials(&mut src.model);
     crate::editable::save(&roots, &rel, &src)?;
+    provenance.record(content, &dir)?;
     Ok(Report { copied, objects: vec![rel], message: format!("{} {stem}", tr("Model imported:", "Модель импортирована:")) })
 }
 
@@ -350,7 +352,13 @@ pub fn set_alpha(sco: &Path, mesh: usize, texture: &str, index: i32, alpha: u8) 
 
 /// The textures a model names, from beside it or a texture folder next to it, with their
 /// PBR maps, into the object's own texture folder.
-fn copy_textures(names: &[String], src_dir: &Path, tex_dir: &Path, copied: &mut usize) -> anyhow::Result<()> {
+fn copy_textures(
+    names: &[String],
+    src_dir: &Path,
+    tex_dir: &Path,
+    copied: &mut usize,
+    provenance: &mut crate::provenance::Source,
+) -> anyhow::Result<()> {
     let mut seen = std::collections::HashSet::new();
     for t in names {
         let name = Path::new(&t.replace('\\', "/")).file_name().map(|f| f.to_string_lossy().to_string()).unwrap_or_default();
@@ -359,9 +367,11 @@ fn copy_textures(names: &[String], src_dir: &Path, tex_dir: &Path, copied: &mut 
         }
         let cands = [src_dir.join(t.replace('\\', "/")), src_dir.join(&name), src_dir.join("texture").join(&name), src_dir.join("textures").join(&name), src_dir.join("Texture").join(&name)];
         if let Some(src) = cands.iter().find(|p| p.is_file()) {
+            provenance.include(src)?;
             std::fs::copy(src, tex_dir.join(&name))?;
             *copied += 1;
             for p in pbr_siblings(src) {
+                provenance.include(&p)?;
                 std::fs::copy(&p, tex_dir.join(p.file_name().unwrap()))?;
                 *copied += 1;
             }
@@ -551,6 +561,74 @@ mod tests {
     }
 
     #[test]
+    fn importing_a_model_records_its_external_pbr_sibling_bytes() {
+        let dir = std::env::temp_dir().join(format!("om-provenance-pbr-{}", std::process::id()));
+        let content = dir.join("content");
+        std::fs::create_dir_all(&content).unwrap();
+        image::RgbaImage::from_pixel(2, 2, image::Rgba([80, 120, 160, 255])).save(dir.join("wall.png")).unwrap();
+        image::RgbaImage::from_pixel(2, 2, image::Rgba([128, 128, 255, 255])).save(dir.join("wall_nn.png")).unwrap();
+        image::RgbaImage::from_pixel(2, 2, image::Rgba([127, 127, 254, 255])).save(dir.join("bumps.png")).unwrap();
+        std::fs::write(dir.join("wall.mtl"), "newmtl wall\nmap_Kd wall.png\nmap_Bump bumps.png\n").unwrap();
+        std::fs::write(
+            dir.join("wall.obj"),
+            "mtllib wall.mtl\nv 0 0 0\nv 1 0 0\nv 0 1 0\nvt 0 0\nvt 1 0\nvt 0 1\nusemtl wall\nf 1/1 2/2 3/3\n",
+        )
+        .unwrap();
+
+        let report = super::import(&dir.join("wall.obj"), &content).unwrap();
+
+        let sibling_hash = crate::provenance::file_hash(&dir.join("wall_nn.png")).unwrap();
+        let material_hash = crate::provenance::file_hash(&dir.join("wall.mtl")).unwrap();
+        let history = crate::provenance::History::load(&content).unwrap();
+        assert!(history.entries.values().any(|sources| sources.contains(&sibling_hash)));
+        assert!(history.entries.values().any(|sources| sources.contains(&material_hash)));
+        let bump_hash = crate::provenance::file_hash(&dir.join("bumps.png")).unwrap();
+        assert!(history.entries.values().any(|sources| sources.contains(&bump_hash)));
+        assert!(!report.objects.is_empty());
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn importing_a_gltf_records_its_external_buffer_and_texture_bytes() {
+        let dir = std::env::temp_dir().join(format!("om-provenance-gltf-{}", std::process::id()));
+        let content = dir.join("content");
+        std::fs::create_dir_all(&content).unwrap();
+        let positions: [f32; 9] = [0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0];
+        let uvs: [f32; 6] = [0.0, 0.0, 1.0, 0.0, 0.0, 1.0];
+        let mut buffer: Vec<u8> = positions.iter().chain(uvs.iter()).flat_map(|f| f.to_le_bytes()).collect();
+        buffer.extend([0u16, 1, 2].iter().flat_map(|i| i.to_le_bytes()));
+        let buffer_path = dir.join("mesh data.bin");
+        std::fs::write(&buffer_path, buffer).unwrap();
+        let texture_path = dir.join("external.png");
+        image::RgbaImage::from_pixel(2, 2, image::Rgba([80, 120, 160, 255])).save(&texture_path).unwrap();
+        let source = dir.join("external.gltf");
+        std::fs::write(
+            &source,
+            r#"{"asset":{"version":"2.0"},"scene":0,"scenes":[{"nodes":[0]}],
+            "nodes":[{"mesh":0}],
+            "meshes":[{"primitives":[{"attributes":{"POSITION":0,"TEXCOORD_0":1},"indices":2,"material":0}]}],
+            "materials":[{"pbrMetallicRoughness":{"baseColorTexture":{"index":0}}}],
+            "textures":[{"source":0}],"images":[{"uri":"external.png"}],
+            "buffers":[{"byteLength":66,"uri":"mesh%20data.bin"}],
+            "bufferViews":[{"buffer":0,"byteOffset":0,"byteLength":36},{"buffer":0,"byteOffset":36,"byteLength":24},{"buffer":0,"byteOffset":60,"byteLength":6}],
+            "accessors":[{"bufferView":0,"componentType":5126,"count":3,"type":"VEC3","min":[0,0,0],"max":[1,1,0]},{"bufferView":1,"componentType":5126,"count":3,"type":"VEC2"},{"bufferView":2,"componentType":5123,"count":3,"type":"SCALAR"}]}"#,
+        )
+        .unwrap();
+
+        super::import(&source, &content).unwrap();
+
+        let buffer_hash = crate::provenance::file_hash(&buffer_path).unwrap();
+        let texture_hash = crate::provenance::file_hash(&texture_path).unwrap();
+        let history = crate::provenance::History::load(&content).unwrap();
+        assert!(history.entries.values().any(|sources| sources.contains(&buffer_hash)));
+        assert!(history.entries.values().any(|sources| sources.contains(&texture_hash)));
+        // A missing picture leaves the material untextured; it must not stop the import.
+        std::fs::remove_file(&texture_path).unwrap();
+        assert_eq!(super::import(&source, &content).unwrap().objects.len(), 1);
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
     fn a_materials_alpha_is_set_and_taken_away_in_the_sco() {
         let dir = std::env::temp_dir().join(format!("om-alpha-{}", std::process::id()));
         std::fs::create_dir_all(&dir).unwrap();
@@ -606,5 +684,32 @@ mod probe {
         for (i, m) in src.model.materials.iter().enumerate() {
             eprintln!("mat {i} {:?} color {:?} tex {:?} alpha {}", m.name, m.color, m.texture, m.alpha);
         }
+    }
+}
+
+#[cfg(test)]
+mod provenance_tests {
+    use sha2::{Digest, Sha256};
+    #[test]
+    fn original_source_hash_is_retained_after_real_model_conversion() {
+        let root = std::env::temp_dir().join(format!("om-source-provenance-{}", std::process::id()));
+        std::fs::create_dir_all(&root).unwrap();
+        let content = root.join("content");
+        std::fs::create_dir_all(&content).unwrap();
+        let source = b"v 0 0 0\nv 1 0 0\nv 0 1 0\nf 1 2 3\n";
+        let file = root.join("owned.obj");
+        std::fs::write(&file, source).unwrap();
+        let hash: String = Sha256::digest(source).iter().map(|b| format!("{b:02x}")).collect();
+        let report = super::import(&file, &content).unwrap();
+        assert_eq!(report.objects.len(), 1);
+        // A comment in another code page (Windows-1251 here) must not stop the import.
+        let legacy = root.join("legacy.obj");
+        std::fs::write(&legacy, [b"# \xec\xee\xf1\xf2\n".as_slice(), source].concat()).unwrap();
+        assert_eq!(super::import(&legacy, &content).unwrap().objects.len(), 1);
+        let history: serde_json::Value = serde_json::from_slice(&std::fs::read(content.join(".openmapper-provenance.json")).unwrap()).unwrap();
+        assert_eq!(history["format_version"], 1);
+        assert!(history["entries"].as_object().unwrap().values().any(|v| v.as_array().unwrap().iter().any(|s| s == &hash)));
+        assert_eq!(std::fs::read(file).unwrap(), source);
+        std::fs::remove_dir_all(root).unwrap();
     }
 }

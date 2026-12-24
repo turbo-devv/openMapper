@@ -37,6 +37,7 @@ pub fn load(path: &Path, progress: &Progress) -> anyhow::Result<Scene> {
     // (each picture read once, by the file or the texture it is in)
     let mut cache: Vec<(u32, Option<Texture>)> = Vec::new();
     let mut warnings: Vec<String> = Vec::new();
+    let mut files = Vec::new();
     let mut tex_of = |t: &Option<ufbx::Ref<ufbx::Texture>>| -> Option<(Texture, String)> {
         let t = t.as_ref()?;
         let id = t.element.element_id;
@@ -49,6 +50,7 @@ pub fn load(path: &Path, progress: &Progress) -> anyhow::Result<Scene> {
         let content: &[u8] = &t.content;
         // (a picture inside the file is the one written, even if a file of its name is beside it)
         let file = if content.is_empty() { file } else { None };
+        files.extend(file.clone());
         let x = crate::models::picture(Some(content), file.as_deref()).map(|img| Texture::new(file, &stem, img));
         if x.is_none() {
             warnings.push(format!("{} {stem}", tr("Texture not found:", "Текстура не найдена:")));
@@ -149,6 +151,7 @@ pub fn load(path: &Path, progress: &Progress) -> anyhow::Result<Scene> {
     if scene.pieces.is_empty() {
         anyhow::bail!("{}", tr("The FBX file has no meshes", "В файле FBX нет мешей"));
     }
+    scene.files = files;
     Ok(scene)
 }
 

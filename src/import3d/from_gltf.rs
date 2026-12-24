@@ -44,6 +44,13 @@ pub fn load(path: &Path, progress: &Progress) -> anyhow::Result<Scene> {
     let buffers = gltf::import_buffers(&doc, Some(dir), blob)?;
     let mut scene = Scene::new(Kind::Model);
     scene.metres_per_unit = Some(1.0);
+    for buffer in doc.buffers() {
+        if let gltf::buffer::Source::Uri(uri) = buffer.source()
+            && !uri.starts_with("data:")
+        {
+            scene.files.extend(Some(dir.join(percent_decoded(uri))).filter(|f| f.is_file()));
+        }
+    }
     let file_stem = path.file_stem().map(|s| s.to_string_lossy().to_string()).unwrap_or_else(|| "model".into());
     // the pictures, each read once
     progress.set(tr("Reading the textures", "Чтение текстур"), 0.2);
@@ -58,6 +65,7 @@ pub fn load(path: &Path, progress: &Progress) -> anyhow::Result<Scene> {
             gltf::image::Source::Uri { uri, .. } => (None, super::from_obj::find_file(&percent_decoded(uri), &[dir])),
         };
         let stem = img.name().map(str::to_string).or_else(|| file.as_ref().and_then(|f| f.file_stem()).map(|s| s.to_string_lossy().to_string())).unwrap_or_else(|| format!("{file_stem}_{i}"));
+        scene.files.extend(file.clone());
         let t = crate::models::picture(bytes.as_deref(), file.as_deref()).map(|img| Texture::new(file.clone(), &stem, img));
         if t.is_none() {
             scene.warnings.push(format!("{} {stem}", tr("The texture cannot be read:", "Текстура не читается:")));

@@ -203,7 +203,7 @@ impl Importer {
 
     fn import(&mut self, content: PathBuf) {
         let Some(cur) = self.cur.take() else { return };
-        let Some((built, opts, _)) = cur.built else { return };
+        let (Some((built, opts, _)), Some(scene)) = (cur.built, cur.scene) else { return };
         let remembered = self.remembered.get_or_insert_with(Remembered::load);
         remembered.keep(cur.format, &opts);
         // (the files still to come: with their kind's options, this one's just kept)
@@ -214,7 +214,7 @@ impl Importer {
         self.preview.clear();
         self.writing = Some(Job::spawn(move |progress| {
             let rel = super::target_rel(&content, &opts.folder, &name);
-            let mut out = vec![super::write(&built, &content, &rel, &name, &opts, progress)];
+            let mut out = vec![super::write(&scene.source, &built, &content, &rel, &name, &opts, progress)];
             for (i, (p, o)) in rest.iter().zip(&rest_opts).enumerate() {
                 progress.set(&format!("{} {} / {}", tr("Importing", "Импорт"), i + 2, rest.len() + 1), (i + 1) as f32 / (rest.len() + 1) as f32);
                 out.push(super::import_file(p, &content, o).map_err(|e| anyhow::anyhow!("{}: {e}", p.display())));

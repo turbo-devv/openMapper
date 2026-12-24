@@ -111,11 +111,15 @@ pub struct Scene {
     pub metres_per_unit: Option<f32>,
     /// What could not be read or will not come out as in the file.
     pub warnings: Vec<String>,
+    /// The files read beside the model itself (materials, buffers, pictures).
+    pub files: Vec<PathBuf>,
+    /// The bytes of the model and of `files`, as they were read.
+    pub source: crate::provenance::Source,
 }
 
 impl Scene {
     pub fn new(kind: Kind) -> Scene {
-        Scene { kind, pieces: Vec::new(), mats: Vec::new(), up: Up::Y, metres_per_unit: None, warnings: Vec::new() }
+        Scene { kind, pieces: Vec::new(), mats: Vec::new(), up: Up::Y, metres_per_unit: None, warnings: Vec::new(), files: Vec::new(), source: Default::default() }
     }
 
     #[cfg(test)]

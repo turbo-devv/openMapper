@@ -216,6 +216,7 @@ pub fn load(path: &Path, progress: &Progress) -> anyhow::Result<Scene> {
                 for f in files {
                     if let Ok(b) = std::fs::read(&f) {
                         let at = f.parent().unwrap_or(dir).to_path_buf();
+                        scene.files.push(f);
                         mtl.extend(parse_mtl(&String::from_utf8_lossy(&b)).into_iter().map(|m| (m, at.clone())));
                     }
                 }
@@ -322,6 +323,7 @@ pub fn load(path: &Path, progress: &Progress) -> anyhow::Result<Scene> {
             ..Default::default()
         });
     }
+    scene.files.extend(cache.into_keys());
     Ok(scene)
 }
 

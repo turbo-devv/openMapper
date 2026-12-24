@@ -25,6 +25,7 @@ fn every() -> Duration {
 }
 
 const META: &str = "autosave.json";
+const PROTECTED_AUTOSAVE: &str = "publisher-protected maps cannot be written to an autosave";
 
 /// What an autosave is of.
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -152,6 +153,7 @@ static EPOCH: std::sync::Mutex<u64> = std::sync::Mutex::new(0);
 /// An autosave made ready on the main thread (what it writes, in memory), to be written
 /// on another.
 pub struct Job {
+    protected_source: bool,
     target: PathBuf,
     ops: Vec<super::safe::Op>,
     meta: Meta,
@@ -170,6 +172,8 @@ pub struct Snapshot {
 pub fn snapshot(doc: &Document) -> Snapshot {
     let copy = Document {
         global: doc.global.clone(),
+        _publisher_mounts: doc._publisher_mounts.clone(),
+        _publisher_protected_source: doc._publisher_protected_source,
         tiles: doc.tiles.iter().filter(|(_, t)| t.dirty).map(|(k, t)| (*k, t.clone())).collect(),
         order: doc.order.clone(),
         dir: doc.dir.clone(),
@@ -196,8 +200,10 @@ pub fn prepare(doc: &Document, content: &Path) -> Job {
 }
 
 impl Snapshot {
-    pub fn prepare(&self, content: &Path) -> Job {
-        prepare_from(&self.doc, &self.tiles, self.epoch, dir(content))
+    pub fn write(&self, content: &Path) -> anyhow::Result<()> {
+        // dir() takes a session-long lock. A refused autosave must not create it.
+        anyhow::ensure!(!self.doc._publisher_protected_source, PROTECTED_AUTOSAVE);
+        prepare_from(&self.doc, &self.tiles, self.epoch, dir(content)).run()
     }
 }
 
@@ -240,11 +246,15 @@ fn prepare_from(doc: &Document, known: &std::collections::HashSet<TileKey>, epoc
         ops,
         meta,
         epoch,
+        protected_source: doc._publisher_protected_source,
     }
 }
 
 impl Job {
     pub fn run(self) -> anyhow::Result<()> {
+        if self.protected_source {
+            anyhow::bail!(PROTECTED_AUTOSAVE);
+        }
         let fresh_dir = new_beside(&self.target);
         let _ = std::fs::remove_dir_all(&fresh_dir);
         std::fs::create_dir_all(&fresh_dir)?;
@@ -418,7 +428,7 @@ impl Timer {
     /// edit). Errors go to the log and are tried again later.
     pub fn tick(&mut self, doc: Option<&Document>, content: Option<&Path>, editing: bool) {
         let (Some(doc), Some(content)) = (doc, content) else { return };
-        if editing || self.last.elapsed() < every() || !doc.is_dirty() || self.running.as_ref().map(|h| !h.is_finished()).unwrap_or(false) {
+        if doc._publisher_protected_source || editing || self.last.elapsed() < every() || !doc.is_dirty() || self.running.as_ref().map(|h| !h.is_finished()).unwrap_or(false) {
             return;
         }
         self.last = Instant::now();
@@ -429,7 +439,7 @@ impl Timer {
         let copied = t.elapsed().as_secs_f32() * 1000.0;
         let at = dir(content);
         let content = content.to_path_buf();
-        self.running = Some(std::thread::spawn(move || match snap.prepare(&content).run() {
+        self.running = Some(std::thread::spawn(move || match snap.write(&content) {
             Ok(()) => log::info!("autosave: {} ({copied:.0} ms to copy on the main thread, {:.0} ms in all)", at.display(), t.elapsed().as_secs_f32() * 1000.0),
             Err(e) => log::warn!("autosave: {e}"),
         }));
@@ -482,6 +492,8 @@ mod tests {
         let _ = std::fs::remove_dir_all(&content);
         let mut doc = Document {
             global: Default::default(),
+            _publisher_mounts: std::sync::Arc::new(Default::default()),
+            _publisher_protected_source: false,
             tiles: Default::default(),
             order: Vec::new(),
             dir: content.join("maps").join("M"),
@@ -530,6 +542,8 @@ mod tests {
         let content = std::env::temp_dir().join(format!("openmapper-test-autosave-two-{}", std::process::id()));
         let _ = std::fs::remove_dir_all(&content);
         let mut doc = Document {
+            _publisher_mounts: std::sync::Arc::new(Default::default()),
+            _publisher_protected_source: false,
             global: Default::default(),
             tiles: Default::default(),
             order: Vec::new(),
@@ -553,7 +567,7 @@ mod tests {
         let lock_of_other = lock(&all.join(format!("test-{}.lock", std::process::id()))).expect("the other's lock");
         assert!(pending(&content).is_none(), "a running openMapper's autosave offered");
         // this one's own: never offered to itself; cleared, the other's stays
-        snapshot(&doc).prepare(&content).run().unwrap();
+        snapshot(&doc).write(&content).unwrap();
         let own = dir(&content);
         assert!(own.join(META).is_file());
         assert!(pending(&content).is_none());

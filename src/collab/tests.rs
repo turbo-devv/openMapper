@@ -406,40 +406,73 @@ fn an_edit_held_open_keeps_reading_and_puts_the_others_work_in_once_it_is_closed
         d.tiles.get_mut(&(1, 0)).unwrap().terrain.heights[0] = 5.0;
         bruno_ed.history.commit();
     }
-    for i in 0..600 {
-        bruno.live().unwrap().client.send(openmapper_collab::Msg::Say(format!("line {i}")));
-        if i % 50 == 0 {
-            std::thread::sleep(Duration::from_millis(5));
+    bruno.tick(&mut bruno_ed, Some(&roots)); // send his edit before the chat on the same connection
+    let bruno_id = bruno.live().unwrap().you.id;
+    // Keep the stroke open across all 600 messages, but don't overrun the sender's
+    // bounded write queue just because its thread hasn't been scheduled yet. The
+    // host echoes chat to both editors: each echo is an actual delivery barrier.
+    const BATCH: usize = 24;
+    let until = Instant::now() + Duration::from_secs(5);
+    for start in (0..600).step_by(BATCH) {
+        let lines: Vec<_> = (start..start + BATCH).map(|i| (bruno_id, format!("line {i}"))).collect();
+        for (_, line) in &lines {
+            bruno.live().unwrap().client.send(openmapper_collab::Msg::Say(line.clone()));
+        }
+        loop {
+            ana.tick(&mut ana_ed, Some(&roots));
+            bruno.tick(&mut bruno_ed, Some(&roots));
+            let a = ana.live().expect("Ana disconnected during the stroke");
+            let b = bruno.live().expect("Bruno disconnected during the stroke");
+            if a.chat.ends_with(&lines) && b.chat.ends_with(&lines) {
+                break;
+            }
+            assert!(Instant::now() < until, "batch starting at {start} was not delivered to both editors");
+            std::thread::sleep(Duration::from_millis(2));
         }
     }
-    let until = Instant::now() + Duration::from_secs(5);
-    while ana.live().map(|l| l.chat.len() < 200).unwrap_or(false) || !bruno.settled() {
-        ana.tick(&mut ana_ed, Some(&roots));
-        bruno.tick(&mut bruno_ed, Some(&roots));
-        assert!(Instant::now() < until, "chat {:?}", ana.live().map(|l| l.chat.len()));
-        std::thread::sleep(Duration::from_millis(2));
-    }
-    for _ in 0..50 {
-        ana.tick(&mut ana_ed, Some(&roots));
-        std::thread::sleep(Duration::from_millis(2));
-    }
-    // (still in, Bruno's edit held: Ana's stroke is not ended under her)
-    assert_eq!(ana.live().map(|l| l.peers.len()), Some(2), "Ana was let go");
+    // Both editors are still connected, and Bruno's actual edit is waiting without
+    // changing or ending Ana's stroke (not just still somewhere on the wire).
+    let a = ana.live().unwrap();
+    assert_eq!(a.peers.len(), 2);
+    assert!(a.peers.iter().any(|p| p.id == a.you.id) && a.peers.iter().any(|p| p.id == bruno_id));
+    assert!(a.held.iter().any(|m| matches!(m, openmapper_collab::Msg::Applied { author, seq: None, .. } if *author == bruno_id)));
     assert!(ana_ed.history.is_open());
     assert_eq!(ana_ed.doc.as_ref().unwrap().tiles[&(1, 0)].terrain.heights[0], 0.0);
     // the stroke ends: Bruno's edit comes in, Ana's goes out
     ana_ed.history.commit();
     let until = Instant::now() + Duration::from_secs(10);
-    let mut quiet = 0;
-    while quiet < 20 {
+    loop {
         ana.tick(&mut ana_ed, Some(&roots));
         bruno.tick(&mut bruno_ed, Some(&roots));
-        quiet = if ana.settled() && bruno.settled() { quiet + 1 } else { 0 };
-        assert!(Instant::now() < until, "never settled");
+        assert!(ana.live().is_some() && bruno.live().is_some(), "an editor disconnected after the stroke");
+        if ana.settled() && bruno.settled()
+            && ana_ed.doc.as_ref().unwrap().tiles[&(1, 0)].terrain.heights[0] == 5.0
+            && bruno_ed.doc.as_ref().unwrap().tiles[&(0, 0)].terrain.heights[0] == 9.0
+        {
+            break;
+        }
+        assert!(Instant::now() < until, "the editors never received each other's edits");
         std::thread::sleep(Duration::from_millis(5));
     }
     same(ana_ed.doc.as_ref().unwrap(), bruno_ed.doc.as_ref().unwrap());
     assert_eq!(ana_ed.doc.as_ref().unwrap().tiles[&(1, 0)].terrain.heights[0], 5.0);
     assert_eq!(bruno_ed.doc.as_ref().unwrap().tiles[&(0, 0)].terrain.heights[0], 9.0);
     let _ = std::fs::remove_dir_all(&content);
+}
+
+
+#[test]
+fn protected_source_cannot_start_a_collaboration_host() {
+    let _map = crate::doc::one_map();
+    let mut ed = crate::editor::Editor::default();
+    let mut doc = flat_map(1);
+    doc._publisher_protected_source = true;
+    ed.doc = Some(doc);
+    let mut collab = super::Collab::default();
+    collab.no_password = true;
+    collab.lan = false;
+    collab.port = 0;
+    collab.host(&mut ed);
+    assert!(collab.error.as_deref().is_some_and(|error| error.contains("protected")));
+    assert!(matches!(collab.phase, super::Phase::Off), "protected map was made available to peers");
 }

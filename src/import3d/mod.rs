@@ -92,7 +92,9 @@ impl Progress {
 
 /// Read a file into a scene.
 pub fn load(path: &Path, progress: &Progress) -> anyhow::Result<scene::Scene> {
-    match ext_of(path).as_str() {
+    // Hashed before the loader reads it, so a later change is noticed when the object is written.
+    let mut source = crate::provenance::Source::capture(path)?;
+    let mut scene = match ext_of(path).as_str() {
         "obj" => from_obj::load(path, progress),
         "gltf" | "glb" => from_gltf::load(path, progress),
         "fbx" => from_fbx::load(path, progress),
@@ -101,7 +103,18 @@ pub fn load(path: &Path, progress: &Progress) -> anyhow::Result<scene::Scene> {
         "svg" => from_svg::load(path),
         e if PICTURES.contains(&e) => from_picture::load(path),
         _ => anyhow::bail!("{}", tr("openMapper cannot import this kind of file", "Этот тип файла не импортируется")),
+    }?;
+    for file in std::iter::once(path).chain(scene.files.iter().map(std::path::PathBuf::as_path)) {
+        source.include(file)?;
+        // (a picture's PBR maps are copied along with it)
+        if PICTURES.contains(&ext_of(file).as_str()) {
+            for sibling in crate::import::pbr_siblings(file) {
+                source.include(&sibling)?;
+            }
+        }
     }
+    scene.source = source;
+    Ok(scene)
 }
 
 /// Where an object of this name goes, below `Sceneryobjects\<folder>`: a name not taken yet.
@@ -115,10 +128,11 @@ pub fn target_rel(content: &Path, folder: &str, name: &str) -> String {
 }
 
 /// Write a built object: its textures, then its meshes and `.sco` (`editable::save`).
-pub fn write(built: &build::Built, content: &Path, rel: &str, name: &str, o: &options::Options, progress: &Progress) -> anyhow::Result<Report> {
+pub fn write(source: &crate::provenance::Source, built: &build::Built, content: &Path, rel: &str, name: &str, o: &options::Options, progress: &Progress) -> anyhow::Result<Report> {
     if built.model.parts.iter().all(|p| p.mesh.is_empty()) {
         anyhow::bail!("{}", tr("The model has no triangles", "В модели нет треугольников"));
     }
+    source.unchanged()?;
     let roots = crate::install::Roots { omsi: Default::default(), content: content.to_path_buf() };
     let (dir, _) = crate::editable::folder_of(&roots, rel);
     let n = built.textures.len().max(1);
@@ -127,6 +141,7 @@ pub fn write(built: &build::Built, content: &Path, rel: &str, name: &str, o: &op
     let mut src = crate::editable::Source { name: name.to_string(), model: built.model.clone(), collision: o.collision, ..Default::default() };
     crate::editable::merge_materials(&mut src.model);
     crate::editable::save(&roots, rel, &src)?;
+    source.record(content, &dir)?;
     progress.set(tr("Done", "Готово"), 1.0);
     Ok(Report { copied: copied + src.model.parts.len(), objects: vec![rel.to_string()], message: format!("{} {name}", tr("Imported:", "Импортировано:")) })
 }
@@ -139,7 +154,7 @@ pub fn import_file(path: &Path, content: &Path, o: &options::Options) -> anyhow:
     let built = build::build(&scene, o, &[]);
     let stem = path.file_stem().map(|s| s.to_string_lossy().to_string()).unwrap_or_else(|| "model".into());
     let rel = target_rel(content, &o.folder, &stem);
-    write(&built, content, &rel, &stem, o, &progress)
+    write(&scene.source, &built, content, &rel, &stem, o, &progress)
 }
 
 /// [`import_file`] with the options last used for its kind of file.
